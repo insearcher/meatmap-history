@@ -11,13 +11,13 @@ An account by the project author, updated December 23, 2026.
 
 Several agents worked on a task while you were away. A month later, you open the map and see two completed checks. What can the next shift take on, and why?
 
-We built Meat Map so that someone returning to a project could trace the reasons behind a decision on their own. Along the way we changed both the interface and the way the team recorded its work.
+We built Meat Map so you could come back to a project and trace the reasons behind a decision on your own. Along the way, we changed both the interface and how the team recorded its work.
 
 **To explore the reader**, start with [separating the code from the private map](viewer.md) or go straight to the [phone test](phone-test.md).
 
 **To try a handover yourself**, read the [assignment](try.md) and [the team's account of the checks](packet.md). You can use those two pages alone. Save the [walkthrough](team-checks.md) for later.
 
-**To see two agents work from files**, start with [the first delivery](first-handoff.md), [what the next agent changed](second-handoff.md) and [three links that disappeared during a rebuild](rebuild-check.md).
+**To see two agents work from files**, read about [the first delivery](first-handoff.md), [what the next agent changed](second-handoff.md) and [three links that disappeared during a rebuild](rebuild-check.md).
 
 ## From assignment to decision
 
@@ -78,7 +78,9 @@ We built Meat Map so that someone returning to a project could trace the reasons
 
 ## Reading the evidence
 
-These pages retell decisions, observations and experiments from the author's perspective. Counts come from different stages and sets of material. We identify teaching examples in the text. The private source records remain with their authors. You can follow the reasoning and repeat the exercise here. Reproducing every measurement independently would require the original material.
+These pages recount decisions, observations and experiments from the author's perspective. Counts refer to different stages of the project and different sets of material. We label teaching examples in the text.
+
+You can follow the reasoning and repeat the exercise here. To reproduce every measurement independently, you'd need the original material. The private source records remain with their authors.
 
 ## About this reading edition
 

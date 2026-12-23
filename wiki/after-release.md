@@ -4,7 +4,7 @@ title: "Where work on Meat Map goes after the first release"
 ---
 # Where work on Meat Map goes after the first release
 
-The [first standalone release](https://github.com/insearcher/meatmap/commit/623b0adc48191b672df7bcb5716fa03efb9bdf1e) let people build a map without our working files. At that point, the private development map still held the reasons for many decisions. If an outsider wanted to change something, which record could they use?
+The [first standalone release](https://github.com/insearcher/meatmap/commit/623b0adc48191b672df7bcb5716fa03efb9bdf1e) let people build a map without our working files. The reasons for many of our decisions were still in the private development map. Where could someone outside the project look up those decisions before proposing a change?
 
 ## Our decision
 
@@ -24,6 +24,6 @@ For a new experiment, start with a question someone else can answer. Describe th
 - [Three missing relationships](rebuild-check.md). Why a complete page count was misleading.
 - [The OpenSpec case](openspec-review.md). Trace a patch decision across archived and current requirements.
 
-When you have something to share, open a pull request against the repository containing the change. Link a related issue or pull request across the two repositories. Keep private discussions and personal details out of both. If a reader cannot inspect a source, say which part they can still check.
+Open a pull request in the repository where you're making the change. Link to a related issue or pull request in the other repository. Keep private discussions and personal details out of both. If a reader cannot inspect a source, say which part they can still check.
 
 [Why we separated the reader](viewer.md) · [Contents](index.md)

@@ -4,7 +4,7 @@ title: "When a summary is enough"
 ---
 # When a summary is enough
 
-First, several agents tried different approaches to the same fictional case. We saw how easy it was to draw an extra conclusion. A report covering one site tells us nothing about the others. Four answers on a single example gave us too little evidence to choose a tool.
+When several agents tried different approaches to the same fictional case, we saw how easy it was to read too much into a report. A report covering one site tells us nothing about the others. Four answers on a single example gave us too little evidence to choose a tool.
 
 ## Summary and history on one project
 
@@ -24,14 +24,14 @@ Two trials cannot establish a time saving. We did not measure what it cost to ma
 
 ## The cost of writing
 
-Another experiment with six pairs of agents timed writing, answering and continuing the work together. An ordinary wiki with Git averaged 193 seconds. Adding instructions took the average to 220 seconds, and using a program to specify revisions took it to 247. Each approach had two attempts at one scenario.
+In another experiment with six pairs of agents, we measured the total time to write, answer questions and pick up the work. An ordinary wiki with Git averaged 193 seconds. Adding instructions took the average to 220 seconds, and using a program to specify revisions took it to 247. We made two attempts per approach on one scenario.
 
 By our original scoring, each approach produced one handover without unsupported details. When we required an explicit statement that there was no evidence of a bug fix, no handover passed in full. This trial gives us no reliable estimate of everyday costs.
 
 ## Five document opens per question
 
-In another trial six agents answered six questions about development history. Each condition confirmed all 54 required facts. In nine answers about the past, an exact reference made it possible to show which revision the author had used. With ordinary links, none of the nine answers could show that.
+In another trial, six agents answered six questions about development history. They confirmed all 54 required facts under each condition. In nine answers about the past, an exact reference made it possible to show which revision the author had used. With ordinary links, none of the nine answers could show that.
 
-Both results matter. For a question about current work, start with the summary. When people disagree about a condition that applied at decision time, check the evidence. [When should a reference identify the exact revision?](versions.md)
+For a question about current work, start with the summary. When people disagree about a condition that applied at decision time, check the evidence. [When should a reference identify the exact revision?](versions.md)
 
 [Our first comparisons](alternatives.md) · [Writing a short record](method.md) · [Contents](index.md)

@@ -4,21 +4,21 @@ title: "How Meat Map began"
 ---
 # How Meat Map began
 
-At the end of a shift you have several detailed replies from agents. In the morning you need to decide who gets the next assignment. In one discussion someone finished a check. In another the coordinator accepted a report. A decision about putting the result to use is still pending. Each reply sounds convincing on its own. Where did the team leave off?
+By the end of your shift, several agents have sent you detailed replies. One thread says a check is complete. In another, the coordinator accepted a report. The team still needs to decide whether to put the result to use. Each reply sounds convincing on its own. In the morning, you need to decide who gets the next assignment. Where did the team leave off?
 
-We set a goal. Someone returning from a break should be able to understand the situation in a minute and find the original material if needed. We have yet to measure how long that takes a new reader.
+We wanted someone coming back from a break to get their bearings in a minute and find the original material if needed. We haven't measured how long that takes a new reader.
 
 ## Our first test project
 
-We used the development of Meat Map itself. We could ask the owner whether the account matched their experience. That choice had a weakness. People who know a project can fill in missing steps without noticing.
+We started with Meat Map's own development history so we could ask the owner whether our account matched their experience. The risk was that people who know a project well can fill in missing steps without noticing.
 
-In an early internal version we checked three things together.
+In an early internal version, we checked three things together.
 
 - After a report is corrected, a link from an earlier decision should still open the previous text.
 - The saved history should be enough to restore the project in another folder.
 - If an agent reports on one part of an assignment, the other part should remain visible.
 
-The last check depends on the person keeping the record. Software can detect a broken link. If nobody recorded the second task, there is nothing to check.
+The last check depends on whoever keeps the record. Software can spot a broken link, but it can't flag a second task nobody recorded.
 
 ## Who keeps the history?
 

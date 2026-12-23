@@ -4,20 +4,20 @@ title: "Checking whether the history can be restored"
 ---
 # Checking whether the history can be restored
 
-We chose several kinds of records for a trial migration. One archive nested events inside assignments. Another had several relationships between the same documents. In a research branch, the original question led to a result through five reports. We preserved those paths without adding a direct dependency between the question and the result.
+We tried migrating several kinds of records. One archive nested events inside assignments. Another had several relationships between the same documents. In a research branch, the original question led to a result through five reports. We preserved those paths without adding a direct dependency between the question and the result.
 
 ## Where file counts can mislead
 
-In one case the local snapshot ended earlier than the log of successful saves. For some subsequent revisions, all we had was a record that someone had written them. Adding the lengths of two different lists cannot establish that the history is complete. We needed to match the events and check which revisions were available.
+In one case, the log listed successful saves after the local snapshot ended. For some of those revisions, the log entry was all we had. Adding up the entries in the two lists couldn't tell us whether we had the whole history. We had to match the events and check which revisions we could still retrieve.
 
-From an early copy of a project about contributing to open source we recovered 125 articles and 284 relationships. Four links pointed to two older versions. We deliberately removed a version from the manifest and checked both a direct link and a path through another article. Similar text could have a different history. After a fix the reader correctly reported two missing targets out of 261 references in each of two incomplete states.
+We recovered 125 articles and 284 relationships from an early copy of a project about contributing to open source. Four links pointed to two older versions. We deliberately removed a version from the manifest and tried to reach it both directly and through another article. Similar text could have a different history. After a fix, the reader correctly flagged two missing targets among 261 references in each of the two incomplete states.
 
 ## Why we kept the Git history
 
-On a later development map, a single wiki and archive pair opened all 678 current and 31 earlier revisions. At the file level everything looked ready. Yet the full history contained another 25 outgoing links from earlier articles, including 11 to exact revisions. A single snapshot could not carry us down those paths.
+On a later development map, we could open all 678 current and 31 earlier revisions using just one wiki and its archive. The files looked complete. The full history contained another 25 links from earlier articles, including 11 to exact revisions. We couldn't follow those links from a single snapshot.
 
-We added a step to the test. After opening an old report, follow its own link to the evidence behind it. For materials containing programs, we also checked that we could restore the executable bit. Matching bytes alone cannot establish that.
+We extended the test to cover the next link, from an old report to the evidence it cites. For programs, we also checked that we could restore the executable bit. A byte-for-byte match tells you nothing about that permission.
 
-The current wiki, the archive of original records and Git history each served a purpose when migrating old projects. You can make [your first short record](method.md) without that entire setup.
+We used the current wiki, the archive of original records and the Git history for different parts of the migration. You can make [your first short record](method.md) without that entire setup.
 
 [Checking a past state](past.md) · [A single working history](one-history.md) · [Contents](index.md)

@@ -4,22 +4,22 @@ title: "Which question did the reply answer?"
 ---
 # Which question did the reply answer?
 
-After [the two checks](team-checks.md), the conclusion on the map was marked complete. We tried adding a new question about rollout. In our model, linking it only to the conclusion created another item in the overview. When we added the question to the relevant sections, it became visible on their covers. The earlier check stayed complete.
+After [the two checks](team-checks.md), the map showed the conclusion as complete. We tried adding a question about the rollout. In our model, linking the question only to the conclusion gave us another item in the overview. When we added it to the relevant sections, it appeared on their covers too. The earlier check stayed complete.
 
-We could now distinguish an event's connection to earlier work from the place readers should look for its continuation.
+The link could show how an event related to earlier work. The section covers could show readers where to pick up the discussion.
 
 ## A teaching example with a brief “yes”
 
-Imagine someone reports unexpectedly leaving a topic on a phone. A little later, the coordinator asks about switching to new instructions. The owner says yes in a reply addressed to the message about the phone.
+Imagine a reader reports that they unexpectedly left a topic while using their phone. A little later, the coordinator asks about switching to new instructions. The owner replies yes to the message about the phone.
 
-A local prototype suggested linking that answer to the mobile question and left the rules question open. With the reply target removed, the software declined to choose. Even a known reply target tells us only which discussion someone returned to. What they approved and how far that approval extends require a separate check.
+Our local prototype suggested linking the answer to the phone question and left the question about the rules open. When we removed the reply target, the prototype made no suggestion. The target tells us only which discussion the owner returned to. We still have to check what the owner approved and how far that approval extends.
 
-Receiving the same report twice added nothing. A correction to the report called for another review of the conclusion based on it. This was a preview of proposed changes. We had defined the roles and split the work into assignments in advance.
+We had defined the roles and split the work into assignments in advance. The prototype gave us a preview of the proposed changes. Receiving the same report twice added nothing. A correction called for a fresh review of the conclusion we'd drawn from the report.
 
 ## How far does word similarity get us?
 
-In a sequence of 146 edited articles, the discussion returned to a previous section eight times. Matching whole words identified two returns but incorrectly suggested a switch in 56 of 134 continuations. Matching four-character fragments found four returns and suggested 49 false switches.
+In a sequence of 146 edited articles, the discussion returned to a previous section eight times. Whole-word matching caught two returns and suggested a switch in 56 of 134 cases where the discussion simply continued. Matching four-character fragments caught four returns and suggested 49 false switches.
 
-Even the right section could lead to a later article and skip an earlier decision. That falls short of what we need for automatic recording. We can suggest candidates and let the author start a different topic.
+Even when we found the right section, we could land on a later article and miss an earlier decision. The matches aren't reliable enough for automatic recording. We can suggest candidates and leave the author free to start a different topic.
 
 [Separating questions on one graph](questions.md) · [How event order can mislead](projects.md) · [Contents](index.md)

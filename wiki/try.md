@@ -18,14 +18,14 @@ Write a few sentences first. Mark any point where you had to guess. Only then co
 
 ## How to take the study further
 
-Read this proposal for a follow-up experiment after you have answered. The question is whether a diagram helps readers spot both pieces of evidence for a shared conclusion.
+Once you've answered, consider a follow-up experiment to test whether a diagram helps readers spot both pieces of evidence for a shared conclusion.
 
 1. Prepare two versions of the account. In one, keep the prose and table. In the other, show assignments and reports as two branches meeting at the review. Retain every qualification and give readers access to the material in the same order.
-2. Give each participant one version and the same assignment above for their first reading. Exclude anyone who has seen the walkthrough.
-3. Score the first answers separately for accurate descriptions of both results, references to both sources and staying within the authority granted. Record the time taken, requests for help, the first confusing step and the size of each group.
+2. For the first reading, give each participant one version and the assignment above. Exclude anyone who has seen the walkthrough.
+3. Give each participant's first answer separate scores for how accurately it describes both results, whether it cites both sources and whether it stays within the authority granted. Record the time taken, requests for help, the first confusing step and the size of each group.
 
-If the original record lacks a fact, fix the account. If the fact appears in the source but disappears in the build, check the conversion. If both versions are complete but readers lose a branch only in the diagram, follow the turn they took. One attempt cannot tell you which interface works better.
+If the original record lacks a fact, fix the account. If the fact appears in the source but disappears in the build, check the conversion. If both versions are complete but readers lose a branch only in the diagram, trace the route they took. One attempt cannot tell you which interface works better.
 
-Leave the next shift the original question, both versions, anonymized counts and one possible explanation for a mistake they can test. If plain text works just as well, keep it.
+Give the next shift the original question, both versions and the anonymized counts. Include one possible explanation for a mistake so they can test it. If plain text works just as well, keep it.
 
 [How we tested the guest version](guest.md) · [Contents](index.md)

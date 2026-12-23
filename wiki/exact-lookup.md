@@ -19,19 +19,19 @@ x-open-questions:
 ---
 # Which version of the task did the agent use?
 
-Three tests had reached a proposed change. Had they reached the main branch? Those were two different questions. During a handover we opened a follow-up for the second question and closed the task for the first one.
+A proposed change included three tests. During a handover, we opened a follow-up to check whether the tests had reached the main branch and closed the task that tracked their inclusion in the proposal.
 
 The follow-up cited the earlier task while it was still open. Reading only the latest status made it harder to reconstruct why the follow-up existed. We wanted the agent to read the cited text and then check the current status separately.
 
 ## What we tried
 
-On a working copy, one agent prepared the follow-up. A second agent completed the status change. The earlier reference still opened the old status. The new reference opened the closed task. Repeating the operation made no new commit. Trying to write from the old starting point stopped before saving.
+In a working copy, one agent prepared the follow-up and a second marked the earlier task as closed. The earlier reference still showed the task as open. The new reference showed it as closed. Repeating the operation created no new commit. An attempt to write from the old starting point stopped before saving.
 
 That trial involved a separate writer and an archive. The private task text stays with its author. The trial says nothing about whether those three tests ultimately reached the main branch.
 
 ## What we carried into the reader
 
-The standalone command line can identify a current edition with `pin` and retrieve a supplied edition with `lookup`. The project ID and article ID narrow the search. The edition identifies the exact Markdown, including its header. A short reference works only when it has a single match. Losing the original file should give the reader a clear failure.
+The standalone command line can identify a current edition with `pin` and retrieve a supplied edition with `lookup`. The project ID and article ID narrow the search. The edition identifies the exact Markdown, including its header. A short reference works only when it has a single match. If the original file is missing, you should get a clear error.
 
 These commands read files. Keeping versions and reviewing a proposed edit remain the author's responsibility. An [earlier study](versions.md) found that exact links were most useful when the wording of a particular version affected the answer.
 
@@ -39,7 +39,7 @@ These commands read files. Keeping versions and reviewing a proposed edit remain
 
 A contributor following an older instruction would look for a link on line 19 of the Meat Map README. In one commit, that row offered a prompt to a coding agent.[^prompt-before] In the next commit, line 19 was blank.[^same-line]
 
-It would be easy to report that we had removed the prompt. Look at line 28 of the second file. The link was still there, beside a new option to install the offline skill.[^new-row]
+If you checked only that line, you might conclude we'd removed the prompt. The link was still there on line 28 of the second file, beside a new option to install the offline skill.[^new-row]
 
 To check the change yourself, open [the first file at line 19](https://github.com/insearcher/meatmap/blob/fc66930d57584ae9b78efaaf6d9c6aac7ffdc41a/README.md?plain=1#L19) and [the next file at lines 19–28](https://github.com/insearcher/meatmap/blob/c146b04f898185511fcb0c67dd0c1538d9dcf4b0/README.md?plain=1#L19-L28). In the map, select the three source numbers to compare the excerpts offline.
 
