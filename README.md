@@ -23,6 +23,8 @@ The [ferry handover](wiki/repeat-lookup.md) needs a second reader. You can try i
 
 ## Reading the material
 
+[Did the prompt disappear?](https://insearcher.github.io/meatmap-history/#article/exact-lookup/?section=did-the-prompt-disappear) Open sources **1**, **2** and **3**. Two versions of a README show how a blank line can lead you to the wrong conclusion. [Read the example on GitHub](wiki/exact-lookup.md#did-the-prompt-disappear).
+
 [Open **After the decision** in the team review](https://insearcher.github.io/meatmap-history/#article/packet/?section=after-the-decision&question=two-checks). The map highlights the handover question. To share another passage, choose **… → Share a link**, select a heading and use **Copy link**.
 
 The [wiki](wiki/index.md) contains ordinary Markdown pages in Open Knowledge Format (OKF). Follow their relative links without installing an app. The [navigation file](story.json) describes sections, short labels and paths grouped by question. Two pages being neighbors on a path does not by itself establish a dependency between the tasks.
@@ -38,6 +40,14 @@ python3 -IB okf/build.py ../meatmap-history/story.json --map ./map.mjs -o ../his
 ```
 
 Open `history-map/index.html` in a browser. The build includes 37 pages. To try the exercise without hints, follow the assignment link above first. The overview shows the walkthrough titles too.
+
+### Rebuild with the three source excerpts
+
+A build from the two ZIP files preserves the source identifiers. It cannot check old Git objects. To reproduce the excerpts in the published map, use a local Git checkout of Meat Map that contains both cited commits.
+
+Read the three identifiers in [the article header](wiki/exact-lookup.md) and review the file and line numbers. Following the [verification guide](https://github.com/insearcher/meatmap/blob/main/okf/README.md#check-an-exact-revision-offline), make a trusted policy outside the wiki. Set `repo` to your checkout, `github` to `insearcher/meatmap`, and `includeLines` to `true`. List all three reviewed identifiers in `references`. Keep the policy local.
+
+Run the build above with `--citation-policy /path/to/policy.json`. In the **Did the prompt disappear?** section, check that source 2 shows an empty line and source 3 contains the link. A match proves which file supplied the excerpt. The interpretation is up to the reader.
 
 ## About this edition
 
