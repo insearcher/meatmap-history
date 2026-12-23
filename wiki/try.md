@@ -4,9 +4,13 @@ title: "Your first shift back"
 ---
 # Your first shift back
 
+On the map, open **A team review**. Read **Report access** and **Installed rules** separately. Leave **The walkthrough** for last.
+
 You only need this page and [the account of the team checks](packet.md) for a first attempt. Allow a few minutes. You can work offline, without the app or the author's help.
 
 ## Your assignment
+
+Two checks were marked done. Were our agents actually using the new rules?
 
 You have just returned to the project. A colleague asks you to brief the next shift. What would you tell them about the current state of the project? What would you suggest doing now? Show what supports your answer.
 

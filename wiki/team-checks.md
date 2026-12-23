@@ -8,7 +8,9 @@ This is the walkthrough for [your first shift back](try.md). The [account of the
 
 We wanted to see whether we could maintain a shared history while team proposals were under review. One participant proposed new working rules. The coordinator reviewed these separately and proposed updating the project history. Until the owner decided, readers had access to the previously approved version.
 
-Merging both changes raised two questions.
+## Read both findings
+
+[Report access](access.md) and [Installed rules](installed.md) separate two rows of [one public reconstruction](https://github.com/insearcher/meatmap-history/blob/01fcf06674d8fa4c5b5f1a4a12978cf05c0757fd/wiki/packet.md#after-the-decision). Each check answers a different question.
 
 | What we checked | Finding | Limit of the finding |
 | --- | --- | --- |
@@ -16,6 +18,8 @@ Merging both changes raised two questions.
 | Instructions in effect | The shared branch had the new rules. Agents on the installation we checked still received the old ones. | We could neither declare the rollout complete nor draw conclusions about other installations. |
 
 Both checks were complete. Where and when to put the new rules into effect remained open. A team member could explain the discrepancy and ask which installations the update should cover. Changing the instructions required a decision from the person responsible. Afterward the team should check what a fresh session loads.
+
+[Pass on the next assignment](next-shift.md)
 
 ## What the map showed
 

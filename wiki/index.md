@@ -17,6 +17,8 @@ We built Meat Map so that someone returning to a project could trace the reasons
 
 **To try a handover yourself**, read the [assignment](try.md) and [the team's account of the checks](packet.md). You can use those two pages alone. Save the [walkthrough](team-checks.md) for later.
 
+**To see two agents work from files**, start with [the first delivery](first-handoff.md), [what the next agent changed](second-handoff.md) and [three links that disappeared during a rebuild](rebuild-check.md).
+
 ## From assignment to decision
 
 - [How the project began](first-shift.md)
@@ -72,6 +74,12 @@ We built Meat Map so that someone returning to a project could trace the reasons
 - [Which version of the task did the agent use?](exact-lookup.md)
 - [Can a second reader recover the original sailing time?](repeat-lookup.md)
 
+- [A review across 664 OpenSpec Markdown files](openspec-review.md)
+
 ## Reading the evidence
 
 These pages retell decisions, observations and experiments from the author's perspective. Counts come from different stages and sets of material. We identify teaching examples in the text. The private source records remain with their authors. You can follow the reasoning and repeat the exercise here. Reproducing every measurement independently would require the original material.
+
+## About this reading edition
+
+[The story of Meat Map](https://github.com/insearcher/meatmap-history/blob/01fcf06674d8fa4c5b5f1a4a12978cf05c0757fd/wiki/index.md) by insearcher, © 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This AI-assisted adaptation separates [report access](access.md) and [installed rules](installed.md), links them to the walkthrough and adds a [next assignment](next-shift.md) and a [new OpenSpec test](openspec-review.md). The source accounts are reconstructions. Material at external links retains its own terms.

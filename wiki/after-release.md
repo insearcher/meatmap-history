@@ -19,6 +19,11 @@ For a new experiment, start with a question someone else can answer. Describe th
 - [Which task did the decision cite?](exact-lookup.md) An agent needs the earlier text even though the task is now closed.
 - [Try the handover yourself](repeat-lookup.md). Change one departure time, then ask a second reader to find the original.
 
+- [From two notes to a working map](first-handoff.md). A coding agent separated the evidence for two checks.
+- [A second agent without the chat](second-handoff.md). Compare both versions and open the earlier answer.
+- [Three missing relationships](rebuild-check.md). Why a complete page count was misleading.
+- [The OpenSpec case](openspec-review.md). Trace a patch decision across archived and current requirements.
+
 When you have something to share, open a pull request against the repository containing the change. Link a related issue or pull request across the two repositories. Keep private discussions and personal details out of both. If a reader cannot inspect a source, say which part they can still check.
 
 [Why we separated the reader](viewer.md) · [Contents](index.md)

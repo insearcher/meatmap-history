@@ -16,7 +16,10 @@
     "reports",
     "try",
     "packet",
+    "access",
+    "installed",
     "team-checks",
+    "next-shift",
     "routes",
     "guest",
     "zoom-and-topics",
@@ -46,7 +49,11 @@
     "desktop-panels",
     "release-language",
     "exact-lookup",
-    "repeat-lookup"
+    "repeat-lookup",
+    "openspec-review",
+    "first-handoff",
+    "second-handoff",
+    "rebuild-check"
   ],
   "pages": {
     "story/index.md": {
@@ -83,13 +90,28 @@
       "id": "packet",
       "short": "A team review",
       "parent": "try",
-      "why": "Use this sequence of events to prepare your own answer."
+      "why": "Use this sequence of events to prepare your own answer.",
+      "origin": "reconstructed"
     },
     "story/team-checks.md": {
       "id": "team-checks",
       "short": "The walkthrough",
       "parent": "try",
-      "why": "Compare your answer with both findings and identify the decision still needed."
+      "why": "Compare your answer with both findings and identify the decision still needed.",
+      "role": "synthesis",
+      "origin": "reconstructed",
+      "links": [
+        {
+          "from": "access",
+          "rel": "supports",
+          "why": "The report files matched. File access does not establish which rules a session loaded."
+        },
+        {
+          "from": "installed",
+          "rel": "supports",
+          "why": "The merged rules were missing from the inspected installation. The deployment question stays open."
+        }
+      ]
     },
     "story/routes.md": {
       "id": "routes",
@@ -278,6 +300,84 @@
       "short": "Repeat the handover",
       "parent": "exact-lookup",
       "why": "Test both the missing source and the restored edition with a fictional timetable."
+    },
+    "story/access.md": {
+      "id": "access",
+      "short": "Report access",
+      "parent": "packet",
+      "role": "report",
+      "why": "Isolate the file-access check in the team review.",
+      "origin": "reconstructed",
+      "state": "done",
+      "textKind": "summary"
+    },
+    "story/installed.md": {
+      "id": "installed",
+      "short": "Installed rules",
+      "parent": "packet",
+      "role": "report",
+      "why": "Isolate the check of the installed instructions.",
+      "origin": "reconstructed",
+      "state": "done",
+      "textKind": "summary"
+    },
+    "story/next-shift.md": {
+      "id": "next-shift",
+      "short": "Next assignment",
+      "parent": "try",
+      "role": "question",
+      "why": "Leave the next check open for the person responsible.",
+      "origin": "reconstructed",
+      "links": [
+        {
+          "from": "team-checks",
+          "rel": "follows",
+          "why": "The unresolved rollout requires a scope decision and a check in a fresh session."
+        }
+      ]
+    },
+    "story/openspec-review.md": {
+      "id": "openspec-review",
+      "short": "Testing OpenSpec",
+      "parent": "after-release",
+      "role": "report",
+      "why": "Test a public handover on a project with an archive.",
+      "state": "done",
+      "textKind": "original"
+    },
+    "story/first-handoff.md": {
+      "id": "first-handoff",
+      "short": "First agent",
+      "parent": "after-release",
+      "why": "Reconstruct a decision from two public notes.",
+      "role": "report",
+      "state": "done",
+      "textKind": "original"
+    },
+    "story/second-handoff.md": {
+      "id": "second-handoff",
+      "short": "Second agent",
+      "parent": "after-release",
+      "why": "Compare the old answer with the new evidence and recover the original.",
+      "role": "report",
+      "state": "done",
+      "textKind": "original",
+      "links": [
+        {
+          "from": "first-handoff",
+          "rel": "follows",
+          "why": "The second agent resumed from the files and recovered the first handover from the archive."
+        }
+      ]
+    },
+    "story/rebuild-check.md": {
+      "id": "rebuild-check",
+      "short": "Three missing links",
+      "parent": "after-release",
+      "why": "Check that a fresh build preserves why both reports mattered.",
+      "role": "report",
+      "state": "done",
+      "textKind": "original"
     }
   },
   "views": {
@@ -303,7 +403,22 @@
           "members": [
             "try",
             "packet",
-            "team-checks"
+            "access",
+            "installed",
+            "team-checks",
+            "next-shift"
+          ]
+        },
+        {
+          "id": "agent-handoff",
+          "title": "Can another agent continue without the chat?",
+          "tag": "Handover",
+          "members": [
+            "history",
+            "after-release",
+            "first-handoff",
+            "second-handoff",
+            "rebuild-check"
           ]
         },
         {
@@ -360,7 +475,8 @@
             "desktop-panels",
             "release-language",
             "exact-lookup",
-            "repeat-lookup"
+            "repeat-lookup",
+            "openspec-review"
           ]
         }
       ]

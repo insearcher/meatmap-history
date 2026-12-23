@@ -10,6 +10,18 @@ We built Meat Map to help answer questions like this. Follow a decision back to 
 
 **[Get the reader](https://github.com/insearcher/meatmap)** · [How the standalone version came about](wiki/viewer.md)
 
+## How one agent handed work to another
+
+[Watch the 53-second demo](https://insearcher.github.io/meatmap-history/demos/handover.mp4) · [Read the captions](docs/demos/handover.vtt) · [Explore the updated map](https://insearcher.github.io/meatmap-history/demos/handoff.html#article/handover/?question=checks) · [Replay both builds](handoff/)
+
+Two public notes became 11 linked articles. A second agent picked up the files without the first conversation, read two more notes and revised three articles. Can you find the original answer in the updated project?
+
+- [What the first agent received](wiki/first-handoff.md)
+- [How the second agent recovered the old answer](wiki/second-handoff.md)
+- [Why a successful rebuild lost three relationships](wiki/rebuild-check.md)
+
+For a larger codebase, [explore the OpenSpec example](https://insearcher.github.io/meatmap-history/demos/openspec.html#article/corpus/?section=find-a-topic&question=explore). Compare the requirement in the archive with the live one at the selected revision. [What we indexed](wiki/openspec-review.md) · [Rebuild the example](https://github.com/insearcher/meatmap/tree/main/examples/openspec).
+
 ## Work in progress
 
 Read [where development continues](wiki/after-release.md). The [product repository](https://github.com/insearcher/meatmap) holds the code and tests. Here we record experiments, decisions and open questions. To contribute, choose a question, describe what you tried, link an exact revision and explain what result would change your conclusion. Open a pull request here for the account of the work. Link any related product change.
@@ -33,13 +45,13 @@ We retell real events and identify teaching examples separately. Measurements re
 
 ## Build the history map
 
-Download both repository archives and unpack them into adjacent folders named `meatmap` and `meatmap-history`. You need Node.js 22 or later, Python 3.10 or later and PyYAML. From the `meatmap` folder, run this command.
+Use Meat Map v0.4.0-alpha.16 or later for explicit evidence links. Download both repository archives and unpack them into adjacent folders named `meatmap` and `meatmap-history`. You need Node.js 22 or later, Python 3.10 or later and PyYAML. From the `meatmap` folder, run this command.
 
 ```sh
 python3 -IB okf/build.py ../meatmap-history/story.json --map ./map.mjs -o ../history-map
 ```
 
-Open `history-map/index.html` in a browser. The build includes 37 pages. To try the exercise without hints, follow the assignment link above first. The overview shows the walkthrough titles too.
+Open `history-map/index.html` in a browser. Expect 44 articles and 47 links, including four explicit relationships. The 15-article handover and the OpenSpec example are separate maps. Repeat the command with `--check` to check for stale output without replacing the files. To try the exercise without hints, follow the assignment link above first. The overview shows the walkthrough titles too.
 
 ### Rebuild with the three source excerpts
 
@@ -51,6 +63,8 @@ Run the build above with `--citation-policy /path/to/policy.json`. In the **Did 
 
 ## About this edition
 
-Written by [insearcher](https://github.com/insearcher) with help from AI agents who reconstructed the sequence of work, drafted the material, translated it into English and checked it. This is a thematic account. The first snapshot contained 840 working records. Only titles were available for 12 of them. The latest section follows the first public release through desktop layout, language checks and a test of exact references.
+Written by [insearcher](https://github.com/insearcher) with help from AI agents who reconstructed the sequence of work, drafted the material, translated it into English and checked it. This is a thematic account. The first snapshot contained 840 working records. Only titles were available for 12 of them. The latest section follows the first public release through desktop layout, language checks and a test of exact references, a handover between coding agents and the rebuild that lost three relationships.
 
 The text and navigation are available under [CC BY 4.0](LICENSE.md). The page itself includes the [distribution terms for the reader and its logo](https://github.com/insearcher/meatmap/blob/623b0adc48191b672df7bcb5716fa03efb9bdf1e/NOTICE.md).
+
+The [handover projects](handoff/), caption text and edited recording adapt this history under the same CC BY 4.0 terms. The recording includes real browser views and typeset command output. OpenSpec excerpts and data © 2025 FISSION AI INC retain their [MIT notice](docs/demos/LICENSE-OpenSpec.txt).
