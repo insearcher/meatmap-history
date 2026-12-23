@@ -7,7 +7,7 @@ description: "How a team coordinating agents built a standalone reader and teste
 
 **[Explore the development map](https://insearcher.github.io/meatmap-history/)** · [Neurosouz community map](https://meatmap.neurosouz.com/)
 
-An account by the project author, current as of December 22, 2026.
+An account by the project author, updated December 23, 2026.
 
 Several agents worked on a task while you were away. A month later, you open the map and see two completed checks. What can the next shift take on, and why?
 
@@ -63,6 +63,14 @@ We built Meat Map so that someone returning to a project could trace the reasons
 - [How the article got in the way of the map](mobile.md)
 - [Checking the highlight after switching articles](highlight.md)
 - [A phone test for the next contributor](phone-test.md)
+
+## Continuing development in public
+
+- [Where work on Meat Map goes after the first release](after-release.md)
+- [Why one pixel mattered when opening the second panel](desktop-panels.md)
+- [Why a passing check missed the text readers saw](release-language.md)
+- [Which version of the task did the agent use?](exact-lookup.md)
+- [Can a second reader recover the original sailing time?](repeat-lookup.md)
 
 ## Reading the evidence
 

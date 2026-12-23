@@ -10,6 +10,12 @@ We built Meat Map to help answer questions like this. Follow a decision back to 
 
 **[Get the reader](https://github.com/insearcher/meatmap)** · [How the standalone version came about](wiki/viewer.md)
 
+## Work in progress
+
+Read [where development continues](wiki/after-release.md). The [product repository](https://github.com/insearcher/meatmap) holds the code and tests. Here we record experiments, decisions and open questions. To contribute, choose a question, describe what you tried, link an exact revision and explain what result would change your conclusion. Open a pull request here for the account of the work. Link any related product change.
+
+The [ferry handover](wiki/repeat-lookup.md) needs a second reader. You can try it offline with the product source.
+
 ## Two ways to try it
 
 - **Reconstruct a decision.** Read the [handover assignment](wiki/try.md) and [the account of the checks](wiki/packet.md). Write your own answer before opening the [walkthrough](wiki/team-checks.md).
@@ -29,10 +35,10 @@ Download both repository archives and unpack them into adjacent folders named `m
 python3 -IB okf/build.py ../meatmap-history/story.json --map ./map.mjs -o ../history-map
 ```
 
-Open `history-map/index.html` in a browser. The build includes 32 pages. To try the exercise without hints, follow the assignment link above first. The overview shows the walkthrough titles too.
+Open `history-map/index.html` in a browser. The build includes 37 pages. To try the exercise without hints, follow the assignment link above first. The overview shows the walkthrough titles too.
 
 ## About this edition
 
-Written by [insearcher](https://github.com/insearcher) with help from AI agents who reconstructed the sequence of work, drafted the material, translated it into English and checked it. This is a thematic account. The first snapshot contained 840 working records. Only titles were available for 12 of them. The last sections cover the release and the mobile reader.
+Written by [insearcher](https://github.com/insearcher) with help from AI agents who reconstructed the sequence of work, drafted the material, translated it into English and checked it. This is a thematic account. The first snapshot contained 840 working records. Only titles were available for 12 of them. The latest section follows the first public release through desktop layout, language checks and a test of exact references.
 
 The text and navigation are available under [CC BY 4.0](LICENSE.md). The page itself includes the [distribution terms for the reader and its logo](https://github.com/insearcher/meatmap/blob/623b0adc48191b672df7bcb5716fa03efb9bdf1e/NOTICE.md).

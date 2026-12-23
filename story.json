@@ -41,7 +41,12 @@
     "snapshot",
     "mobile",
     "highlight",
-    "phone-test"
+    "phone-test",
+    "after-release",
+    "desktop-panels",
+    "release-language",
+    "exact-lookup",
+    "repeat-lookup"
   ],
   "pages": {
     "story/index.md": {
@@ -242,6 +247,37 @@
       "short": "An iPhone test",
       "parent": "highlight",
       "why": "Try the first check on a physical device. The result is still open."
+    },
+    "story/after-release.md": {
+      "id": "after-release",
+      "short": "After the first release",
+      "parent": "history",
+      "why": "Find the repository where you can continue the work.",
+      "role": "synthesis"
+    },
+    "story/desktop-panels.md": {
+      "id": "desktop-panels",
+      "short": "Two panels",
+      "parent": "after-release",
+      "why": "See the screen sizes that prompted a change to the reader."
+    },
+    "story/release-language.md": {
+      "id": "release-language",
+      "short": "The release check",
+      "parent": "after-release",
+      "why": "Check the contents of the actual release archive and the finished map."
+    },
+    "story/exact-lookup.md": {
+      "id": "exact-lookup",
+      "short": "An earlier task",
+      "parent": "after-release",
+      "why": "Follow a real handover that depended on an earlier version of a task."
+    },
+    "story/repeat-lookup.md": {
+      "id": "repeat-lookup",
+      "short": "Repeat the handover",
+      "parent": "exact-lookup",
+      "why": "Test both the missing source and the restored edition with a fictional timetable."
     }
   },
   "views": {
@@ -256,7 +292,8 @@
         "format",
         "method",
         "authors",
-        "viewer"
+        "viewer",
+        "after-release"
       ],
       "paths": [
         {
@@ -312,6 +349,19 @@
             "contribution",
             "community"
           ]
+        },
+        {
+          "id": "after-release",
+          "title": "How can I continue work on the public reader?",
+          "tag": "After release",
+          "members": [
+            "history",
+            "after-release",
+            "desktop-panels",
+            "release-language",
+            "exact-lookup",
+            "repeat-lookup"
+          ]
         }
       ]
     },
@@ -360,6 +410,11 @@
     "viewer": {
       "initial": "viewer",
       "title": "How does reading on a phone work?",
+      "groups": []
+    },
+    "after-release": {
+      "initial": "after-release",
+      "title": "Where does development continue?",
       "groups": []
     }
   }
