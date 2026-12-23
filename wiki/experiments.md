@@ -1,35 +1,37 @@
 ---
 type: "note"
-title: "Когда сводки достаточно"
+title: "When a summary is enough"
 ---
-# Когда сводки достаточно
+# When a summary is enough
 
-Сначала несколько агентов разбирали один вымышленный случай разными способами. Выяснилось, как легко добавить лишний вывод. Если в отчёте описана одна площадка, об остальных из него ничего не известно. По четырём ответам на один пример выбрать инструмент было невозможно.
+First, several agents tried different approaches to the same fictional case. We saw how easy it was to draw an extra conclusion. A report covering one site tells us nothing about the others. Four answers on a single example gave us too little evidence to choose a tool.
 
-## Сводка и история на одном проекте
+## Summary and history on one project
 
-Для сравнения взяли снимок истории участия в открытой разработке. В нём было 196 статей и 490 связей. Десять новых сессий получили четыре вопроса. В каждом из пяти вариантов было по две попытки, на каждую до 14 обращений и 48 тысяч знаков выдачи. За два прохода можно было подтвердить 32 факта.
+We took a snapshot of a project about contributing to open source. It had 196 articles and 490 links. Ten fresh sessions received four questions. We ran two trials for each of five conditions, allowing up to 14 requests and 48,000 characters of output per trial. Across two trials there were 32 facts to verify.
 
-| Что было доступно | Подтверждено | Среднее время на четыре ответа |
+| Material available | Verified facts | Mean time for four answers |
 | --- | --- | --- |
-| Статьи и ссылки | 30 из 32 | 68,0 с |
-| Статьи со сводкой | 30 из 32 | 50,6 с |
-| Описание истории и связей со статьями | 30 из 32 | 67,6 с |
-| История с отдельной командой перехода | 30 из 32 | 63,0 с |
-| Сводка, история и команда | 31 из 32 | 64,2 с |
+| Articles and links | 30 of 32 | 68.0 s |
+| Articles with a summary | 30 of 32 | 50.6 s |
+| Articles with an account of the history and its links | 30 of 32 | 67.6 s |
+| History with a dedicated navigation command | 30 of 32 | 63.0 s |
+| Summary, history and command | 31 of 32 | 64.2 s |
 
-Разницу в один балл дало упоминание об изменении напоминания. Условие попадало в выдачу и у других участников. В основных прогонах никто из четырёх агентов с отдельной командой ей не воспользовался. При обязательном переходе в дополнительной серии обе группы получили 30 из 32.
+The extra point came from mentioning a change to a reminder. Other participants also saw that condition in their results. None of the four agents with the dedicated command used it in the main trials. In an additional series that required using it, both groups scored 30 of 32.
 
-По двум попыткам нельзя обещать экономию времени. Стоимость поддержания сводки не измеряли.
+Two trials cannot establish a time saving. We did not measure what it cost to maintain the summary.
 
-## Во что обходится запись
+## The cost of writing
 
-Ещё в одном опыте на шести парах агентов учитывали время записи, ответа и продолжения вместе. Для обычной Wiki с Git среднее составило 193 секунды, с дополнительной инструкцией — 220, с программой для указания редакции — 247. На каждый способ пришлось две попытки одного сценария. По первоначальной оценке в каждом способе была одна передача без неподтверждённых деталей. При требовании явно оговорить отсутствие доказательства исправления ошибки ни одна передача не прошла целиком. Такой опыт не даёт надёжной оценки повседневных затрат.
+Another experiment with six pairs of agents timed writing, answering and continuing the work together. An ordinary wiki with Git averaged 193 seconds. Adding instructions took the average to 220 seconds, and using a program to specify revisions took it to 247. Each approach had two attempts at one scenario.
 
-## Пять открытий на вопрос
+By our original scoring, each approach produced one handover without unsupported details. When we required an explicit statement that there was no evidence of a bug fix, no handover passed in full. This trial gives us no reliable estimate of everyday costs.
 
-В другом опыте шесть агентов отвечали на шесть вопросов об истории разработки. В каждом варианте подтвердились все 54 обязательных факта. Однако в девяти ответах о прошлом с точной ссылкой удалось показать, на какую редакцию опирался автор. При обычных ссылках ни в одном из девяти ответов этого показать не удалось.
+## Five document opens per question
 
-Оба результата полезны одновременно. Для вопроса о текущей работе можно начать со сводки. Для спора о том, какое условие действовало в момент решения, нужно проверить основание. [Когда стоит указывать точную редакцию?](versions.md)
+In another trial six agents answered six questions about development history. Each condition confirmed all 54 required facts. In nine answers about the past, an exact reference made it possible to show which revision the author had used. With ordinary links, none of the nine answers could show that.
 
-[С чего начались сравнения](alternatives.md) · [Как сделать короткую запись](method.md) · [Оглавление](index.md)
+Both results matter. For a question about current work, start with the summary. When people disagree about a condition that applied at decision time, check the evidence. [When should a reference identify the exact revision?](versions.md)
+
+[Our first comparisons](alternatives.md) · [Writing a short record](method.md) · [Contents](index.md)

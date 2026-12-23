@@ -1,23 +1,23 @@
 ---
 type: "note"
-title: "Что читатель узнаёт из карточки"
+title: "What a card tells the reader"
 ---
-# Что читатель узнаёт из карточки
+# What a card tells the reader
 
-По карте уже можно было проследить ход выпуска. Но заголовок о трёх принятых проверках не говорил, что именно проверяли. А сообщение об успешной установке было слабой отправной точкой для человека, который хотел понять причину изменения.
+We could already follow a release on the map. A title saying that three checks had passed review told us little about what they tested. A successful installation made a poor starting point for anyone trying to understand why we made a change.
 
-Мы попробовали писать в заголовке предмет или вопрос, а состояние работы показывать отдельно. На связи между карточками появилось объяснение. Соседство по времени и причина изменения могут вести к разным документам.
+We tried naming the subject or question in the title and showing status separately. We added an explanation to the link between cards. The previous event and the reason for a change can lead to different documents.
 
-## Что потерялось при сокращении
+## What the summary left out
 
-Владелец оценил общий вид графа, но по отдельным статьям ему не хватало деталей. При подготовке короткой заметки можно опустить таблицу, условие измерения или оговорку о том, чего исполнитель не проверял. Проверка файла подтвердит, что читатель получил эту заметку целиком.
+The owner liked the overview but wanted more detail in individual articles. A short note can omit a table, a measurement condition or a limit on what the person checked. A file check will still confirm that the reader received the entire note.
 
-Поэтому мы стали различать полный текст, пересказ, ссылку на оригинал и материал, чей статус ещё нужно выяснить. Когда оригинал доступен, можно сравнить его с переданной статьёй. В командной пробе такое сравнение обнаружило пропущенную строку. Если оригинал недоступен, это ограничение нужно показать рядом с выводом.
+We began distinguishing full text, a summary, a link to an original and material whose status we had yet to establish. When the original is available, we can compare it with the article we handed over. That comparison caught a missing line in a team trial. When the original is unavailable, the reader should see that limitation beside the conclusion.
 
-## Как проверяли на существующей работе
+## Testing on existing work
 
-Сначала восстановили один путь по архиву, затем попробовали описать несколько направлений. Удачный проход по знакомому маршруту ничего не говорит о брошенных вариантах. Для следующей пробы выбрали конкретный результат, прошли к его основаниям, затем проверили, какие вопросы остались открытыми и что сохранилось после ещё одной правки.
+We first reconstructed one path from the archive and then tried covering several areas. Following a familiar path successfully tells us little about the alternatives people abandoned. For the next trial we chose a specific result, traced its evidence, identified unresolved questions and checked what survived one more edit.
 
-Так появился [эпизод с двумя проверками после слияния](team-checks.md). Чтобы сначала разобраться самостоятельно, откройте [задание без разбора](try.md).
+That led to [two checks after a merge](team-checks.md). To try it yourself first, open the [assignment without the walkthrough](try.md).
 
-[Как читатель получает файл](reader.md) · [Оглавление](index.md)
+[How the file reaches the reader](reader.md) · [Contents](index.md)

@@ -1,27 +1,27 @@
 ---
 type: "note"
-title: "Как дать доступ к одной Wiki и сохранить границы другой"
+title: "Sharing one wiki while keeping another private"
 ---
-# Как дать доступ к одной Wiki и сохранить границы другой
+# Sharing one wiki while keeping another private
 
-Когда мы стали обсуждать обмен между проектами, у общей базы появилось неудобное свойство. Участник может разрешить показать вывод, но сохранить у себя исходную работу. Если все документы заранее скопировать в один пакет, кнопка скрытия источника не вернёт автору контроль над копией.
+As we discussed sharing work across projects, we saw a drawback of putting everything in a shared database. Someone may agree to share a conclusion while keeping the underlying work private. Once a bundle includes copies of all the documents, a button to hide the source cannot give the author control of those copies again.
 
-## Два места для знаний
+## Two places for knowledge
 
-Мы выбрали один каталог для общей библиотеки в OKF и самостоятельных авторских Wiki. Общий материал можно вести прямо в библиотеке. Для авторской работы в библиотеке достаточно согласованного описания и ссылки на вход. Статьи остаются у автора. Пользователь открывает их со своими правами.
+We chose one catalog for a shared OKF library and independent author wikis. Contributors can maintain common material directly in the library. For work an author hosts elsewhere, the library only needs an approved description and an entry link. The articles stay with the author. Readers use their own access rights to open them.
 
-На первом этапе решили обойтись репозиториями Git. Библиотека знаний и инструменты для агентов выпускаются отдельно. Общий сервер и совместный поисковый сервис отложили. К этому вопросу можно вернуться, если понадобится поиск, учитывающий разные права читателей.
+For the first stage, Git repositories were enough. We release the library and the agent tools separately. We deferred a shared server and a joint search service. We can revisit that decision if we need search that respects different readers' permissions.
 
-## Что показали пробы
+## What the trials showed
 
-В локальной модели с двумя читателями после правки оба могли открыть новую редакцию. После отзыва доступа у одного новый запрос больше не возвращал материал. У другого доступ сохранился. Уже сохранённая копия осталась у первого. Если закрытым должен быть даже факт существования источника, открытая карточка в каталоге не подходит.
+In a local model with two readers, both could open a new revision after an edit. After we revoked access for one reader, a fresh request from that reader no longer returned the material. The other reader kept access. The first still had a copy saved earlier. If even the existence of a source must remain private, a public catalog card is unsuitable.
 
-В другой пробе обновление статьи у автора не потребовало правки библиотеки. Получатель без доступа увидел явный пропуск. Для одной настоящей Wiki вход существовал только в локальной ветке. Общедоступного перехода из этого получить было нельзя.
+In another trial the author could update an article without editing the library. A recipient without access saw a clear indication of missing content. For one real wiki the entry point existed only on a local branch. We could not offer that as a public link.
 
-## Как сошлись две правки
+## How two changes came together
 
-Предложения о добавлении общего раздела и внешней Wiki по отдельности проходили проверки, но оба меняли последнюю строку оглавления. Разделы развели по разным местам и повторили проверку порядка применения. Поддержка авторских Wiki появилась в правилах библиотеки и в инструментах для агентов. Из двух примеров в библиотеку вошёл общий учебный раздел. Отдельный авторский пример остался локальным.
+Proposals for a shared section and an external wiki passed their checks individually, but both touched the last line of the contents. We put the sections in different places and retested both orders of application. The library rules and the agent tools gained support for author wikis. Of the two examples, the shared teaching section entered the library. The separate author's example stayed local.
 
-Затем возник вопрос о содержании. [Сможет ли участник продолжить реальную работу по учебным страницам?](contribution.md)
+That raised a question about content. [Could someone pick up real work from teaching pages?](contribution.md)
 
-[Почему версии важны](versions.md) · [Оглавление](index.md)
+[Why revisions matter](versions.md) · [Contents](index.md)

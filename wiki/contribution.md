@@ -1,25 +1,25 @@
 ---
 type: "note"
-title: "Как передать опыт работы над открытым кодом"
+title: "Passing on experience from open source work"
 ---
-# Как передать опыт работы над открытым кодом
+# Passing on experience from open source work
 
-В общей библиотеке появились три учебные страницы. Они показывали, как от темы перейти к вопросу и практике на примере меню файлов. Но участник, который хотел продолжить исследование, не мог узнать, какие задачи уже проверяли, от каких вариантов отказались и на чём остановились.
+The shared library started with three teaching pages. A file menu example showed how to go from a topic to a question and a practice. Someone wanting to continue the research still had no way to tell which tasks we had checked, which options we had discarded or where we had stopped.
 
-Это изменило требование к открытой истории. Разрешённые реальные события и результаты стоит сохранять. Закрытые подробности нужно убирать, учебные замены обозначать явно. Решение о том, что можно раскрыть, остаётся за владельцем материала.
+We changed what we expected of a public history. Preserve real events and results that the owner allows us to share. Remove private details and identify teaching substitutions explicitly. The owner of the material decides what to disclose.
 
-## Что нашёл следующий читатель
+## What the next reader found
 
-При подготовке этой истории проверяли 196 текущих статей и 37 архивных редакций. В результате получилось 18 страниц для чтения. Часть записей передавала только способ проверки, решение или обезличенный вывод.
+We reviewed 196 current articles and 37 archived revisions for the open source account. We ended up with 18 pages. Some records contributed only a test method, a decision or an anonymized finding.
 
-Читатель восстановил, как выбирали задачи и почему итоги в разных проектах различались. Чтобы продолжить одну из проверок, ему понадобилась отдельная страница с условиями. В другом разборе упоминались шесть файлов. Сверяли пять. Файл с тестами диалога служил иллюстрацией. Эти две границы пришлось явно дописать.
+A reader reconstructed how we chose tasks and why outcomes differed between projects. To continue one check, they needed a separate page describing the conditions. Another account mentioned six files. We had compared five. The dialog test file was an illustration. We made both qualifications explicit.
 
-После правки хватило пары страниц, чтобы восстановить версию, условия среды, контроль двух проектов, порядок ручного повтора и точку остановки. Повторно читал уже знакомый с материалом участник. Сам опыт при этом не запускали.
+After the edit, two pages were enough to recover the version, environment, comparison across two projects, manual steps and stopping point. The person rereading them already knew the material. We did not rerun the experiment.
 
-## Что перешло в эту Wiki
+## What we carried over to this wiki
 
-Обновление правила библиотеки и выпуск истории работы над открытым кодом проверяли по отдельности. Открытая история получила собственный вход и задание для продолжения. Рабочая память проекта осталась закрытой.
+We checked the library rule change and the release of the open source account separately. The public history got its own entry point and a follow-up assignment. The project's working records stayed private.
 
-Здесь мы тоже разделили [задание](try.md) и [необходимые для него условия](packet.md). Для проверки понимания достаточно этих двух страниц. Для независимого подтверждения исходных измерений такого пересказа мало.
+Here too we separated [the assignment](try.md) from [the information needed to complete it](packet.md). Two pages are enough to test understanding. Independent verification of the original measurements would require more than this account.
 
-[Как устроено авторское подключение](authors.md) · [Что осталось проверить в общей библиотеке](community.md) · [Оглавление](index.md)
+[Connecting an author's wiki](authors.md) · [What remains to test in the shared library](community.md) · [Contents](index.md)

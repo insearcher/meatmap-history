@@ -1,69 +1,69 @@
 ---
 okf_version: "0.3"
-title: "Как появилась Meat Map"
-description: "От координации агентов до автономного просмотрщика и проверки на телефоне."
+title: "How Meat Map came to be"
+description: "How a team coordinating agents built a standalone reader and tested it on small screens."
 ---
-# Как появилась Meat Map
+# How Meat Map came to be
 
-**[Открыть карту разработки](https://insearcher.github.io/meatmap-history/)** · [Карта Нейросоюза](https://meatmap.neurosouz.com/)
+**[Explore the development map](https://insearcher.github.io/meatmap-history/)** · [Neurosouz community map](https://meatmap.neurosouz.com/)
 
-Авторская история проекта. Состояние на 22 декабря 2026 года.
+An account by the project author, current as of December 22, 2026.
 
-Пока вас не было, несколько агентов работали над задачей. Через месяц вы открываете карту. Две проверки завершены. Что можно поручить следующей смене и почему?
+Several agents worked on a task while you were away. A month later, you open the map and see two completed checks. What can the next shift take on, and why?
 
-С этого вопроса удобно начать знакомство с Meat Map. Мы делали карту, чтобы после перерыва человек мог сам найти причину решения. По пути пришлось менять и интерфейс, и то, как команда оставляет за собой историю.
+We built Meat Map so that someone returning to a project could trace the reasons behind a decision on their own. Along the way we changed both the interface and the way the team recorded its work.
 
-**Как менялся просмотрщик.** Начните с [отделения кода от личной карты](viewer.md) или перейдите к [заданию для проверки на телефоне](phone-test.md).
+**To explore the reader**, start with [separating the code from the private map](viewer.md) or go straight to the [phone test](phone-test.md).
 
-**Для самостоятельной пробы** откройте [задание](try.md) и [хронику проверки](packet.md). Они читаются отдельно от остальной Wiki. [Разбор](team-checks.md) лучше оставить на потом.
+**To try a handover yourself**, read the [assignment](try.md) and [the team's account of the checks](packet.md). You can use those two pages alone. Save the [walkthrough](team-checks.md) for later.
 
-## От поручения до решения
+## From assignment to decision
 
-- [С чего началась Meat Map](first-shift.md)
-- [Почему прежний отчёт пропадал у следующего читателя](reader.md)
-- [Что теряется при сокращении отчёта](reports.md)
-- [Две проверки после слияния](team-checks.md)
+- [How the project began](first-shift.md)
+- [Why a previous report disappeared for the next reader](reader.md)
+- [What a summary can leave out](reports.md)
+- [Two checks after a merge](team-checks.md)
 
-## Как читатель движется по карте
+## Finding your way around the map
 
-- [Как найти статью, если забыл название](routes.md)
-- [Почему для гостевой пробы оставили всю историю](guest.md)
-- [Масштаб и выход из темы](zoom-and-topics.md)
-- [Как заметить работу среди завершённых карточек](cards.md)
-- [Переход между проектами и отложенная лента времени](projects.md)
-- [К какому вопросу относился ответ](replies.md)
-- [Несколько путей к одному выводу](questions.md)
+- [Finding an article when you forget its title](routes.md)
+- [Why the guest test used the full history](guest.md)
+- [Zooming and leaving a topic](zoom-and-topics.md)
+- [Spotting open work among completed cards](cards.md)
+- [Moving between projects and setting the timeline aside](projects.md)
+- [Which question did this reply answer?](replies.md)
+- [Several paths to one conclusion](questions.md)
 
-## Почему стали менять способ хранения
+## Why we changed how we stored the work
 
-- [Проверка готового поиска и редакторской Wiki](alternatives.md)
-- [Выбор OKF и браузерного чтения](format.md)
-- [Что было известно до завершения проверки](past.md)
-- [Как получать карточки из Wiki](editing.md)
-- [Чем полный перенос отличается от копии файлов](restoration.md)
-- [Одна рабочая история](one-history.md)
-- [Что поручить OpenWiki](openwiki.md)
+- [Trying an existing search tool and an editable wiki](alternatives.md)
+- [Choosing OKF and a browser reader](format.md)
+- [What was known before a check finished](past.md)
+- [Building cards from a wiki](editing.md)
+- [What a complete migration preserves beyond the files](restoration.md)
+- [A single working history](one-history.md)
+- [Which tasks to give OpenWiki](openwiki.md)
 
-## Что передать следующей смене
+## Preparing for the next shift
 
-- [Короткая запись без специального приложения](method.md)
-- [Когда сводки достаточно](experiments.md)
-- [Что даёт ссылка на точную редакцию](versions.md)
+- [A short record you can write without a special app](method.md)
+- [When a summary is enough](experiments.md)
+- [What a link to an exact revision buys you](versions.md)
 
-## Как поделиться опытом с другими авторами
+## Sharing work with other authors
 
-- [Своя Wiki и общая библиотека](authors.md)
-- [Как передать опыт работы над открытым кодом](contribution.md)
-- [Как проверить путь до первого вклада](community.md)
+- [An author's wiki and a shared library](authors.md)
+- [Passing on experience from open source work](contribution.md)
+- [Checking the path to a first contribution](community.md)
 
-## Как появился автономный просмотрщик
+## Building the standalone reader
 
-- [Почему код и личная карта живут отдельно](viewer.md)
-- [Как из нескольких Wiki получилась статическая карта](snapshot.md)
-- [Почему статья мешала осматривать карту](mobile.md)
-- [Зачем проверять подсветку после смены статьи](highlight.md)
-- [Задание следующему участнику с телефоном](phone-test.md)
+- [Why the code and the private map live apart](viewer.md)
+- [One static map from several wikis](snapshot.md)
+- [How the article got in the way of the map](mobile.md)
+- [Checking the highlight after switching articles](highlight.md)
+- [A phone test for the next contributor](phone-test.md)
 
-## Как читать свидетельства
+## Reading the evidence
 
-Здесь собраны авторские пересказы решений, наблюдений и опытов. Числа относятся к разным этапам и составам материалов. Учебные случаи отмечены в тексте. Закрытые первичные записи не входят в комплект. По этим страницам можно проверить логику выводов и повторить упражнение. Для независимого воспроизведения всех измерений понадобились бы исходные материалы.
+These pages retell decisions, observations and experiments from the author's perspective. Counts come from different stages and sets of material. We identify teaching examples in the text. The private source records remain with their authors. You can follow the reasoning and repeat the exercise here. Reproducing every measurement independently would require the original material.

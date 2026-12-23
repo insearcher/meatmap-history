@@ -1,27 +1,27 @@
 ---
 type: "note"
-title: "Один вывод, несколько путей"
+title: "One conclusion, several paths"
 ---
-# Один вывод, несколько путей
+# One conclusion, several paths
 
-Участник, который отвечает за отчёты, приходит к общему выводу через проверку файлов. Участник, который обновляет инструкции, приходит к нему с другой стороны. Если для каждого скопировать заключение, после поправки они рискуют читать разные ответы.
+The person responsible for reports reaches a shared conclusion through the file check. The person updating the instructions arrives from the other side. If we give each a copy of the conclusion, a later edit could leave them reading different answers.
 
-В четырёх пробных маршрутах оказалось 18 позиций и всего 13 разных статей. Мы попробовали держать статью в одном месте, подсвечивать разные пути к ней и возвращать читателя по пройденному пути. При переходе между вопросами соседние карточки оставались на месте.
+Four trial paths had 18 positions but only 13 distinct articles. We kept each article in one place, highlighted different paths to it and took readers back the way they came. Neighboring cards stayed in place as readers switched questions.
 
-## Сколько линий нужно
+## How many lines do we need?
 
-На обзоре несколько линий между одной парой тем заслоняли друг друга. Владелец поддержал объединение их в одну видимую линию. Если среди связей есть сплошная, она имеет приоритет. При раскрытии читатель должен получить все исходные отношения и их объяснения.
+Several lines between the same two topics obscured one another in the overview. The owner supported combining them into a single visible line. A solid link takes precedence if present. Expanding the group should restore every original relationship and its explanation.
 
-В одном опыте группировка по сходству текстов замкнула зависимости в круг. Когда при объединении учитывали исходные зависимости, удалось собрать 13 групп и сохранить порядок работы. Это ещё не показывает, удобны ли названия групп читателю.
+In one experiment, grouping texts by similarity introduced a dependency cycle. Taking the original dependencies into account let us form 13 groups while preserving the order of work. We still needed to find out whether readers understood the group names.
 
-Группировать автоматически оказалось сложнее. В одной симуляции полного перестроения при добавлении статей сменились 18 из 245 ранее назначенных мест за три обновления. Даже разумная новая группировка может лишить человека знакомого пути.
+Automatic grouping proved harder. In a simulation that rebuilt the entire map as articles arrived, 18 of 245 existing placements changed over three updates. Even a sensible new grouping can cost readers a familiar route.
 
-## Что удалось найти без готового ответа
+## What we found without an answer key
 
-В опыте с восемью вопросами скрыли редакторские маршруты, названия групп и подсказки о конечных точках. На 146 статьях и 220 связях в первой попытке совпали 32 из 47 предложенных пар вопроса и статьи. В редакторской подборке было 69 пар. У вопроса о правилах совпали четыре из пяти ожидаемых пар. У широкого вопроса о возвращении — две из десяти.
+In a trial with eight questions, we hid the editor's routes, group names and hints about endpoints. On a set of 146 articles and 220 links, 32 of the 47 question–article pairs proposed on the first attempt matched the editor's selection of 69 pairs. The question about rules matched four of five expected pairs. The broad question about returning to work matched two of ten.
 
-Подборка была одним из возможных прочтений. Последующую доработку оценивали на знакомом примере. А в пробе автоматического предложения самих вопросов уже использовали подписанные роли и направленные связи.
+The selection represented one possible reading. We evaluated later improvements on a familiar example. A separate trial that proposed the questions themselves already had access to labeled roles and directed links.
 
-В рабочую версию alpha.12 перенесли сводку и подсветку пути от выбранного вывода по явным основаниям. Полностью автоматическое восстановление истории из разговоров осталось открытым вопросом. Позднее на телефоне пришлось проверить, что происходит с [подсветкой после перехода](highlight.md).
+We brought the summary and highlighting from a selected conclusion back to its explicit evidence into the working version, alpha.12. Reconstructing the history automatically from conversations remained an open problem. Later we checked [what happened to highlighting after navigation on a phone](highlight.md).
 
-[Что предлагал готовый поиск](alternatives.md) · [Зачем проверять адрес ответа](replies.md) · [Оглавление](index.md)
+[What an existing search tool found](alternatives.md) · [Why check which message a reply addresses?](replies.md) · [Contents](index.md)

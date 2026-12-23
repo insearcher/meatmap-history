@@ -1,23 +1,23 @@
 ---
 type: "note"
-title: "Как просмотрщик отделился от личной карты"
+title: "How the reader became independent of the private map"
 ---
-# Как просмотрщик отделился от личной карты
+# How the reader became independent of the private map
 
-В [первых пробах](reader.md) мы проверяли, удастся ли вернуть всю рабочую историю вместе с прежними редакциями отчётов. Для открытого кода возникла обратная задача. Как дать другому автору способ показать свою историю, оставив личную карту у её владельца?
+In our [first trials](reader.md) we checked whether we could recover the full working history, including earlier revisions of reports. Releasing the code raised the opposite question. How could another author show their own story while our private map stayed with its owner?
 
-## Что взяли за основу
+## Where we started
 
-Из версии alpha.13 подготовили автономный просмотрщик Meat Map. Код просмотрщика открыли отдельно. Личная карта осталась у автора. У автора может быть собственная Wiki, свой порядок чтения и свой выбор статей для показа. Читателю достаточно собранной страницы.
+We built the standalone Meat Map reader from alpha.13 and released its source separately. The private map stayed with its author. Each author can have their own wiki, choose a reading order and decide which articles to share. A reader needs only the finished page.
 
-Разница особенно заметна при сворачивании раздела. На экране видна одна карточка, а внутри автономного файла могут находиться тексты всех страниц раздела. Поэтому состав материалов выбирают до сборки. Сворачивание помогает читать большую карту, но не ограничивает доступ к статье.
+Folding a section makes the distinction clear. A single card may be visible on screen while the standalone file holds the full text of every page in that section. Choose what to share before the build. Folding helps readers navigate a large map. It places no limit on access to an article.
 
-## Как это устроено в этой истории
+## How that works in this story
 
-У статей есть обычные ссылки. В ранней версии оглавление вело к 26 статьям. При прямом переносе на карту получилось 26 лучей из одной точки. Мы отдельно описали ветви, короткие названия и вопросы для чтения. Текст статьи при этом можно оставить на месте.
+Our articles use ordinary links. In an early version, the contents linked to 26 articles. Mapping those links directly produced 26 spokes from a single point. We described branches, short labels and reading questions separately so the article text could stay in place.
 
-Например, у [задания](try.md) две соседние страницы. [Хроника](packet.md) нужна, чтобы дать собственный ответ. [Разбор](team-checks.md) пригодится позже. Если свернуть эту пробу, у неё останется один вход.
+For example, the [assignment](try.md) has two neighbors. You need the [account of the checks](packet.md) to work out your answer. The [walkthrough](team-checks.md) comes later. Folding the exercise leaves a single entry point.
 
-Следующей задачей стало чтение [нескольких Wiki на одной карте](snapshot.md). Уже на готовой странице проявилась проблема с [постоянно открытой статьёй](mobile.md).
+Next we wanted to read [several wikis on one map](snapshot.md). The finished page exposed a problem with [an article that was always open](mobile.md).
 
-[Версия, с которой начинали](cards.md) · [Оглавление](index.md)
+[The version we started with](cards.md) · [Contents](index.md)

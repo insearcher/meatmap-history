@@ -1,29 +1,29 @@
 ---
 type: "note"
-title: "С чего началась Meat Map"
+title: "How Meat Map began"
 ---
-# С чего началась Meat Map
+# How Meat Map began
 
-Представьте обычную смену. В конце дня у вас несколько обстоятельных ответов агентов. Утром нужно решить, кому дать следующее поручение. В одном обсуждении исполнитель закончил проверку, в другом координатор принял отчёт, а решение о применении результата ещё ждут. Если собрать последние ответы рядом, каждый по отдельности звучит убедительно. Где остановилась команда?
+At the end of a shift you have several detailed replies from agents. In the morning you need to decide who gets the next assignment. In one discussion someone finished a check. In another the coordinator accepted a report. A decision about putting the result to use is still pending. Each reply sounds convincing on its own. Where did the team leave off?
 
-Мы поставили себе ориентир. Человек вернулся после перерыва, за минуту понял положение дел и при необходимости нашёл исходный материал. Минуту мы выбрали как цель. Данных о том, сколько времени это занимает у нового читателя, пока нет.
+We set a goal. Someone returning from a break should be able to understand the situation in a minute and find the original material if needed. We have yet to measure how long that takes a new reader.
 
-## Первый проект для проверки
+## Our first test project
 
-Историей для Meat Map стала разработка самой Meat Map. Так можно было спросить владельца, узнаёт ли он ход работы. У этого выбора есть слабое место. Знакомый с проектом читатель способен мысленно достроить пропущенный шаг.
+We used the development of Meat Map itself. We could ask the owner whether the account matched their experience. That choice had a weakness. People who know a project can fill in missing steps without noticing.
 
-В ранней внутренней версии мы одновременно проверяли три вещи.
+In an early internal version we checked three things together.
 
-- При исправлении отчёта ссылка из старого решения должна открывать прежний текст.
-- В другой папке проект должен восстанавливаться из сохранённой истории.
-- Когда агент отчитался об одной части поручения, вторая должна остаться видна.
+- After a report is corrected, a link from an earlier decision should still open the previous text.
+- The saved history should be enough to restore the project in another folder.
+- If an agent reports on one part of an assignment, the other part should remain visible.
 
-Последняя проверка упирается в автора записи. Программа умеет найти оборванную ссылку. Если о втором поручении вообще не написали, проверять ей нечего.
+The last check depends on the person keeping the record. Software can detect a broken link. If nobody recorded the second task, there is nothing to check.
 
-## Кто отвечает за историю
+## Who keeps the history?
 
-Исполнитель описывает, что проверил и где закончились его полномочия. Координатор связывает задание с результатом и отмечает, какую часть принял. Человек с правом решения выбирает следующий шаг. В проекте с несколькими направлениями появился ещё один уровень координации, где сопоставляют приоритеты. В небольшой команде эти роли может совмещать один человек.
+The person doing the work describes what they checked and where their authority ended. The coordinator links the assignment to its result and records which part they accepted. Whoever has authority to decide chooses the next step. As the project grew, another coordinator compared priorities across areas of work. In a small team one person can fill several roles.
 
-Для чтения мы оставили карту без редактирования. Вести записи можно в той же работе, где возникают решения. Это разделение мы проверили, когда команда предложила [две связанные правки](team-checks.md).
+We kept the map read-only. People can write records where they make the decisions. We tested this division of work when the team proposed [two related changes](team-checks.md).
 
-[Дальше — как сохранить прежний отчёт](reader.md) · [Оглавление](index.md)
+[Next, keeping the previous report available](reader.md) · [Contents](index.md)

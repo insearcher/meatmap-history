@@ -1,26 +1,26 @@
 ---
 type: "note"
-title: "Что установили две проверки после слияния"
+title: "What the two checks after the merge established"
 ---
-# Что установили две проверки после слияния
+# What the two checks after the merge established
 
-Это разбор [задачи для возвращающегося участника](try.md). Факты для самостоятельного чтения собраны в [хронике проверки](packet.md). Для самопроверки найдите в своём ответе результат каждого поручения, опору для него и границу следующего разрешённого действия.
+This is the walkthrough for [your first shift back](try.md). The [account of the checks](packet.md) contains the evidence for the exercise. Look for each assignment's outcome, the evidence for it and the limit on what you can do next.
 
-Мы проверяли, можно ли вести общую историю, пока предложения команды находятся на рассмотрении. Один участник подготовил новые правила работы. Координатор отдельно проверил их и предложил обновить историю проекта. До решения владельца читателям была доступна одобренная ранее версия.
+We wanted to see whether we could maintain a shared history while team proposals were under review. One participant proposed new working rules. The coordinator reviewed these separately and proposed updating the project history. Until the owner decided, readers had access to the previously approved version.
 
-После слияния обеих правок возникли два вопроса.
+Merging both changes raised two questions.
 
-| Что проверяли | Что установили | Где кончается вывод |
+| What we checked | Finding | Limit of the finding |
 | --- | --- | --- |
-| Доступность отчётов | Подключённая копия уже была актуальна. Оба текста и таблицы совпали с принятыми | Проверяли чтение файлов. Экран владельца не проверяли |
-| Действующие инструкции | В общей ветке есть новые правила. В проверенной установке агенты всё ещё получали прежние | Нет основания объявлять переход завершённым или судить о других установках |
+| Access to the reports | The connected copy was current. Both texts and their tables matched the accepted versions. | We checked file access. We did not inspect the owner's screen. |
+| Instructions in effect | The shared branch had the new rules. Agents on the installation we checked still received the old ones. | We could neither declare the rollout complete nor draw conclusions about other installations. |
 
-Обе проверки закончены. Их общий результат оставляет открытым выбор, где и когда вводить новые правила. Участник может объяснить расхождение и подготовить вопрос о границах обновления. Для самой смены инструкций нужно решение ответственного. После неё стоит проверить, что загрузит новая сессия.
+Both checks were complete. Where and when to put the new rules into effect remained open. A team member could explain the discrepancy and ask which installations the update should cover. Changing the instructions required a decision from the person responsible. Afterward the team should check what a fresh session loads.
 
-## Что стало видно на карте
+## What the map showed
 
-В проверенной гостевой версии все шесть карточек от слияния до общего вывода имели статус завершённых. Если остановиться на цвете карточек, легко принять выполненную проверку за внедрение. Такую ошибку мы считаем риском. Частоту ошибки у читателей никто здесь не измерял.
+In the guest version we tested, all six cards from the merge to the joint conclusion showed completion. Judging by color alone, someone could mistake a finished check for a completed rollout. We considered that a risk. We did not measure how often readers made that mistake.
 
-В следующей демонстрации мы вынесли вопрос в сводку и подсветили оба основания на том же графе. Позднее [подсветку пришлось проверить на мобильном экране](highlight.md). Вторая ветка остаётся видна, даже если человек пришёл по первой. Это и есть причина, по которой нам важны [разные пути к одной статье](questions.md).
+In the next demo we put the question in the summary and highlighted both sources on the same graph. Later we [tested the highlight on a small screen](highlight.md). The second branch stays visible even when someone arrives through the first. That is why we care about [different paths to the same article](questions.md).
 
-[Откуда взялись две правки](reports.md) · [Как вернуться к нужной теме](routes.md) · [Оглавление](index.md)
+[Where the changes came from](reports.md) · [Finding your way back to a topic](routes.md) · [Contents](index.md)

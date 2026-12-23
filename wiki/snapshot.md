@@ -1,23 +1,23 @@
 ---
 type: "note"
-title: "Как собрать одну карту из нескольких Wiki"
+title: "Building one map from several wikis"
 ---
-# Как собрать одну карту из нескольких Wiki
+# Building one map from several wikis
 
-Вопрос может находиться в общей библиотеке, описание опыта — у автора, а инструменты — в третьем месте. Читателю хочется начать с вопроса и добраться до метода проверки, не выясняя заранее устройство каждого проекта.
+A question may live in the shared library, the experiment in the author's repository and the tools somewhere else. Readers want to start with the question and reach the method without first learning how each project is organized.
 
-В [ранней пробе с четырьмя репозиториями](community.md) на одной карте собрали 51 документ Markdown и ещё 20 файлов. Ссылки относились к конкретным версиям. Эта проба помогла различить две задачи. Автор продолжает менять свою Wiki, а читателю, который разбирает прошлое решение, нужно понимать, какой материал вошёл в показанную ему карту.
+In an [early trial with four repositories](community.md) we put 51 Markdown documents and 20 other files on one map. The links referred to specific revisions. That trial helped us distinguish two needs. Authors keep editing their wikis. Someone reviewing a past decision needs to know which material went into the map in front of them.
 
-## От статей к выпуску
+## From articles to a release
 
-Для Meat Map подготовили сборку из материалов OKF нескольких репозиториев. Сначала выбирают источники и редакции. Затем оглавления и ссылки помогают установить переходы между страницами. Для чтения можно отдельно задать, какие разделы сворачивать и какие статьи рассмотреть вместе.
+We prepared a Meat Map build using OKF material from several repositories. First choose sources and revisions. The contents and links then help establish paths between pages. For the reading experience, you can separately choose which sections may fold and which articles belong together.
 
-Результат выпустили как статическую страницу. Для неё временно использовали стандартный адрес Pages. Адрес отвечает на вопрос, где открыть страницу. По нему нельзя определить, какие изменения в исходных статьях уже попали в выпуск.
+We published a static page, initially at the default Pages address. The address tells people where to open it. It cannot tell them which changes to the source articles have already made it into the release.
 
-Если автор сегодня исправил измерение, вчерашняя страница по-прежнему может показывать старое число. Чтобы включить поправку, нужно собрать и выпустить новую версию. Здесь полезно [сравнить основание решения и действующее правило](versions.md).
+If an author corrects a measurement today, yesterday's page can still show the old value. Including the correction requires building and publishing a new version. This is a good time to [compare the evidence for a decision with the rule in effect](versions.md).
 
-## Что стало видно после выпуска
+## What we saw after publication
 
-Уже собранную карту попробовали читать. Следующее замечание касалось того, [сколько места оставалось карте рядом со статьёй](mobile.md). Проверка файлов не могла ответить на этот вопрос.
+We tried reading the finished map. The next comment concerned [how much room the map had beside an article](mobile.md). A file check could never have answered that question.
 
-[Автономный просмотрщик](viewer.md) · [Оглавление](index.md)
+[The standalone reader](viewer.md) · [Contents](index.md)

@@ -1,27 +1,27 @@
 ---
 type: "example"
-title: "Хроника одной командной проверки"
+title: "A team review in sequence"
 ---
-# Хроника одной командной проверки
+# A team review in sequence
 
-Сокращённая реконструкция реального эпизода работы над Meat Map. Роли сохранены. Первичные материалы остались у авторов. Порядок ниже отражает этапы работы. Между двумя параллельными проверками порядок несущественен.
+This is a condensed reconstruction of an incident during Meat Map development. We kept the roles. The authors hold the original materials. The order below follows the stages of work. The two parallel checks could run in either order.
 
-## Перед решением
+## Before the decision
 
-- Специалист предложил изменить правила координации. Координатор проверил четыре файла и отдельно предложил дополнить карту заданием и отчётами.
-- Пока шло рассмотрение, рабочая карта оставалась на принятой версии. Техническую проверку предложений завершили. Вопрос о слиянии оставили владельцу.
+- A specialist proposed a change to the coordination rules. The coordinator reviewed four files and separately proposed adding the assignment and reports to the map.
+- While the proposals were under review, the live map kept the previously approved version. The team completed the technical review of the proposals and left the merge decision to the owner.
 
-## После решения
+## After the decision
 
-Владелец сообщил о слиянии обоих предложений. Он разрешил при необходимости подтянуть изменения в чистую копию карты без объединения расходящихся версий. Инструкции разрешил только осмотреть.
+The owner reported merging both proposals. If needed, the team could bring a clean copy of the map up to date by fast-forwarding it. They had permission only to inspect the instructions.
 
-| Поручение | Наблюдения исполнителя |
+| Assignment | What the person checking it saw |
 | --- | --- |
-| Проверить доступ к двум отчётам | Подключённая копия уже совпадала с принятой веткой. Через файловый интерфейс открыли оба отчёта. Тексты, таблицы и контрольные суммы совпали. Экран владельца не осматривали |
-| Проверить правила, доступные агентам | В принятой ветке нашли изменение. В установленном наборе инструкций нужного дополнения не было. Установку оставили без изменений |
+| Check access to two reports | The connected copy already matched the merged branch. Both reports opened through the file interface. The texts, tables and checksums matched. Nobody inspected the owner's screen. |
+| Check the rules available to agents | The change was present on the merged branch. The installed instructions lacked the addition. The team left the installation untouched. |
 
-## При передаче
+## At handover
 
-Координатор принял результаты обеих проверок. Последующего распоряжения об обновлении и результата запуска с новыми инструкциями в этом эпизоде нет.
+The coordinator accepted both findings. This account contains no subsequent order to update the installation and no result from a run with the new instructions.
 
-[Вернуться к заданию](try.md) · [Оглавление](index.md)
+[Return to the assignment](try.md) · [Contents](index.md)

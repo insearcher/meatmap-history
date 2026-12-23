@@ -1,25 +1,25 @@
 ---
 type: "note"
-title: "К какому вопросу относился ответ"
+title: "Which question did the reply answer?"
 ---
-# К какому вопросу относился ответ
+# Which question did the reply answer?
 
-После [двух проверок](team-checks.md) на карте осталось завершённое заключение. Мы попробовали добавить к нему новый вопрос о внедрении. В модели одна ссылка на заключение создала ещё один пункт общего обзора. Когда вопрос включили в нужные разделы, запрос стал виден на их обложках. Прежняя проверка сохранила статус завершённой.
+After [the two checks](team-checks.md), the conclusion on the map was marked complete. We tried adding a new question about rollout. In our model, linking it only to the conclusion created another item in the overview. When we added the question to the relevant sections, it became visible on their covers. The earlier check stayed complete.
 
-Так мы разделили связь с событием и место, где читателю стоит искать продолжение.
+We could now distinguish an event's connection to earlier work from the place readers should look for its continuation.
 
-## Учебный случай с коротким согласием
+## A teaching example with a brief “yes”
 
-Представьте, что участник сообщает о неожиданном выходе из темы на телефоне. Чуть позже координатор спрашивает о переходе на новые инструкции. Владелец отвечает согласием, причём ответ адресован сообщению про телефон.
+Imagine someone reports unexpectedly leaving a topic on a phone. A little later, the coordinator asks about switching to new instructions. The owner says yes in a reply addressed to the message about the phone.
 
-Локальный прототип предлагал связать ответ с мобильным вопросом. Вопрос о правилах оставался открытым. Когда из примера убирали адрес ответа, программа воздерживалась от выбора. Даже известный адрес указывает, к чему вернулись. Содержание и пределы разрешения нужно проверить отдельно.
+A local prototype suggested linking that answer to the mobile question and left the rules question open. With the reply target removed, the software declined to choose. Even a known reply target tells us only which discussion someone returned to. What they approved and how far that approval extends require a separate check.
 
-Тот же отчёт при повторной доставке ничего не добавлял. Поправка к отчёту требовала проверить основанный на нём вывод заново. Это был предварительный показ изменений. Роли и разбиение на поручения в примере задали заранее.
+Receiving the same report twice added nothing. A correction to the report called for another review of the conclusion based on it. This was a preview of proposed changes. We had defined the roles and split the work into assignments in advance.
 
-## Хватит ли похожих слов
+## How far does word similarity get us?
 
-На последовательности из 146 отредактированных статей восемь раз возвращались к ранее встречавшемуся разделу. Сравнение целых слов угадало два возврата, но ошибочно предложило сменить раздел в 56 из 134 продолжений. По фрагментам из четырёх символов получилось четыре возврата и 49 ложных переключений.
+In a sequence of 146 edited articles, the discussion returned to a previous section eight times. Matching whole words identified two returns but incorrectly suggested a switch in 56 of 134 continuations. Matching four-character fragments found four returns and suggested 49 false switches.
 
-Даже попадание в нужный раздел могло привести к более поздней статье, пропустив прежнее решение. Для автоматической записи этого недостаточно. В качестве подсказки можно показать кандидатов и оставить возможность завести другую тему.
+Even the right section could lead to a later article and skip an earlier decision. That falls short of what we need for automatic recording. We can suggest candidates and let the author start a different topic.
 
-[Как разделить вопросы на одном графе](questions.md) · [Почему соседство во времени обманчиво](projects.md) · [Оглавление](index.md)
+[Separating questions on one graph](questions.md) · [How event order can mislead](projects.md) · [Contents](index.md)

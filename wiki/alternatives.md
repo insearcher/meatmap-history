@@ -1,29 +1,29 @@
 ---
 type: "note"
-title: "Можно ли обойтись готовым поиском"
+title: "Could an existing search tool do the job?"
 ---
-# Можно ли обойтись готовым поиском
+# Could an existing search tool do the job?
 
-Разработку просмотрщика поставили на паузу. Если существующая система уже даёт следующему участнику нужные сведения, зачем вести ещё один инструмент?
+We paused work on the reader. If an existing system already gave the next participant the information they needed, why maintain another tool?
 
-В локальный GBrain по очереди передали одни и те же 146 статей. В первом варианте были только тексты. Во втором добавили обычные ссылки. В третьем отдельно задали типы отношений и сами связи.
+We loaded the same 146 articles into a local GBrain instance three times. The first set contained text alone. The second added ordinary links. For the third we supplied the relationships and their types explicitly.
 
-| Что передали | Что удалось вернуть |
+| Input | What we recovered |
 | --- | --- |
-| Тексты | Все статьи, без записанных отношений |
-| Тексты и ссылки | 198 направленных пар документов |
-| Тексты и размеченные отношения | Все 220 связей восьми видов |
+| Text | All articles, with no recorded relationships |
+| Text and links | 198 directed document pairs |
+| Text and labeled relationships | All 220 links of eight types |
 
-Разница в 22 связи возникла потому, что между двумя статьями бывает несколько отношений. Например, сводка разбирает отчёт и при этом опирается на конкретную его редакцию. Типы задавали вручную. Из одних текстов система их в этом опыте не выводила.
+The difference of 22 arose because two articles can have several relationships. For example, a summary may analyze a report and also rely on a specific revision of it. We labeled the types by hand. In this experiment the system did not infer them from the prose alone.
 
-## Что дал редактор
+## What an editor contributed
 
-В другой пробе редактор сначала составил путеводитель по ста статьям, потом добавили ещё 46 статей и обновили путеводитель. Подготовили двенадцать вопросов по три факта. При одинаковом лимите выдачи искали ответы с проверяемым источником.
+In another trial an editor wrote a guide to 100 articles. We added 46 articles and updated the guide. We prepared twelve questions with three facts each. We used the same result limit for each search and looked for answers backed by a source we could check.
 
-Обычный поиск по словам нашёл по 20 фактов из 36 на путеводителе и на оригиналах по отдельности. Вместе они дали 26. GBrain на объединённом наборе дал 23. При исключении вопроса о доставке отчётов оба способа дали 23 из 33. Автоматические заметки Dream вместе с оригиналами помогли уловить смысл 28 фактов, из них удалось подтвердить источниками 19.
+Keyword search found 20 of 36 facts in the guide alone and 20 in the originals alone. Together they yielded 26. GBrain found 23 on the combined set. Excluding the question about report delivery gave both methods 23 of 33. With automatic Dream notes and the originals, readers could identify the meaning of 28 facts and verify 19 of them against sources.
 
-Для нас весомее оказалась возможность читать объяснение рядом с оригиналом. Сравнивали одну подготовленную историю. Участники оценивали фрагменты выдачи, скорость понимания человека мы не измеряли.
+What mattered most to us was being able to read an explanation alongside the original. We compared methods on one prepared history. Participants assessed excerpts from the results. We did not time how quickly people understood them.
 
-Отдельно проверяли, кто меняет исходники, если ими пользуются несколько агентов. Успешный импорт в поисковую базу мог пропустить страницу или оставить удалённую. Поэтому при следующей пробе записи оставили у проекта, а индекс считали восстанавливаемым.
+We also checked who changes the sources when several agents use them. A successful import into a search database could skip a page or retain a deleted one. In the next trial we kept records with the project and treated the index as something we could rebuild.
 
-[Почему выбрали OKF](format.md) · [Что изменилось на большей истории](experiments.md) · [Оглавление](index.md)
+[Why we chose OKF](format.md) · [What changed with a larger history](experiments.md) · [Contents](index.md)

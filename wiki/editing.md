@@ -1,23 +1,23 @@
 ---
 type: "note"
-title: "Когда статью начали писать раньше карточки"
+title: "Writing the article before the card"
 ---
-# Когда статью начали писать раньше карточки
+# Writing the article before the card
 
-Сначала координатор менял карту, а из карты получалась Wiki. Мы попробовали развернуть порядок. Решение о пробе и первое поручение записали сразу в OKF. Затем из этих статей получили карточки и прочитали обе через привычную боковую вкладку.
+At first the coordinator edited the map and we generated a wiki from it. We tried reversing the order. We recorded the decision to run the trial and the first assignment directly in OKF. Then we generated cards from the articles and read both in the familiar side panel.
 
-У решения сохранились два разных основания. Одно объясняло, что предложили, другое — какую часть одобрил владелец. Отчёт указывал на [первоначальное поручение](past.md). Чтобы открыть именно его после закрытия задачи, читателю требовалась ранняя редакция.
+The decision retained two distinct sources. One explained the proposal and the other showed which part the owner approved. The report pointed to the [original assignment](past.md). Opening that exact assignment after closure required an earlier revision.
 
-## Как меняли запись
+## Editing the record
 
-Для локальной истории разработки выбрали одного редактора. Он готовит черновик. До сохранения проверяется, осталась ли актуальной исходная версия, открываются ли основания и можно ли из записи заново собрать карточки. Если кто-то независимо изменил карточку, сохранение останавливается до сверки.
+We chose one editor for the local development history. The editor prepares a draft. Before saving, the system checks whether the starting revision is still current, whether the evidence opens and whether it can rebuild the cards. An independent change to a card stops the save until someone reconciles the difference.
 
-У такого решения есть техническая цена. При разделении модулей пришлось проверить совпадение двух представлений сразу на 509 статьях и 806 связях. Привычная вкладка продолжила читать собранные карточки. Позже отдельно испытали чтение разрешённого снимка из Git с загрузкой текста по запросу. Его проверяли в тестовом окружении. Нельзя по этому опыту объявить, что все проекты сменили способ работы.
+There was a technical cost. When we split the modules, we had to check that the two representations agreed across 509 articles and 806 links. The existing tab kept reading generated cards. Later we tested reading an authorized Git snapshot and loading text on demand. That test ran in a controlled environment. It tells us little about which projects have actually switched.
 
-## Чему научила поправка
+## What a correction taught us
 
-В учебном примере измерение заняло 42 секунды. По нему выбрали предел 60 секунд. Затем результат исправили до 24 секунд. У текущей статьи должно быть видно 24, у принятого решения должно быть понятно, откуда взялось 42. Принятое значение остаётся 60, пока не появится новое решение. Сведения о фактической настройке отсутствуют.
+In a teaching example, a measurement took 42 seconds. We chose a 60-second limit based on it. Someone then corrected the measurement to 24 seconds. The current article should show 24, and readers of the decision should be able to find where 42 came from. The chosen value stays at 60 until someone makes another decision. We have no evidence of the actual setting.
 
-При откате создавалась ещё одна редакция. Повтор той же поправки ничего не добавлял. Такой пример можно разобрать в обычном Markdown по [краткому правилу записи](method.md).
+Undoing a change created another revision. Applying the same correction again added nothing. You can work through this example in ordinary Markdown using the [short recording guide](method.md).
 
-[Зачем одну историю проверяли на разных проектах](one-history.md) · [Оглавление](index.md)
+[Why we tested a single history across projects](one-history.md) · [Contents](index.md)

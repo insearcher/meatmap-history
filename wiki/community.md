@@ -1,25 +1,25 @@
 ---
 type: "note"
-title: "От общего вопроса к первому вкладу"
+title: "From a shared question to a first contribution"
 ---
-# От общего вопроса к первому вкладу
+# From a shared question to a first contribution
 
-Мы проверили два пути от общего вопроса. История работы над открытым кодом разворачивалась внутри библиотеки. Для отдельного исследования библиотека вела к закреплённой версии авторской Wiki. В том примере различали учебные данные и исходные результаты, условия использования материалов и возможность повторить расчёт. Повтор на тех же входных данных оставлял открытым вопрос о независимой реализации.
+We checked two paths from a shared question. The open source story unfolded inside the library. For a separate study, the library linked to a fixed revision of the author's wiki. In that example we distinguished teaching data from the original results, checked terms of use and explored whether someone could repeat the calculation. A rerun on identical inputs left the question of an independent implementation open.
 
-Здесь нас интересует только путь читателя. Содержание отдельного исследования и его оценка в эту историю не входят.
+Our interest here is the reader's path. We leave the separate study and the assessment of its findings outside this account.
 
-## Сможет ли участник сделать первый вклад
+## Could a participant make a first contribution?
 
-В библиотеке обновили главную страницу и инструкцию о том, как предложить изменение через запрос на включение правки. На проверенной версии открывались оба входа без авторизации. На стороне разработки отдельно проверили установку инструмента для агентов и небольшой пример рецензирования.
+We updated the library home page and the instructions for proposing a change through a pull request. Both entry points opened without signing in on the version we tested. In the development environment we also checked the installation of the agent tool and tried a small review exercise.
 
-Затем попробовали собрать профиль сообщества, библиотеку, внешнюю работу и инструменты в одной карте. В локальном снимке четырёх репозиториев был 71 файл, из них 51 в формате Markdown. У каждого перехода к файлу была определённая версия. При появлении новых коммитов этот снимок нужно собирать заново.
+We then tried combining the community profile, library, external work and tools on one map. A local snapshot of four repositories contained 71 files, 51 of them Markdown. Each link to a file identified a specific revision. Including later commits requires rebuilding the snapshot.
 
-Эта проба показала, зачем для [сборки карты из нескольких источников](snapshot.md) важно назвать редакцию каждого из них. Статьи могут меняться в разное время.
+The trial showed why a [map built from several sources](snapshot.md) needs to identify the revision of each one. Articles can change at different times.
 
-## Что осталось открытым
+## What remains open?
 
-Есть техническая проверка маршрутов. Неизвестно, пройдёт ли новый участник путь от первого чтения до собственной правки без помощи автора. И пока нет оснований считать, что для этого ему обязательно понадобится карта.
+We checked the routes technically. We still do not know whether a new participant can get from a first reading to a proposed change without the author's help, or even whether they need a map to do that.
 
-Первый шаг можно сделать прямо здесь. Возьмите [две страницы для передачи смены](try.md), сохраните первый ответ и укажите место, где не хватило основания. Если оно нашлось в тексте, но затерялось при чтении, это уже конкретный вопрос к устройству следующей версии.
+You can start here. Take the [two pages for the handover](try.md), keep your first answer and point out where you lacked evidence. If it was in the text but easy to miss, that gives us a specific question for the next design.
 
-[Как изменились правила библиотеки](contribution.md) · [С чего началась Meat Map](first-shift.md) · [Оглавление](index.md)
+[How the library rules changed](contribution.md) · [How Meat Map began](first-shift.md) · [Contents](index.md)

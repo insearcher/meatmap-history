@@ -1,21 +1,21 @@
 ---
 type: "note"
-title: "Как войти в соседний проект и вернуться"
+title: "Visiting another project and coming back"
 ---
-# Как войти в соседний проект и вернуться
+# Visiting another project and coming back
 
-В ранней пробе мы собрали три выбранных снимка на одном экране. У каждого проекта были собственные документы. При схожих названиях важно было открыть отчёт именно из нужного проекта. Группы подготовили вручную. Изменения в оригиналах сами в эти снимки не попадали.
+In an early trial we put three selected snapshots on one screen. Each project had its own documents. Similar titles made it especially important to open the report from the intended project. We set up groups by hand. Changes in the originals did not flow into these snapshots automatically.
 
-Затем попробовали обмен в обе стороны. В вымышленном проекте группе нужно найти заметку в поезде без сети. Авторы поиска получили два примера. Первый способ находил один заголовок из двух, второй игнорировал порядок слов и нашёл оба. Группа могла перейти к способу проверки и вернуться к результату. Ложные совпадения ещё предстояло проверить. Отдельная идея о том, чтобы получатель сам менял копию ветки и предлагал поправки автору, осталась на обсуждении.
+Next we tried exchanging results in both directions. In a fictional project, a group needed to find a note on a train without a network connection. The people building search received two examples. The first method found one title out of two. The second ignored word order and found both. The group could visit the test procedure and return to the result. False matches still needed testing. We also discussed letting recipients edit their own copy of a branch and propose changes to the author.
 
-## Два входа, два ожидания
+## Two entry points with different expectations
 
-Для общего обзора владелец выбрал обычную карточку темы. При открытии независимой карты хочется видеть последнее состояние, доступное читателю. Для конкретного решения важнее перейти прямо к результату другого проекта, от которого оно зависело. Позже это различие стало основой [работы с редакциями](versions.md).
+For an overview the owner chose an ordinary topic card. On opening a separate map, readers expect the latest state they can access. For a particular decision, it matters more to go straight to the result in another project that informed it. That distinction later shaped [how we handled revisions](versions.md).
 
-В отдельной вымышленной демонстрации соединили три карты. Из руководящей карты можно было открыть направление целиком, из поручения перейти к конкретному исследованию и вернуться. Для переносимого файла брали заранее подготовленные редакции. У получателя такого файла есть всё включённое содержимое. Скрытая до нажатия карточка не защищает её текст.
+In another fictional demo we connected three maps. From the coordinating map a reader could open an entire area, follow an assignment to a specific study and return. The portable file used revisions we had prepared in advance. Anyone who receives the file has all the content it contains. Hiding a card until someone clicks it gives its text no protection.
 
-## Почему отложили ленту времени
+## Why we set the timeline aside
 
-Разговор о встраивании карт возобновился после выбора светлого и тёмного оформления. Предыдущим шагом была работа над цветом, а поводом вернуться к теме служила более ранняя проба обмена результатами. Наложение ленты времени на граф сделало эту разницу трудной для чтения. Владелец отложил вариант до следующего сравнения на реальной истории.
+We resumed discussing embedded maps after choosing light and dark themes. Color happened to be the previous task. An earlier experiment with sharing results was the reason for returning to this question. Overlaying a timeline on the graph made that difference hard to see. The owner deferred the idea until we could compare versions on a real history.
 
-[Как распознать возврат в разговоре](replies.md) · [Кому доступна чужая Wiki](authors.md) · [Оглавление](index.md)
+[Recognizing a return to a conversation](replies.md) · [Who can read another author's wiki?](authors.md) · [Contents](index.md)

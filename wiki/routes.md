@@ -1,21 +1,21 @@
 ---
 type: "note"
-title: "Как найти статью, если забыл её название"
+title: "Finding an article when you forget its title"
 ---
-# Как найти статью, если забыл её название
+# Finding an article when you forget its title
 
-Возвращающийся участник помнит, что команда сравнивала форматы знаний. Ему запомнилось слово OKF, а статья могла называться просто отчётом об опыте. Поэтому мы попробовали искать и внутри текста. В опыте с вложенными группами поиск вывел к отчёту с общим заголовком и позволил открыть его из нужной темы.
+A returning team member remembers comparing knowledge formats. The term OKF comes to mind, but the article might have a title as general as “Experiment report”. We tried searching inside articles too. In a test with nested groups, search found a report with a generic title and let us open it in the right topic.
 
-## Где разошлись поиск и чтение
+## Where search and reading diverged
 
-Позже при проверке гостевой версии взяли три разные фразы из видимых вводных абзацев. Поиск не нашёл ни одной. Контрольный запрос OKF вернул шесть статей. Выяснилось, что вводные абзацы в тот индекс не входили.
+Later we tested three different phrases from introductions visible in the guest version. Search missed all three. A control query for OKF returned six articles. We found that the index excluded the introductions.
 
-Эти результаты совместимы. Поиск по содержимому уже работал, но часть читаемого текста выпадала. Чтобы повторить такую проверку, возьмите редкую фразу из заголовка, из вводного абзаца и из основной части одной статьи. Проверьте каждую отдельно. Если результат нашёлся, пройдите из него к основанию решения.
+The results fit together. Full-text search was working, but it missed some of the text people could read. To repeat the test, choose a distinctive phrase from the title, introduction and main body of a single article. Try each separately. For any hit, follow the result back to the evidence behind a decision.
 
-## Что запоминать при возврате
+## What to remember on the way back
 
-Поначалу хотелось использовать каждую стрелку как ступень оглавления. Но поручение и ответ на него могут лежать в одном разделе. Для списка выбрали порядок карточек на экране. Вложенность задаёт тема, а стрелки объясняют отношения между документами.
+We first considered turning every arrow into a level in the contents. Yet an assignment and its reply can belong in the same section. We chose to list cards in their on-screen order. Topics determine nesting. Arrows explain how documents relate.
 
-В одной пробе при сворачивании раздела читатель терял место. В следующем варианте стали сохранять выбранную ветвь и положение внутри неё. Сложнее, когда один отчёт нужен сразу двум вопросам. Для возврата приходится помнить ещё и [маршрут, которым читатель пришёл](questions.md).
+In one trial, folding a section made readers lose their place. In the next version we kept the selected branch and the position within it. A report that answers two questions adds another complication. To take readers back, we need to remember [which path they followed](questions.md).
 
-[Приёмка двух отчётов](team-checks.md) · [Что увидели гости](guest.md) · [Оглавление](index.md)
+[Reviewing the two reports](team-checks.md) · [What guests saw](guest.md) · [Contents](index.md)

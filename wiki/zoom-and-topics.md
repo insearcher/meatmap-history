@@ -1,25 +1,25 @@
 ---
 type: "note"
-title: "Как уменьшить карту и остаться в теме"
+title: "Zooming out without leaving a topic"
 ---
-# Как уменьшить карту и остаться в теме
+# Zooming out without leaving a topic
 
-В первом прототипе группа заменяла целую ветвь одной карточкой. При раскрытии возвращались документы и прежние связи. Это дало повод попробовать менять уровень подробности вместе с масштабом. После первой демонстрации решение о переносе в основной интерфейс отложили.
+In our first prototype, a group replaced a whole branch with one card. Expanding it brought back the documents and their links. That gave us a reason to try changing the level of detail as people zoomed. After the first demo, we deferred the decision to bring this into the main interface.
 
-## Как изменился выбор
+## How our choice changed
 
-В одной из ранних версий приближение действительно раскрывало тему под указателем. Владелец попробовал такой режим и выбрал для рабочей вкладки полный граф при открытии. Обзор и автоматическую смену подробности можно было включать отдельно.
+One early version expanded the topic under the pointer when the reader zoomed in. After trying it, the owner chose to open the working tab on the full graph. The overview and automatic changes in detail were separate options.
 
-Затем у гостевой карты проявилось обратное затруднение. На телефоне человек мог уменьшать масштаб, чтобы уместить длинную ветку. В проверенной версии при уменьшении до 60 процентов или ниже просмотрщик мог подняться на уровень выше, даже если пальцы были над пустым местом. Чтобы увидеть всю ветку, нужно было совершить тот же жест, который её закрывал.
+On the guest map we encountered the reverse problem. A reader on a phone might zoom out to fit a long branch. At 60% zoom or below, the version we tested could take them up a level even with their fingers over empty space. The gesture they needed to see the branch could close it.
 
-В гостевой сборке alpha.11 переход закрепили за явным действием. При первом входе показывается тема целиком. Жестами можно менять масштаб внутри неё, для выхода служит путь по разделам. При повторном входе можно вернуть прежнее положение. Гостевой обзор и полная карта рабочей вкладки решают разные задачи.
+In guest build alpha.11, leaving a topic became an explicit action. The reader fits the entire topic on first entry. Gestures change the scale inside it, and the topic trail leads out. On a return visit the reader can restore the previous position. Guests getting an overview and team members opening the full working graph have different needs.
 
-Позднее возник другой вопрос. Даже оставаясь в нужной теме, можно потерять из виду карту, если её заслоняет [открытая статья](mobile.md).
+Later another question arose. Even inside the right topic, readers could lose sight of the map behind [an open article](mobile.md).
 
-## Почему цепочка не переносится на новую строку
+## Why a sequence never wraps
 
-В раннем макете попытка плотнее разместить шаги свела последовательные действия в одну колонку. Тогда приняли общее правило. В горизонтальном виде пять последовательных шагов занимают пять колонок, в вертикальном — пять рядов. Параллельные проверки могут стоять рядом. На узком экране меняется масштаб.
+In an early mockup, an attempt to fit the steps more tightly put consecutive actions in one column. We settled on a shared rule. Five consecutive steps take five columns in a horizontal view or five rows in a vertical view. Parallel checks can sit side by side. A narrow screen changes the scale.
 
-При сворачивании важно проверить, что зависимость всё ещё ведёт вперёд и после раскрытия возвращаются все её основания. Иначе аккуратный обзор может исказить порядок работы.
+After folding a group, check that dependencies still point forward. On expansion, all the supporting evidence should reappear. A tidy overview can otherwise distort the order of the work.
 
-[Как отличить тему от статьи](cards.md) · [Что видели гости](guest.md) · [Оглавление](index.md)
+[Distinguishing a topic from an article](cards.md) · [What guests saw](guest.md) · [Contents](index.md)

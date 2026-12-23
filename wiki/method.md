@@ -1,36 +1,36 @@
 ---
 type: "guide"
-title: "Что оставить следующей смене"
+title: "What to leave for the next shift"
 ---
-# Что оставить следующей смене
+# What to leave for the next shift
 
-После нескольких выпусков мы приостановили разработку новых функций. Владелец предложил рассматривать способ ведения проектной памяти отдельно от Meat Map. Так появилась рабочая версия методики History Engineering. Проверить её можно с одной страницей.
+After several releases we paused feature development. The owner suggested examining how we keep project records separately from Meat Map. That gave us a working version of a method called History Engineering. You can try it on one page.
 
-## Когда стоит сделать запись
+## When to make a record
 
-Представьте, что завтра продолжит другой человек или агент. Какое событие изменило бы его ответ на вопрос о следующем шаге? Это может быть встреча, найденный источник, результат проверки, уточнение или решение. Недельное исследование удобно оставить одним событием с несколькими датированными эпизодами.
+Suppose someone else, human or agent, takes over tomorrow. Which event would change their answer about what to do next? It might be a meeting, a new source, a check, a clarification or a decision. A week of research might fit into one event with several dated entries.
 
-Вверху запишите, что действует сейчас, для кого и какой шаг ещё требует решения. Ниже укажите, что произошло, кто участвовал и почему это важно. Добавьте существенное условие и [ссылку, подходящую для проверки](versions.md). Если запись внесли позже или её сделал другой участник, отметьте это. У неизвестной даты так и напишите, что она неизвестна.
+At the top, state what applies now, who it applies to and which step still needs a decision. Below that, describe what happened, who took part and why it matters. Include any crucial condition and [a link readers can verify](versions.md). Say when someone added a record later or wrote it on another person's behalf. Mark unknown dates as unknown.
 
-Повтор той же записи можно пропустить. Поправку сохраните рядом с исходным основанием. При новом решении скажите, какую часть старого оно меняет. Отдельно укажите, что уже сделано и как это проверили.
+Skip duplicate records. Keep corrections alongside the original evidence. When a new decision changes an old one, specify which part it changes. Record what people have already done and how they checked it separately.
 
-## Как это выглядит на практике
+## An example
 
-В [учебной истории с замером](editing.md) запись о текущем положении занимает две строки.
+In the [measurement exercise](editing.md), two lines describe the current situation.
 
-- Выбран предел 60 секунд. Подтверждения его применения пока нет.
-- Решение приняли по замеру 42 секунды. После проверки автор исправил результат на 24 секунды. Нужно уточнить, хотят ли пересмотреть предел.
+- The team chose a 60-second limit. We have no confirmation that anyone applied it.
+- A measurement of 42 seconds informed the decision. After checking, the author corrected the result to 24 seconds. Ask whether the team wants to reconsider the limit.
 
-Если у вас только право чтения, верните такую запись как предложение. При возобновлении работы сверьте первоначальный источник и текущее правило. Закрытый оригинал может остаться у автора. Сообщите, на чей пересказ вы опираетесь и что проверить не удалось.
+If you have read-only access, return your record as a proposal. When you resume work, check the original source and the current rule. A private original can stay with its author. Identify whose account you rely on and what you could not verify.
 
-## Что смог сделать другой агент
+## What another agent could do
 
-В отдельной учебной пробе первый агент получил четыре сообщения и повтор. Он оставил четыре события на одной странице. Второй по этой странице и исходникам восстановил разрешение на тест для сорока человек, проверку на стенде и последующую паузу до разбора жалоб. Даты согласования и подтверждения реальной отправки не было. Следующим шагом оказался запрос разбивки жалоб по каналам. Это одна передача со свободным доступом к выданным исходникам.
+In a separate exercise, the first agent received four messages and one duplicate. It left four events on a single page. From that page and the sources, the second agent recovered approval for a test with 40 people, a check in a test environment and a subsequent pause pending review of complaints. The record lacked both an approval date and confirmation of an actual send. The next step was to request a breakdown of complaints by channel. This was one handover with unrestricted access to the supplied sources.
 
-## Где заканчивается опыт
+## Limits of the trial
 
-Мы смотрели, как распространялись LLM Wiki и записи об архитектурных решениях ADR, как устроены системы встреч и модели событий. Умение перейти от реплики к задаче или сохранить версии полей ещё не показывает, сможет ли другая смена продолжить работу. Применение смежных инструментов организациями не даёт оценки спроса на отдельную карту.
+We looked at the adoption of LLM wikis and architecture decision records (ADRs), meeting software and models of events. Turning a remark into a task or retaining earlier field values tells us little about whether another shift can continue the work. Adoption of related tools by organizations gives us no estimate of demand for a separate map.
 
-Для своей методики мы выбрали более узкий вопрос. [Что изменится в ответе следующего агента?](experiments.md)
+We chose a narrower question for the method. [How will the next agent's answer change?](experiments.md)
 
-[Как появилась запись из Wiki](editing.md) · [Оглавление](index.md)
+[Writing in the wiki first](editing.md) · [Contents](index.md)

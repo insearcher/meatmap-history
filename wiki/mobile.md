@@ -1,21 +1,21 @@
 ---
 type: "note"
-title: "Почему на телефоне статья стала мешать карте"
+title: "How the article got in the way of the map on a phone"
 ---
-# Почему на телефоне статья стала мешать карте
+# How the article got in the way of the map on a phone
 
-На общем плане хочется сравнить две ветви. У выбранной карточки хочется прочитать подробности. На небольшом экране эти действия конкурируют за место.
+In the overview you want to compare two branches. On selecting a card you want the details. On a small screen those tasks compete for space.
 
-После статического выпуска мы получили замечание о постоянно открытой статье. Она оставалась на экране и тогда, когда читателю снова требовалась карта. Это отличалось от [ранней проблемы с масштабом](zoom-and-topics.md). Тогда при попытке увидеть тему целиком человек мог покинуть её. Теперь он мог оставаться в нужной теме и всё равно не видеть достаточно соседних карточек.
+After the static release we heard that the article stayed open even when readers needed to see the map again. In the [earlier zoom problem](zoom-and-topics.md), trying to see the whole topic could take you out of it. Now you could stay in the right topic and still see too few neighboring cards.
 
-## Сначала прототип
+## Prototype first
 
-В мобильном прототипе мы попробовали разделить осмотр карты и чтение выбранной статьи. Для оценки важен весь переход. Сначала человек выбирает материал, затем читает его и возвращается к соседней ветви. По одному изображению открытой карточки последнее действие оценить трудно.
+In the mobile prototype we separated exploring the map from reading the selected article. The whole sequence matters. Readers choose material, read it and return to a neighboring branch. An image of an open card tells us very little about that last action.
 
-После рассмотрения прототипа вариант утвердили и выпустили. В мобильном управлении появились касание и свайпы. У самой истории от этого не изменились ни порядок событий, ни основания решений.
+After reviewing the prototype, the owner approved the design and we released it. The mobile controls gained taps and swipes. The order of events and the evidence behind decisions stayed intact.
 
-## Что пришлось проверить следом
+## What we needed to check next
 
-После перехода у читателя есть две подсказки о том, где он находится. Одна — открытый текст. Вторая — выделение на карте. Если они указывают на разные статьи, человек может неверно связать отчёт с проверкой.
+After navigation, readers have two clues to where they are. One is the text they see. The other is the selection on the map. If these point to different articles, a reader might associate a report with the wrong check.
 
-[Что исправили в подсветке](highlight.md) · [Как появилась статическая версия](snapshot.md) · [Оглавление](index.md)
+[Fixing the highlight](highlight.md) · [Building the static version](snapshot.md) · [Contents](index.md)

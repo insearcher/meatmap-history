@@ -1,23 +1,23 @@
 ---
 type: "note"
-title: "Как заметить работу среди завершённых карточек"
+title: "Spotting open work among completed cards"
 ---
-# Как заметить работу среди завершённых карточек
+# Spotting open work among completed cards
 
-В первой гостевой истории из 146 статей завершены были 141. Оставались одна активная цель и четыре идеи. Все четыре статьи, выбранные обложками тем, уже были завершены. Если поставить на обложке только её собственное состояние, текущая работа исчезнет из обзора.
+In the first guest history, 141 of 146 articles were complete. One active goal and four ideas remained. All four articles we picked as topic covers were already complete. Showing only the cover's own status would have hidden the open work from the overview.
 
-Отсюда возникли две задачи. Читателю нужно различить отдельный документ и раскрываемую тему, а внутри темы заметить, где ещё требуется его внимание.
+Readers needed two things. They had to distinguish a single document from an expandable topic, then see where the topic still needed their attention.
 
-## Что поменяли после сравнения
+## What changed after we compared designs
 
-Сначала для завершённой работы попробовали плотную тёмную заливку на светлом фоне. В сравнении отдельных карточек она казалась подходящей. В большой карте таких карточек слишком много. Владелец выбрал белые поверхности в светлой теме и серые в тёмной. Зелёный оставили для работы в процессе. Позднее состояние перенесли на небольшую метку, а выбранную карточку выделили контуром.
+First we tried a solid dark fill for completed work on a light background. It looked reasonable when we compared individual cards. On a large map it dominated the screen. The owner chose white cards in light mode and gray cards in dark mode. We reserved green for work in progress. Later we moved status to a small label and used an outline for selection.
 
-Тему пробовали рисовать папкой с выступом и стопкой листов с жёлтой подложкой. Оба варианта отклонили. Остались два нейтральных листа за карточкой. Цветные акценты на карте и спокойную панель текста сравнивали на одной и той же статье. От идеи оставить только светлую тему отошли после просмотра рядом с тёмным рабочим окном.
+We tried drawing a topic as a folder with a tab, then as a stack of sheets with a yellow backing. We rejected both designs and kept two neutral sheets behind the card. We used the same article to compare color accents on the map with a quiet reading panel. Seeing the reader beside a dark work window persuaded us to keep both themes.
 
-## Как принимали внешний вид
+## How we reviewed the design
 
-Владелец попросил сначала показывать прототип. Если проба дорогая, можно начать с изображения целого экрана, затем проверить поведение в интерактивном варианте. Одобрение изображения ещё оставляет открытым выбор поведения.
+The owner asked to see a prototype first. When a trial is expensive, we can start with an image of the whole screen and then test the interactions in a working prototype. Approval of the image leaves the behavior open for review.
 
-Так же менялся знак. Сначала выбрали пять повторяющихся стрелок. Позднее в двух буквах M увидели две ветви, убрали точки на концах и оставили короткие скругления. Обновлённый знак вошёл в версию alpha.13. Позднее она стала основой [автономного просмотрщика](viewer.md). Ранее выданные гостевые страницы при этом сохранили свои редакции.
+The mark evolved too. We first chose five repeated arrows. Later we saw two branches in the two M shapes, removed the dots at the ends and kept short rounded corners. The revised mark shipped in alpha.13, which later became the basis for the [standalone reader](viewer.md). Guest pages we had already shared kept their original versions.
 
-[Масштаб и границы темы](zoom-and-topics.md) · [Переход между проектами](projects.md) · [Оглавление](index.md)
+[Zoom and topic boundaries](zoom-and-topics.md) · [Moving between projects](projects.md) · [Contents](index.md)

@@ -1,38 +1,38 @@
-# История Meat Map
+# The story of Meat Map
 
-Вы вернулись в проект после перерыва. На карте две проверки завершены. Можно ли уже дать агентам следующее поручение по новым правилам?
+You return to a project after a break. Two checks on the map are complete. Can you give your agents the next assignment under the new rules?
 
-Такую задачу мы хотели решать с помощью Meat Map. На карте можно найти решение и проследить, какие наблюдения к нему привели. В этой авторской Wiki мы собрали историю самой разработки. В ней остались неудачные варианты, изменения после обратной связи и вопросы, на которые ещё нет ответа.
+We built Meat Map to help answer questions like this. Follow a decision back to the observations that led to it. This wiki tells the story of the reader itself, including failed attempts, changes prompted by feedback and questions we have yet to answer.
 
-**[Открыть карту разработки](https://insearcher.github.io/meatmap-history/)** · [Карта Нейросоюза](https://meatmap.neurosouz.com/)
+**[Explore the development map](https://insearcher.github.io/meatmap-history/)** · [Neurosouz community map](https://meatmap.neurosouz.com/)
 
-**[Читать историю с начала](wiki/first-shift.md)** · [Оглавление](wiki/index.md)
+**[Start at the beginning](wiki/first-shift.md)** · [Contents](wiki/index.md)
 
-**[Скачать просмотрщик](https://github.com/insearcher/meatmap)** · [Как появилась автономная версия](wiki/viewer.md)
+**[Get the reader](https://github.com/insearcher/meatmap)** · [How the standalone version came about](wiki/viewer.md)
 
-## Два способа попробовать
+## Two ways to try it
 
-- **Восстановить решение.** Прочитайте [задание для смены](wiki/try.md) и [хронику проверки](wiki/packet.md). Сначала сформулируйте ответ сами. Затем откройте [разбор](wiki/team-checks.md).
-- **Продолжить работу.** Если у вас есть физический iPhone и доступ к собранной карте, [проверьте смену статьи и возврат на карту](wiki/phone-test.md). На этом устройстве мы сценарий ещё не проверяли.
+- **Reconstruct a decision.** Read the [handover assignment](wiki/try.md) and [the account of the checks](wiki/packet.md). Write your own answer before opening the [walkthrough](wiki/team-checks.md).
+- **Continue the work.** If you have a physical iPhone and access to a built map, [try switching articles and returning to the map](wiki/phone-test.md). We have yet to run that test on the device.
 
-## Как читать материалы
+## Reading the material
 
-В [Wiki](wiki/index.md) лежат обычные страницы Markdown в формате OKF. Их можно читать по относительным ссылкам без установки приложений. Файл [story.json](story.json) описывает разделы, короткие подписи и подборки по вопросам для сборки карты. Связь между соседними страницами в этой навигации сама по себе не доказывает, что одна работа зависела от другой.
+The [wiki](wiki/index.md) contains ordinary Markdown pages in Open Knowledge Format (OKF). Follow their relative links without installing an app. The [navigation file](story.json) describes sections, short labels and paths grouped by question. Two pages being neighbors on a path does not by itself establish a dependency between the tasks.
 
-Мы пересказали реальную историю и отдельно обозначили учебные примеры. За цифрами стоят разные версии и условия проверки. Первичные рабочие материалы остались у автора. В [версии для браузера](docs/index.html) просмотрщик встроен в страницу.
+We retell real events and identify teaching examples separately. Measurements refer to different versions and test conditions. The author retains the original working material. The [browser edition](docs/index.html) includes the reader in the page.
 
-## Как собрать эту историю в карту
+## Build the history map
 
-Скачайте архивы обоих репозиториев и распакуйте в соседние папки `meatmap` и `meatmap-history`. Понадобятся Node.js 22 или новее и Python 3.10 или новее с PyYAML. Из папки `meatmap` выполните команду.
+Download both repository archives and unpack them into adjacent folders named `meatmap` and `meatmap-history`. You need Node.js 22 or later, Python 3.10 or later and PyYAML. From the `meatmap` folder, run this command.
 
 ```sh
 python3 -IB okf/build.py ../meatmap-history/story.json --map ./map.mjs -o ../history-map
 ```
 
-Откройте `history-map/index.html` в браузере. В сборку входят 32 страницы. Если хотите пройти задание самостоятельно, сначала откройте его по ссылке выше. На общей карте видны и заголовки разбора.
+Open `history-map/index.html` in a browser. The build includes 32 pages. To try the exercise without hints, follow the assignment link above first. The overview shows the walkthrough titles too.
 
-## Об этой редакции
+## About this edition
 
-Автор — [insearcher](https://github.com/insearcher). ИИ-агенты помогли восстановить ход работы, написать и проверить материалы. Это тематический пересказ. В первом срезе было 840 рабочих записей, у 12 из них для разбора имелись только заголовки. В конце добавлена история выпуска и мобильной версии.
+Written by [insearcher](https://github.com/insearcher) with help from AI agents who reconstructed the sequence of work, drafted the material, translated it into English and checked it. This is a thematic account. The first snapshot contained 840 working records. Only titles were available for 12 of them. The last sections cover the release and the mobile reader.
 
-Текст и навигация этой Wiki доступны по [CC BY 4.0](LICENSE.md). Условия распространения кода и логотипа [просмотрщика](https://github.com/insearcher/meatmap/blob/623b0adc48191b672df7bcb5716fa03efb9bdf1e/NOTICE.md) приведены в самой странице.
+The text and navigation are available under [CC BY 4.0](LICENSE.md). The page itself includes the [distribution terms for the reader and its logo](https://github.com/insearcher/meatmap/blob/623b0adc48191b672df7bcb5716fa03efb9bdf1e/NOTICE.md).

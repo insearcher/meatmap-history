@@ -1,23 +1,23 @@
 ---
 type: "note"
-title: "Как проверить, что историю можно вернуть"
+title: "Checking whether the history can be restored"
 ---
-# Как проверить, что историю можно вернуть
+# Checking whether the history can be restored
 
-Для пробного переноса выбрали разные формы записей. В одном архиве события были вложены в задания, в другом между одними и теми же документами было несколько связей. В исследовательской ветке исходный вопрос вёл к итогу через пять отчётов. При переносе мы сохранили эти пути. Новую прямую зависимость от вопроса к итогу не добавляли.
+We chose several kinds of records for a trial migration. One archive nested events inside assignments. Another had several relationships between the same documents. In a research branch, the original question led to a result through five reports. We preserved those paths without adding a direct dependency between the question and the result.
 
-## Где подсчёт файлов обманчив
+## Where file counts can mislead
 
-В одном случае местный снимок заканчивался раньше, чем журнал успешных сохранений. Для части последующих редакций были известны лишь сведения о записи. Поэтому два списка разного размера нельзя просто сложить и назвать полной историей. Нужно сопоставить сами события и проверить, какие редакции доступны.
+In one case the local snapshot ended earlier than the log of successful saves. For some subsequent revisions, all we had was a record that someone had written them. Adding the lengths of two different lists cannot establish that the history is complete. We needed to match the events and check which revisions were available.
 
-На ранней копии проекта об участии в открытой разработке удалось вернуть 125 статей и 284 отношения. Четыре ссылки вели к двум старым версиям. Когда одну версию намеренно убрали из описи, проверили и прямой переход, и путь через другую статью. У похожего текста могла оказаться иная история. После исправления читатель честно показывал два пропуска из 261 привязки в каждом из двух неполных состояний.
+From an early copy of a project about contributing to open source we recovered 125 articles and 284 relationships. Four links pointed to two older versions. We deliberately removed a version from the manifest and checked both a direct link and a path through another article. Similar text could have a different history. After a fix the reader correctly reported two missing targets out of 261 references in each of two incomplete states.
 
-## Почему оставили историю Git
+## Why we kept the Git history
 
-На более поздней карте разработки из одной пары Wiki и архива открывались все 678 текущих и 31 прежняя редакция. С точки зрения чтения файлов всё выглядело готовым. Но у старых статей в полной истории нашлось ещё 25 исходящих связей, среди них 11 с точными редакциями. Из одиночного снимка продолжить эти пути не получалось.
+On a later development map, a single wiki and archive pair opened all 678 current and 31 earlier revisions. At the file level everything looked ready. Yet the full history contained another 25 outgoing links from earlier articles, including 11 to exact revisions. A single snapshot could not carry us down those paths.
 
-Мы добавили в проверку ещё один шаг. Открыв старый отчёт, нужно пройти по ссылке из него к его собственному основанию. Для материалов с программами дополнительно проверяли, можно ли вернуть признак исполняемого файла. Совпадающих байтов для этого мало.
+We added a step to the test. After opening an old report, follow its own link to the evidence behind it. For materials containing programs, we also checked that we could restore the executable bit. Matching bytes alone cannot establish that.
 
-Так у Wiki с сегодняшним состоянием, архива исходных записей и истории Git обнаружились разные задачи. Это существенно для переноса старых проектов. Начать [первую короткую запись](method.md) можно без такого комплекта.
+The current wiki, the archive of original records and Git history each served a purpose when migrating old projects. You can make [your first short record](method.md) without that entire setup.
 
-[Проверка прошлого состояния](past.md) · [Одна рабочая история](one-history.md) · [Оглавление](index.md)
+[Checking a past state](past.md) · [A single working history](one-history.md) · [Contents](index.md)

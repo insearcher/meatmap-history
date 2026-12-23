@@ -1,28 +1,28 @@
 ---
 type: "note"
-title: "Когда сохранять точную редакцию"
+title: "When to keep an exact revision"
 ---
-# Когда сохранять точную редакцию
+# When to keep an exact revision
 
-Однажды отчёт и уже закрытая версия его задания попали в один коммит. Если взять состояние задания в этом коммите, мы увидим, чем кончилась работа. Для проверки требований исполнителю может понадобиться то, с чего она началась.
+Once a report and the closed version of its assignment landed in the same commit. The assignment at that commit tells us how the work ended. To check the original requirements, we may need the version from the start.
 
-На одном срезе разработки 35 ссылок указывали на прежние редакции. По дате появления ссылающейся статьи удалось выбрать правильную старую версию лишь в трёх случаях. Из 35 редакций 25 нашлись в истории страниц, ещё десять потребовали сохранённых отдельно материалов.
+In one development snapshot, 35 links pointed to earlier revisions. Choosing by the date the citing article first appeared found the right revision in just three cases. We found 25 of the 35 revisions in page history. The remaining ten required separately saved material.
 
-## Что удалось повторить
+## What we could repeat
 
-- В пробе с шестью парами агентов готовые обозначения версий лежали возле источников. Все авторы сохранили точные версии пяти важных оснований. По основной оценке каждый из трёх способов записи дал 23 успешных случая из 24. Разница проявилась на обычных указателях, где точность до редакции была излишней.
-- На реальных материалах с одинаковым видимым текстом двух редакций преимущество подсказки в первой серии обеспечил один автор. Когда команда запроса сама оформляла ссылку, направление различия поменялось.
-- Затем четыре автора сделали по восемь записей. Двенадцать читателей получили одинаковые тексты с разным оформлением ссылки. В основных ответах с простым путём смысл восстановили в 22 случаях из 24, обе редакции использовали в 17. Со ссылкой автора оба результата составили 24 из 24. Все авторы уже указали точные версии. Автоматическая подстановка дала те же тексты. После исключения навигационных вопросов разница в понимании исчезла.
-- В вымышленной истории с одной, тремя и десятью промежуточными правками все 72 раза удалось найти нужные версии. При проверке формы у группы с точными ссылками зачли 31 ответ из 36. Один читатель пять раз пропустил поле. У группы с обычными путями приняли все 36 ответов. По смыслу обе стороны дали 36 из 36. Найти нужный текст помогали заголовки и подсказки. Устойчивого выигрыша в скорости или точности не обнаружили.
+- In a trial with six pairs of agents, version identifiers were available next to the sources. All authors retained the exact revisions for five important pieces of evidence. On the main measure, each of three recording methods succeeded in 23 of 24 cases. Differences emerged for ordinary pointers where an exact revision was unnecessary.
+- With real material where two revisions had identical visible text, one author accounted for the advantage of a hint in the first series. When the query command formatted the reference itself, the direction of the difference reversed.
+- Next, four authors made eight records each. Twelve readers received identical texts with different reference formats. With a plain path, readers recovered the meaning in 22 of 24 main answers and used both revisions in 17. With the author's reference, both scores reached 24 of 24. Every author had already specified exact versions. Automatic substitution produced the same texts. Once we excluded navigation questions, the difference in understanding disappeared.
+- In a fictional history with one, three and ten intervening edits, readers found the required versions in all 72 cases. We accepted 31 of 36 forms from the exact-reference group. One reader skipped a field five times. We accepted all 36 forms from the plain-path group. Both groups scored 36 of 36 on meaning. Titles and hints helped readers find the text. We found no consistent advantage in speed or accuracy.
 
-## Как оставить основание
+## How to cite the evidence
 
-Для поиска действующей инструкции достаточно обычной ссылки. Если вывод зависит от конкретного условия, оставьте его рядом с выводом, назовите редакцию и нужный пункт. Для Git укажите известный читателю репозиторий, полный идентификатор коммита и путь на тот момент. Проверьте, что по этому сочетанию открывается нужный документ.
+An ordinary link is enough to find a current instruction. If a conclusion depends on a particular condition, state it beside the conclusion and identify the revision and the relevant section. For Git, give a repository the reader knows, the full commit ID and the path at that commit. Check that the combination opens the intended document.
 
-При передаче между копиями обе группы получили правильные байты восемь раз из восьми. Обосновать выбор версии автора по одному пути не удалось ни разу, с точным указанием — во всех восьми случаях. Возврат прежнего текста объясняет, как одинаковые байты могут относиться к разным моментам.
+In transfers between copies, both groups retrieved the right bytes eight times out of eight. A path alone never established why the author chose that version. An exact reference established it in all eight cases. Reverting to earlier text shows how identical bytes can belong to different moments.
 
-У получателей не было квитанций о проверке версии, оставшихся у автора. Отдельная программа проверки без таких квитанций могла отказать, хотя саму версию удавалось прочитать из Git.
+The recipients lacked the author's records of revision checks. Without those records, a separate verification program could refuse a revision that was still readable from Git.
 
-Точная ссылка не выдаёт доступа и не устанавливает, что человек действительно читал документ. Если версия может исчезнуть, иногда полезна разрешённая копия существенного фрагмента. Если копировать нельзя, обозначьте пробел.
+An exact link grants no access and cannot prove that a person read a document. If a version may disappear, consider retaining an authorized copy of the essential passage. If you cannot copy it, identify the gap.
 
-[Как читать результаты опыта](experiments.md) · [Что остаётся у автора](authors.md) · [Оглавление](index.md)
+[Interpreting the experiment](experiments.md) · [What authors keep](authors.md) · [Contents](index.md)

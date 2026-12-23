@@ -1,27 +1,27 @@
 ---
 type: "note"
-title: "Почему отчёт пропадал у следующего читателя"
+title: "Why the next reader lost the report"
 ---
-# Почему отчёт пропадал у следующего читателя
+# Why the next reader lost the report
 
-На месте всё открывалось. В опыте с переносом из сохранённой версии намеренно исключили архив прежних редакций. В рабочей папке он ещё лежал, поэтому местная проверка прошла. В чистой папке ссылка из решения потеряла основание.
+Everything opened on the original machine. For a transfer test, we deliberately left the archive of earlier revisions out of the saved version. The archive was still in the working folder, so the local check passed. In a clean folder the link from the decision could no longer reach its evidence.
 
-Мы стали отдельно проверять, что можно восстановить по сохранённой версии. В ранней пробе из первых двух состояний проекта удалось вернуть три прежних поручения. Это проверили в новой папке на одной машине. Доступ другого участника и столкновение одновременных правок оставались отдельными вопросами.
+We started checking what we could restore from the saved version alone. In one early trial we recovered three earlier assignments from the first two project states. We used a new folder on one machine. Access for another participant and conflicting edits remained open questions.
 
-## Как уместить историю в переносимый файл
+## Fitting the history into a portable file
 
-Если в отчёте поменялся только статус, его текст можно показать повторно. Для этого пришлось различить редакцию всего документа, включая служебную часть, и содержимое статьи, которое видит человек.
+When only the status of a report changes, we can reuse its text. We had to distinguish the revision of the whole document, including its metadata, from the article body a person reads.
 
-В опыте с 284 документами мы собрали два состояния и исправили один отчёт. Для 568 обращений к текстам хватило 285 отдельных текстов. Размер переносимой страницы уменьшился примерно с 6,75 до 3,96 МБ. При массовой правке выигрыш будет другим.
+We built two states of a project with 284 documents and corrected one report. We needed just 285 distinct bodies for 568 references to text. The portable page shrank from about 6.75 to 3.96 MB. The savings would differ if many articles changed at once.
 
-Для боковой вкладки выбрали ещё один способ. Сначала она получает оглавление и связи. При выборе статьи запрашивает текст именно из открытого снимка. В стендовом опыте для первого показа графа не понадобилось ни одного чтения Markdown. Это счётчик обращений к файлам. Скорость, которую ощущает человек, мы так не измерили.
+For the side panel we took another approach. It loads the contents and links first. When someone picks an article, the panel asks for the text from the snapshot that is already open. In a controlled test, the first display of the graph required zero Markdown reads. We counted file accesses. We did not measure perceived speed.
 
-## Где искать карту завтра
+## Where to find the map tomorrow
 
-От результата хотелось переходить к исходной формулировке поручения. Сохранять на карте каждую промежуточную реплику тогда не стали.
+We wanted to go from a result back to the original assignment. At that stage we chose to leave intermediate conversation turns out of the map.
 
-Снимок позволяет увидеть проект таким, каким он был в день сборки. Для продолжения работы удобнее иметь постоянную вкладку проекта. В ней проверяли и переход к исходному заданию. Однажды команда перехода была на экране, но нажатие терялось между окном источника и приложением. После исправления проверяли весь переход вплоть до запроса приложению.
+A snapshot shows the project on the day of the build. A persistent project tab is more convenient for ongoing work. We also tested the trip back to the original task there. Once the action was visible on screen, but the click got lost between the source window and the app. After the fix we checked the full path through to the request reaching the app.
 
-Оставалась ещё одна возможность потерять смысл. Даже безупречно открывающийся файл мог оказаться [слишком коротким пересказом](reports.md).
+Even a file that opened perfectly could still lose meaning if it contained [an overly short summary](reports.md).
 
-[Начало истории](first-shift.md) · [Оглавление](index.md)
+[How it started](first-shift.md) · [Contents](index.md)

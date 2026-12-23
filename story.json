@@ -1,7 +1,7 @@
 {
   "format": 1,
   "id": "meat-map-story",
-  "title": "Как появилась Meat Map",
+  "title": "How Meat Map came to be",
   "sources": [
     {
       "name": "story",
@@ -46,208 +46,208 @@
   "pages": {
     "story/index.md": {
       "id": "history",
-      "short": "История Meat Map"
+      "short": "The story of Meat Map"
     },
     "story/first-shift.md": {
       "id": "first-shift",
-      "short": "Зачем нужна карта",
+      "short": "Why build a map?",
       "parent": "history",
-      "why": "Начните с задачи человека, который вернулся к работе с агентами.",
+      "why": "Start with someone returning to a project after working with agents.",
       "role": "synthesis"
     },
     "story/reader.md": {
       "id": "reader",
-      "short": "Куда пропал отчёт",
+      "short": "The missing report",
       "parent": "first-shift",
-      "why": "Узнайте, почему на прежнем месте отчёт открывался, а после переноса пропадал."
+      "why": "Find out why a report opened in its original folder but disappeared after a transfer."
     },
     "story/reports.md": {
       "id": "reports",
-      "short": "Отчёт или пересказ",
+      "short": "Report or summary?",
       "parent": "reader",
-      "why": "После проверки доставки полезно сравнить содержимое статьи с оригиналом."
+      "why": "Once delivery works, compare the article with the original."
     },
     "story/try.md": {
       "id": "try",
-      "short": "Проба · Две проверки",
+      "short": "Try the two checks",
       "parent": "history",
-      "why": "Для самостоятельной пробы откройте задание до чтения разбора.",
+      "why": "Start the exercise before opening the walkthrough.",
       "role": "synthesis"
     },
     "story/packet.md": {
       "id": "packet",
-      "short": "Хроника для ответа",
+      "short": "A team review",
       "parent": "try",
-      "why": "По этой хронике составьте свой ответ на задание."
+      "why": "Use this sequence of events to prepare your own answer."
     },
     "story/team-checks.md": {
       "id": "team-checks",
-      "short": "Разбор после ответа",
+      "short": "The walkthrough",
       "parent": "try",
-      "why": "Сопоставьте свой ответ с разбором двух проверок. Укажите, что ещё требует решения."
+      "why": "Compare your answer with both findings and identify the decision still needed."
     },
     "story/routes.md": {
       "id": "routes",
-      "short": "Навигация на карте",
+      "short": "Finding your way",
       "parent": "history",
-      "why": "Здесь собраны опыты с поиском, масштабом и видом карточек.",
+      "why": "Explore trials of search, zoom and card design.",
       "role": "synthesis"
     },
     "story/guest.md": {
       "id": "guest",
-      "short": "Что увидел гость",
+      "short": "What guests saw",
       "parent": "routes",
-      "why": "Посмотрите, как поиск проверяли на гостевой истории."
+      "why": "See how we tested search on a history prepared for guests."
     },
     "story/zoom-and-topics.md": {
       "id": "zoom-and-topics",
-      "short": "Как остаться в теме",
+      "short": "Staying in a topic",
       "parent": "guest",
-      "why": "На примере телефона можно сравнить управление масштабом и смену раздела."
+      "why": "Compare zooming on a phone with switching between sections."
     },
     "story/cards.md": {
       "id": "cards",
-      "short": "Тема или статья",
+      "short": "Topic or article?",
       "parent": "zoom-and-topics",
-      "why": "Посмотрите, как отличить тему от статьи на общем плане."
+      "why": "Learn how to spot expandable topics in the overview."
     },
     "story/questions.md": {
       "id": "questions",
-      "short": "Пути к решению",
+      "short": "Paths to a decision",
       "parent": "history",
-      "why": "Откройте опыты с несколькими путями к одному выводу.",
+      "why": "Explore several routes to one conclusion.",
       "role": "synthesis"
     },
     "story/replies.md": {
       "id": "replies",
-      "short": "К какому вопросу вернулись",
+      "short": "Which question?",
       "parent": "questions",
-      "why": "Проверьте, о чём говорит адрес ответа и что можно вывести из похожих слов."
+      "why": "Compare what the reply target tells us with what we can infer from similar words."
     },
     "story/projects.md": {
       "id": "projects",
-      "short": "Между проектами",
+      "short": "Between projects",
       "parent": "replies",
-      "why": "На примере обмена между проектами сравните порядок событий с происхождением идеи."
+      "why": "Follow a result across projects and compare event order with the origin of the idea."
     },
     "story/format.md": {
       "id": "format",
-      "short": "Зачем проекту OKF",
+      "short": "Why OKF?",
       "parent": "history",
-      "why": "Раздел о выборе формата, прошлых редакциях и месте записи.",
+      "why": "Explore the choice of format, earlier revisions and where to write.",
       "role": "synthesis"
     },
     "story/alternatives.md": {
       "id": "alternatives",
-      "short": "Готовый поиск",
+      "short": "Existing search tools",
       "parent": "format",
-      "why": "Сравните с пробой готового поиска по текстам и сводке."
+      "why": "Compare searches on the source texts and a guide."
     },
     "story/past.md": {
       "id": "past",
-      "short": "Что знали тогда",
+      "short": "What we knew then",
       "parent": "format",
-      "why": "Проверьте, как сегодняшние статусы меняют картину прошлого."
+      "why": "See how today's statuses can change our view of the past."
     },
     "story/restoration.md": {
       "id": "restoration",
-      "short": "Проверка переноса",
+      "short": "Testing recovery",
       "parent": "past",
-      "why": "Здесь показано, как проверить переход из старого отчёта к его собственному основанию."
+      "why": "Follow a link from an old report to its own evidence."
     },
     "story/editing.md": {
       "id": "editing",
-      "short": "Из Wiki в карточки",
+      "short": "From wiki to cards",
       "parent": "format",
-      "why": "Здесь описан опыт, в котором первой появлялась статья.",
+      "why": "See what happened when we wrote the article first.",
       "role": "synthesis"
     },
     "story/one-history.md": {
       "id": "one-history",
-      "short": "Где править историю",
+      "short": "Where to edit",
       "parent": "editing",
-      "why": "Рассмотрите случай, когда у карты и статьи появились разные редакции."
+      "why": "Explore a case where the map and the article had different revisions."
     },
     "story/openwiki.md": {
       "id": "openwiki",
-      "short": "Проба OpenWiki",
+      "short": "Trying OpenWiki",
       "parent": "one-history",
-      "why": "Сравните ручную работу с тем, что удалось поручить готовым программам."
+      "why": "See which tasks existing tools handled and which needed an author."
     },
     "story/method.md": {
       "id": "method",
-      "short": "Запись для смены",
+      "short": "A handover note",
       "parent": "history",
-      "why": "Короткое правило записи можно проверить по опытам с передачей работы.",
+      "why": "Try a short recording guide against the handover experiments.",
       "role": "synthesis"
     },
     "story/experiments.md": {
       "id": "experiments",
-      "short": "Достаточно ли сводки",
+      "short": "Is a summary enough?",
       "parent": "method",
-      "why": "Здесь сопоставлены ответы агентов при разных способах чтения."
+      "why": "Compare agent answers with different reading options."
     },
     "story/versions.md": {
       "id": "versions",
-      "short": "Когда важна редакция",
+      "short": "When revisions matter",
       "parent": "method",
-      "why": "Сравните поиск сегодняшней инструкции с проверкой основания прежнего решения."
+      "why": "Compare finding a current instruction with checking the basis for an earlier decision."
     },
     "story/authors.md": {
       "id": "authors",
-      "short": "Своя Wiki и библиотека",
+      "short": "An author's wiki",
       "parent": "history",
-      "why": "Сопоставьте общий раздел библиотеки и самостоятельную Wiki автора.",
+      "why": "Compare a shared library section with an independently maintained wiki.",
       "role": "synthesis"
     },
     "story/contribution.md": {
       "id": "contribution",
-      "short": "Передача опыта",
+      "short": "Sharing experience",
       "parent": "authors",
-      "why": "Пример показывает, чего не хватало читателю для самостоятельного продолжения."
+      "why": "Find out what a reader needed to continue the work alone."
     },
     "story/community.md": {
       "id": "community",
-      "short": "Первый вклад",
+      "short": "First contribution",
       "parent": "contribution",
-      "why": "Откройте разбор пути от вопроса в библиотеке до возможного вклада."
+      "why": "Follow a library question to a possible contribution."
     },
     "story/viewer.md": {
       "id": "viewer",
-      "short": "Отдельный просмотрщик",
+      "short": "Standalone reader",
       "parent": "history",
-      "why": "Узнайте, как из alpha.13 выделили программу, с которой автор может показать собственную историю.",
+      "why": "See how we turned alpha.13 into a reader for other authors' stories.",
       "role": "synthesis"
     },
     "story/snapshot.md": {
       "id": "snapshot",
-      "short": "Карта из нескольких Wiki",
+      "short": "Several wikis, one map",
       "parent": "viewer",
-      "why": "Посмотрите, какие версии попадают в статический выпуск."
+      "why": "Find out which revisions go into a static release."
     },
     "story/mobile.md": {
       "id": "mobile",
-      "short": "Статья на телефоне",
+      "short": "Reading on a phone",
       "parent": "viewer",
-      "why": "Здесь описан путь от замечания о постоянно открытой статье до выпуска управления жестами."
+      "why": "Trace the change from an always-open article to gesture controls."
     },
     "story/highlight.md": {
       "id": "highlight",
-      "short": "Что ещё выделено",
+      "short": "Checking the highlight",
       "parent": "mobile",
-      "why": "Сравните исправление старой подсветки и границы проверки в эмуляции."
+      "why": "See what we fixed and what emulation could tell us."
     },
     "story/phone-test.md": {
       "id": "phone-test",
-      "short": "Проверка на iPhone",
+      "short": "An iPhone test",
       "parent": "highlight",
-      "why": "Задание для первого прохода на физическом устройстве. Результат ещё неизвестен."
+      "why": "Try the first check on a physical device. The result is still open."
     }
   },
   "views": {
     "main": {
       "initial": "history",
-      "title": "Как появилась Meat Map",
+      "title": "How Meat Map came to be",
       "groups": [
         "first-shift",
         "try",
@@ -261,8 +261,8 @@
       "paths": [
         {
           "id": "two-checks",
-          "title": "Что передать после двух проверок?",
-          "tag": "Проба",
+          "title": "What should we hand over after two checks?",
+          "tag": "Exercise",
           "members": [
             "try",
             "packet",
@@ -271,8 +271,8 @@
         },
         {
           "id": "storyline",
-          "title": "Как от работы с агентами пришли к чтению карты на телефоне?",
-          "tag": "Ход работы",
+          "title": "How did work with agents lead to reading a map on a phone?",
+          "tag": "Development",
           "members": [
             "history",
             "first-shift",
@@ -290,8 +290,8 @@
         },
         {
           "id": "earlier-editions",
-          "title": "Почему сегодняшней Wiki бывает мало?",
-          "tag": "Основания",
+          "title": "When is the current wiki insufficient?",
+          "tag": "Evidence",
           "members": [
             "format",
             "past",
@@ -302,8 +302,8 @@
         },
         {
           "id": "sharing",
-          "title": "Как передать свою работу другим участникам?",
-          "tag": "Первый вклад",
+          "title": "How can other contributors build on our work?",
+          "tag": "First contribution",
           "members": [
             "history",
             "method",
@@ -317,49 +317,49 @@
     },
     "first-shift": {
       "initial": "first-shift",
-      "title": "С чего началась Meat Map?",
+      "title": "How did Meat Map begin?",
       "groups": []
     },
     "try": {
       "initial": "try",
-      "title": "Что передать следующей смене?",
+      "title": "What would you tell the next shift?",
       "groups": []
     },
     "routes": {
       "initial": "routes",
-      "title": "Как найти статью и сохранить место?",
+      "title": "How can I find an article and keep my place?",
       "groups": []
     },
     "questions": {
       "initial": "questions",
-      "title": "Как один вывод связан с разными вопросами?",
+      "title": "How can one conclusion answer several questions?",
       "groups": []
     },
     "format": {
       "initial": "format",
-      "title": "Как сохранить основания в Wiki?",
+      "title": "How can a wiki preserve evidence?",
       "groups": [
         "editing"
       ]
     },
     "method": {
       "initial": "method",
-      "title": "Что оставить следующей смене?",
+      "title": "What should we leave for the next shift?",
       "groups": []
     },
     "authors": {
       "initial": "authors",
-      "title": "Как поделиться историей проекта?",
+      "title": "How can we share a project history?",
       "groups": []
     },
     "editing": {
       "initial": "editing",
-      "title": "Как получить карту из одной истории?",
+      "title": "How do we build a map from one history?",
       "groups": []
     },
     "viewer": {
       "initial": "viewer",
-      "title": "Как устроено чтение на телефоне?",
+      "title": "How does reading on a phone work?",
       "groups": []
     }
   }

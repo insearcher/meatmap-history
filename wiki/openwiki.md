@@ -1,27 +1,27 @@
 ---
 type: "note"
-title: "Что поручить готовым инструментам"
+title: "Which tasks could existing tools handle?"
 ---
-# Что поручить готовым инструментам
+# Which tasks could existing tools handle?
 
-В учебной Wiki проверка формата нашла ошибки в ссылках и заголовочных полях, но пропустила расхождение текста с архивом. Это оставляло вопрос, какую ещё работу можно поручить готовым программам.
+In a sample wiki, format validation caught errors in links and front matter but missed a discrepancy between the text and the archive. We wanted to learn what else existing software could do for us.
 
-Владелец предложил сравнивать варианты по объёму ручной работы в обычный день. Для этого мы проверили OpenWiki 0.11.0 на трёх небольших задачах. Проекты оставались на прежнем порядке работы.
+The owner suggested comparing options by the manual work they require on an ordinary day. We tested OpenWiki 0.11.0 on three small tasks. The projects kept their existing workflows.
 
-## Изменить документацию вслед за правилом
+## Updating documentation when a rule changes
 
-В учебном примере агент написал две статьи и указал строки программы. При изменении значения с 8 до 12 потребовалось обновить одну статью. При переносе правила в другой файл пришлось заменить ссылку. Повторный запуск без изменений не создал новой работы.
+In a teaching example an agent wrote two articles and cited lines of code. Changing a value from 8 to 12 put one article in the update queue. Moving the rule to another file required replacing the reference. Running again without changes created no new work.
 
-Существующая строка программы могла получить положительную отметку проверки, даже когда автор намеренно приписал ей неверный смысл. Сопоставление условия с выводом остаётся задачей автора.
+The tool could mark a reference to a real line of code as verified even when the author deliberately misrepresented its meaning. The author still has to compare the condition with the conclusion.
 
-## Объяснить старое решение
+## Explaining a past decision
 
-На одном обезличенном эпизоде изменение сразу под прежней цитатой было видно как изменение файла. Прямая замена цитаты привела к предупреждению об устаревании, удаление — к отметке о недоступности. Когда автор отдельно описал старое условие, поиск стал находить и прошлое, и настоящее. Автор знал ответ заранее. Старые тексты проверяли по Git.
+In one anonymized case, an edit immediately below an earlier quotation registered as a file change. Replacing the quotation itself triggered a warning that it was stale. Deleting it marked the reference unavailable. When the author explicitly described the earlier condition, search could find both past and present. The author knew the answer in advance. We checked earlier texts in Git.
 
-## Различить одноимённые статьи
+## Telling articles with identical names apart
 
-В двух вымышленных проектах один и тот же запрос находил 17 и 46 секунд. После правки второго проекта — 17 и 58. Один перефразированный запрос не дал совпадений. При передаче ответа полезно сохранить название источника, страницу и раздел. Снятие ссылки из общего поиска не отзывает доступ к файлу.
+Across two fictional projects, the same query found 17 and 46 seconds. After we edited the second project, the results were 17 and 58. One paraphrase returned no matches. When passing along a result, keep the source name, page and section together. Removing a link from shared search does not revoke file access.
 
-По итогам предложили попробовать готовый инструмент на одном проекте, оставить записи в OKF, историю в Git и отдельно [фиксировать смысл важных изменений](method.md). Массового перехода по результатам этих проб не было.
+We proposed trying the existing tool on one project, keeping the records in OKF and the history in Git, and separately [recording what important changes meant](method.md). The trials led to no general rollout.
 
-[Одна рабочая история](one-history.md) · [Оглавление](index.md)
+[A single working history](one-history.md) · [Contents](index.md)

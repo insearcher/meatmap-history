@@ -1,25 +1,25 @@
 ---
 type: "note"
-title: "Зачем проекту понадобился OKF"
+title: "Why the project needed OKF"
 ---
-# Зачем проекту понадобился OKF
+# Why the project needed OKF
 
-У нас уже были рукописный путеводитель, отдельные отчёты и карта. Хотелось, чтобы человек мог открыть папку и продолжить работу, даже если просмотрщик больше не используется. Для этой задачи мы попробовали Open Knowledge Format, сокращённо OKF. В нашем варианте это оглавление и статьи в Markdown с короткими описаниями в начале файла и ссылками внутри текста.
+We already had a hand-written guide, separate reports and a map. We wanted people to be able to open a folder and continue the work even if they had stopped using the reader. We tried Open Knowledge Format, or OKF. Our version uses a table of contents and Markdown articles with short descriptions at the top and links in the text.
 
-## Почему ссылка осталась в тексте
+## Why we kept links in the text
 
-В одном опыте мы взяли 16 обзорных страниц и 146 статей. Когда источники перечислили только среди свойств страницы, проверенный генератор показывал их в карточке, но не нарисовал ни одного перехода от обзора к исходной статье. После добавления обычных ссылок в текст появились 227 таких пар. Это наблюдение о конкретном способе показа.
+One experiment used 16 overview pages and 146 articles. When we listed sources only in the page metadata, the generator we tested showed them on the card but drew no links from an overview to a source article. Adding ordinary links to the text produced 227 such pairs. That result describes a particular renderer.
 
-Для чтения полезно видеть, какую часть утверждения поясняет переход. Поэтому в этой Wiki ссылка стоит возле мысли, которую можно проверить или продолжить. Для восстановления всех ролей рабочих отношений в том опыте понадобились дополнительные сведения.
+Readers benefit from knowing which part of a statement a link explains. Throughout this wiki, links sit beside the ideas readers can check or pursue. Recovering all the roles of the working relationships in that experiment required extra information.
 
-## Почему не остановились на редакторе
+## What we learned from the editor
 
-В OKF Studio открылся весь комплект из 162 статей. От общего вывода можно было пройти к двум проверкам. В одном представлении отношения сначала не отобразились. После изменения отступов списка тот же редактор показал их, хотя проверка структуры проходила и до этого. Структурную проверку и чтение конкретного пути пришлось разделить.
+OKF Studio opened all 162 articles. From a shared conclusion we could reach two checks. One view initially showed no relationships. After we changed the indentation of a list, the same editor displayed them. The structure had passed validation even before the change. We needed to check the structure and walk a specific path separately.
 
-Владелец выбрал постепенный переход к OKF и чтение через браузер. Отдельное настольное приложение как обязательный вход не подошло. Для первой пробы сообщества отложили отдельный сервер и развёртывание Outline.
+The owner chose a gradual move to OKF and reading in a browser. Requiring a separate desktop app would have made it harder to get started. For the first community trial we deferred a dedicated server and an Outline deployment.
 
-## Кто меняет исходники
+## Who edits the sources?
 
-Проект назначает того, кто ведёт записи. Авторы других проектов распоряжаются своими материалами сами. Общими могут быть инструменты переноса и правила чтения. Карта остаётся одним из способов посмотреть на историю. Теперь у нас был [формат для записи](editing.md), но оставался вопрос, [какую редакцию показывать](past.md).
+Each project chooses who keeps its records. Authors in other projects manage their own materials. We can share conversion tools and reading conventions. The map is one way of viewing the history. We now had [a format for writing](editing.md), but we still had to decide [which revision to show](past.md).
 
-[Сравнение с готовым поиском](alternatives.md) · [Оглавление](index.md)
+[Comparison with an existing search tool](alternatives.md) · [Contents](index.md)

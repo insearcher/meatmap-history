@@ -1,23 +1,23 @@
 ---
 type: "note"
-title: "Что было известно до завершения проверки"
+title: "What we knew before the check was complete"
 ---
-# Что было известно до завершения проверки
+# What we knew before the check was complete
 
-Если отобрать все статьи, существовавшие вчера, и показать их с сегодняшними статусами, вчерашняя работа может выглядеть завершённой. Мы проверили эту догадку, намеренно собрав так 59 сохранённых состояний. В 14 из них хотя бы одно поручение оказалось бы закрыто раньше времени. Это результат проверки упрощённого подхода к восстановлению.
+Take every article that existed yesterday and give it today's status. Yesterday's work may suddenly look complete. We deliberately reconstructed 59 saved states that way. In 14 of them at least one assignment would have appeared closed too early. That was a test of a simplified reconstruction method.
 
-Дальше мы открывали документ в состоянии, доступном на выбранном шаге. В пробе с 357 текущими статьями удалось различить 404 редакции. Для 25 нашлось содержимое только в архиве. Достоверного момента для помещения их на шкалу времени не было. Дата записи в Git сама по себе не датирует событие.
+We then opened each document as it stood at the selected step. In a trial with 357 current articles we could distinguish 404 revisions. For 25 of those we found content only in the archive and had no reliable time at which to place it on the timeline. A Git timestamp alone cannot date the underlying event.
 
-## Какую часть истории показать
+## How much history should we show?
 
-Если от [общего вывода о двух проверках](team-checks.md) пройти назад по всем связям, в одном из опытов получается 101 более ранняя запись. Если оставить только поручения, ответы и связи с основаниями, получается шесть статей вместе с выводом. Один соседний шаг возвращает рассмотрение предложений до слияния.
+In one experiment, following every link back from the [joint conclusion about two checks](team-checks.md) reached 101 earlier records. Keeping only assignments, replies and links to evidence gave us six articles including the conclusion. One step into the surrounding context brought back the review of the proposals before the merge.
 
-У полного исключения последовательности есть цена. В истории направления стрелок при таком сокращении исчезал более ранний выбор владельца. Поэтому в опытном просмотрщике мы давали возможность добавить ближайший контекст и проверить, почему событие стоит рядом.
+Dropping sequence information altogether had a cost. In the account of how we chose the direction of the arrows, that cut removed an earlier choice by the owner. In the experimental reader we let people add the nearest context and check why two events appeared together.
 
-## Чего не хватило в переданной папке
+## What was missing from the handover folder?
 
-Другой агент получил 432 текущие статьи. Из отчёта он перешёл к уже закрытому поручению. В отчёте была записана контрольная сумма исходной редакции. Ни один файл в папке ей не соответствовал.
+Another agent received 432 current articles. A report linked to an assignment that had since closed. The report recorded a checksum for the original revision. No file in the folder matched it.
 
-Агент восстановил ход опыта и пределы разрешения на дальнейшие изменения. Проверить первоначальный текст он не мог. В этом ответе важно сохранить обе части. Правильный пересказ и наличие исходника проверяются по-разному.
+The agent reconstructed the experiment and the limits on further changes. It could not verify the original wording. Both findings matter. An accurate account and the availability of its source require separate checks.
 
-[Что хранить вместе с Wiki](restoration.md) · [Выбор формата](format.md) · [Оглавление](index.md)
+[What to keep with the wiki](restoration.md) · [Choosing a format](format.md) · [Contents](index.md)

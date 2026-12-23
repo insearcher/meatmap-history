@@ -1,17 +1,17 @@
 ---
 type: "note"
-title: "Что осталось выделенным после перехода"
+title: "What stayed highlighted after navigation?"
 ---
-# Что осталось выделенным после перехода
+# What stayed highlighted after navigation?
 
-В истории с двумя проверками один отчёт касается доставки документов, другой — правил, которыми пользуются агенты. Представьте, что вы читаете второй, а на карте всё ещё выделен первый. Оба текста могут быть точными, но указатель на экране подсказывает неверное основание.
+In the story with two checks, one report covers delivery of documents and the other covers the rules agents use. Imagine reading the second while the map still highlights the first. Both texts can be accurate, yet the on-screen cue points to the wrong evidence.
 
-Это пример того, чем мешает устаревшее выделение. Мы исправили просмотрщик, чтобы при смене статьи прежняя подсветка не оставалась на карте. При проверке перехода теперь стоит смотреть сразу на открытый текст и на то, что карта показывает выбранным.
+That illustrates the risk of a stale selection. We fixed the reader so the previous highlight clears when the article changes. A navigation check should now compare the open text with the selection on the map.
 
-## Что проверили
+## What we tested
 
-В Chrome с эмуляцией мобильного устройства провели две серии проверок. В одной было 18 сценариев, в другой — 34. По ним нельзя узнать, сколько было уникальных случаев, или судить о числе читателей.
+We ran two sets of checks in Chrome with mobile emulation. One contained 18 scenarios and the other 34. These counts tell us neither the number of unique cases nor the number of readers.
 
-На физическом iPhone эти проверки не проводили. Эмуляция позволяет рассмотреть поведение интерфейса при заданных условиях. На самом устройстве остаётся проверить, как проходит жест и удаётся ли после него продолжить чтение с нужного места.
+We did not perform these checks on a physical iPhone. Emulation shows how the interface behaves under the chosen conditions. We still need to see how the gesture works on the device and whether readers can resume in the right place afterward.
 
-[Следующая проверка на телефоне](phone-test.md) · [Почему изменили работу со статьёй](mobile.md) · [Оглавление](index.md)
+[The next phone test](phone-test.md) · [Why we changed article behavior](mobile.md) · [Contents](index.md)

@@ -1,31 +1,31 @@
 ---
 type: "exercise"
-title: "Задание следующему участнику с iPhone"
+title: "A test for the next contributor with an iPhone"
 ---
-# Задание следующему участнику с iPhone
+# A test for the next contributor with an iPhone
 
-Проверьте, получается ли на физическом iPhone прочитать две соседние статьи и вернуться к карте, сохранив понимание того, какая статья выбрана.
+On a physical iPhone, see whether you can read two neighboring articles and return to the map while keeping track of which article is selected.
 
-Нужна собранная версия Meat Map с мобильным управлением и исправлением подсветки. Если у вас только Markdown, вы сможете пройти [упражнение на понимание решения](try.md). В таком случае проверка жестов останется открытой.
+You need a build of Meat Map that includes mobile controls and the highlight fix. With Markdown alone you can still try [the exercise on understanding a decision](try.md). The gesture test will remain open.
 
-## Первый проход
+## First pass
 
-1. Откройте на карте тему с двумя статьями. Подойдёт [проба с двумя проверками](try.md), если в вашей сборке есть эта история. Запомните названия обеих карточек.
-2. Коснитесь первой карточки и прочитайте начало статьи. Попробуйте вернуться к обзору темы свайпом. Запишите, что произошло и в какую сторону вы провели пальцем. Если нужен другой жест, отметьте его.
-3. Откройте вторую статью. Сравните заголовок с выделением на карте. Если сейчас виден только текст, посмотрите на выделение при возврате.
-4. Теперь пройдите обратный путь от второй карточки к первой. Отметьте, пришлось ли заново искать тему или закрывать текст дополнительным действием.
+1. Open a topic with two articles. Try the [two-check exercise](try.md) if this story is in your build. Note both card titles.
+2. Tap the first card and read the start of the article. Try swiping back to the topic overview. Record what happened and which way you swiped. Note any other gesture you needed.
+3. Open the second article. Compare its heading with the selection on the map. If you see only the text, check the selection when you return.
+4. Go back from the second card to the first. Note whether you had to find the topic again or take an extra step to close the text.
 
-## Что записать
+## What to record
 
-Перед таблицей укажите модель телефона, версию системы, браузер и, если знаете, версию просмотрщика. Личные данные, адреса страниц и снимки закрытых материалов не нужны.
+Above the table, give the phone model, operating system version, browser and, if known, reader version. Leave out personal details, page addresses and screenshots of private material.
 
-| Переход | Что сделали | Какая статья открылась | Что выделено после перехода | Сколько лишних действий |
+| Direction | Action | Article that opened | Selection after navigation | Extra actions |
 | --- | --- | --- | --- | --- |
-| От первой ко второй | | | | |
-| От второй к первой | | | | |
+| First to second | | | | |
+| Second to first | | | | |
 
-Отдельно отметьте, можно ли осмотреть ветвь без постоянно раскрытого текста. Считайте расхождением случай, когда после перехода прежняя карточка всё ещё обозначена как текущая. Если выделения не видно, так и запишите. Отсутствие наблюдения оставляет этот пункт непроверенным.
+Separately record whether you could explore the branch without the text permanently open. Count a mismatch when the previous card is still marked current after navigation. If you cannot see a selection, say so. That check will remain unverified.
 
-Полезный итог — число проверенных переходов, число расхождений и самый короткий способ воспроизвести первое из них. Успех на одном телефоне относится только к испытанной версии и условиям.
+Report the number of transitions tested, the number of mismatches and the shortest way to reproduce the first one. A successful test on one phone applies only to the version and conditions you tried.
 
-[Что уже проверяли в эмуляции](highlight.md) · [Оглавление](index.md)
+[What we tested in emulation](highlight.md) · [Contents](index.md)
