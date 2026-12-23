@@ -23,6 +23,8 @@ The [ferry handover](wiki/repeat-lookup.md) needs a second reader. You can try i
 
 ## Reading the material
 
+[Open **After the decision** in the team review](https://insearcher.github.io/meatmap-history/#article/packet/?section=after-the-decision&question=two-checks). The map highlights the handover question. To share another passage, choose **… → Share a link**, select a heading and use **Copy link**.
+
 The [wiki](wiki/index.md) contains ordinary Markdown pages in Open Knowledge Format (OKF). Follow their relative links without installing an app. The [navigation file](story.json) describes sections, short labels and paths grouped by question. Two pages being neighbors on a path does not by itself establish a dependency between the tasks.
 
 We retell real events and identify teaching examples separately. Measurements refer to different versions and test conditions. The author retains the original working material. The [browser edition](docs/index.html) includes the reader in the page.
