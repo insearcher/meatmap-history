@@ -7,7 +7,7 @@ description: "How a team coordinating agents built a standalone reader and teste
 
 **[Explore the development map](https://insearcher.github.io/meatmap-history/)** · [Neurosouz community map](https://meatmap.neurosouz.com/)
 
-An account by the project author, updated December 23, 2026.
+An account by the project author, updated December 25, 2026.
 
 Several agents worked on a task while you were away. A month later, you open the map and see two completed checks. What can the next shift take on, and why?
 
@@ -75,6 +75,16 @@ We built Meat Map so you could come back to a project and trace the reasons behi
 - [Can a second reader recover the original sailing time?](repeat-lookup.md)
 
 - [A review across 664 OpenSpec Markdown files](openspec-review.md)
+
+## One reader again
+
+- [How two readers became one again](one-reader.md)
+- [Why a map lost links that were in the files](lost-links.md)
+- [How can someone read a map of 200 articles?](topics-first.md)
+- [Why the new map looked wrong](familiar-look.md)
+- [What did "vertical" mean?](tall-window.md)
+- [Can a map show whether the work still serves the goal?](goals-and-marks.md)
+- [Why the BB plugin moved into the public repository](plugin-move.md)
 
 ## Reading the evidence
 

@@ -53,7 +53,7 @@ Use Meat Map v0.4.0-alpha.16 or later for explicit evidence links. Download both
 python3 -IB okf/build.py ../meatmap-history/story.json --map ./map.mjs -o ../history-map
 ```
 
-Open `history-map/index.html` in a browser. Expect 44 articles and 47 links, including four explicit relationships. The 15-article handover and the OpenSpec example are separate maps. Add `--check` to the same command to see if the export is out of date without replacing any files. If you want to try the exercise without hints, start with the assignment link above. You'll see the walkthrough titles if you open the overview first.
+Open `history-map/index.html` in a browser. Expect 51 articles and 57 links, including seven explicit relationships. The 15-article handover and the OpenSpec example are separate maps. Add `--check` to the same command to see if the export is out of date without replacing any files. If you want to try the exercise without hints, start with the assignment link above. You'll see the walkthrough titles if you open the overview first.
 
 ### Rebuild with the three source excerpts
 
@@ -67,7 +67,7 @@ Run the build above with `--citation-policy /path/to/policy.json`. In the **Did 
 
 [insearcher](https://github.com/insearcher) wrote this history with help from AI agents. They reconstructed the sequence of events, drafted the articles, translated them into English and checked them. The first snapshot held 840 records. For 12 of them, all we had was a title.
 
-The articles are grouped by topic. The latest section covers the work after the first public release. We tried a new desktop layout, checked the language and tested citations to exact revisions. We also followed a handover between coding agents and traced how a rebuild lost three relationships.
+The articles are grouped by topic. Another section covers the work after the first public release. We tried a new desktop layout, checked the language and tested citations to exact revisions. We also followed a handover between coding agents and traced how a rebuild lost three relationships. The [chapter on December 24 and 25](wiki/one-reader.md) follows how two versions of the reader became one. An agent drafted it from the commits and the owner's messages.
 
 The text and navigation are available under [CC BY 4.0](LICENSE.md). The page itself includes the [distribution terms for the reader and its logo](https://github.com/insearcher/meatmap/blob/623b0adc48191b672df7bcb5716fa03efb9bdf1e/NOTICE.md).
 

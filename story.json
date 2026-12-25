@@ -53,7 +53,14 @@
     "openspec-review",
     "first-handoff",
     "second-handoff",
-    "rebuild-check"
+    "rebuild-check",
+    "one-reader",
+    "lost-links",
+    "topics-first",
+    "familiar-look",
+    "tall-window",
+    "goals-and-marks",
+    "plugin-move"
   ],
   "pages": {
     "story/index.md": {
@@ -378,6 +385,88 @@
       "role": "report",
       "state": "done",
       "textKind": "original"
+    },
+    "story/one-reader.md": {
+      "id": "one-reader",
+      "short": "One reader again",
+      "parent": "history",
+      "why": "See how two versions drifted apart and came back together in two days.",
+      "role": "synthesis"
+    },
+    "story/lost-links.md": {
+      "id": "lost-links",
+      "short": "Links that vanished",
+      "parent": "one-reader",
+      "why": "Find out why a successful build showed no relationships.",
+      "role": "report",
+      "state": "done",
+      "textKind": "original"
+    },
+    "story/topics-first.md": {
+      "id": "topics-first",
+      "short": "Topics first",
+      "parent": "one-reader",
+      "why": "See what 200 cards did to the first screen.",
+      "role": "report",
+      "state": "done",
+      "textKind": "original",
+      "links": [
+        {
+          "from": "lost-links",
+          "rel": "follows",
+          "why": "Once the links were back, the full map was too large to read at once."
+        }
+      ]
+    },
+    "story/familiar-look.md": {
+      "id": "familiar-look",
+      "short": "A familiar look",
+      "parent": "one-reader",
+      "why": "Learn why the owner stopped the work.",
+      "role": "decision",
+      "state": "done",
+      "textKind": "original",
+      "links": [
+        {
+          "from": "topics-first",
+          "rel": "follows",
+          "why": "The owner opened the resulting map and noticed that it looked different."
+        }
+      ]
+    },
+    "story/tall-window.md": {
+      "id": "tall-window",
+      "short": "What is vertical?",
+      "parent": "one-reader",
+      "why": "Follow one word that two people understood differently.",
+      "role": "decision",
+      "state": "done",
+      "textKind": "original"
+    },
+    "story/goals-and-marks.md": {
+      "id": "goals-and-marks",
+      "short": "Goals on the map",
+      "parent": "one-reader",
+      "why": "See how the goals got a place on the map and what a second agent disagreed with.",
+      "role": "report",
+      "state": "done",
+      "textKind": "original"
+    },
+    "story/plugin-move.md": {
+      "id": "plugin-move",
+      "short": "The plugin goes public",
+      "parent": "one-reader",
+      "why": "See why one folder replaced a second copy of the code.",
+      "role": "decision",
+      "state": "done",
+      "textKind": "original",
+      "links": [
+        {
+          "from": "familiar-look",
+          "rel": "follows",
+          "why": "Matching the look had left two sets of code to maintain."
+        }
+      ]
     }
   },
   "views": {
@@ -393,7 +482,8 @@
         "method",
         "authors",
         "viewer",
-        "after-release"
+        "after-release",
+        "one-reader"
       ],
       "paths": [
         {
@@ -478,6 +568,21 @@
             "repeat-lookup",
             "openspec-review"
           ]
+        },
+        {
+          "id": "one-reader",
+          "title": "How did two readers become one again?",
+          "tag": "Shared code",
+          "members": [
+            "history",
+            "one-reader",
+            "lost-links",
+            "topics-first",
+            "familiar-look",
+            "tall-window",
+            "goals-and-marks",
+            "plugin-move"
+          ]
         }
       ]
     },
@@ -531,6 +636,11 @@
     "after-release": {
       "initial": "after-release",
       "title": "Where does development continue?",
+      "groups": []
+    },
+    "one-reader": {
+      "initial": "one-reader",
+      "title": "How did two readers become one again?",
       "groups": []
     }
   }

@@ -23,6 +23,7 @@ For a new experiment, start with a question someone else can answer. Describe th
 - [A second agent without the chat](second-handoff.md). Compare both versions and open the earlier answer.
 - [Three missing relationships](rebuild-check.md). Why a complete page count was misleading.
 - [The OpenSpec case](openspec-review.md). Trace a patch decision across archived and current requirements.
+- [One reader again](one-reader.md). Two versions had drifted apart. See what the owner noticed and why the BB plugin is now public.
 
 Open a pull request in the repository where you're making the change. Link to a related issue or pull request in the other repository. Keep private discussions and personal details out of both. If a reader cannot inspect a source, say which part they can still check.
 
