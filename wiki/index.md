@@ -5,7 +5,8 @@ description: "How a team coordinating agents built a standalone reader and teste
 ---
 # How Meat Map came to be
 
-**[Explore the development map](https://insearcher.github.io/meatmap-history/)** · [Neurosouz community map](https://meatmap.neurosouz.com/)
+**[Code on GitHub](https://github.com/insearcher/meatmap)** · [Try a handoff](https://insearcher.github.io/meatmap-history/ship/)\
+[Development map](https://insearcher.github.io/meatmap-history/) · [Neurosouz map](https://meatmap.neurosouz.com/)
 
 An account by the project author, updated December 25, 2026.
 
