@@ -23,6 +23,33 @@ Open `first.html` and highlight **Which copy did each person inspect?** Select *
 
 The last command prints the [original article](first/docs/handover.md) with a historical warning. Compare it with the [new wording](second/docs/handover.md). The first agent reported that the installed rules lacked the change. The second made clear that the reviewer had checked just one installation and suggested what to verify next. Three old articles remain in [the archive](second/editions/). In our replay, all 11 original and 15 current references returned exactly the bytes we expected. The HTML shows only the current versions.
 
+## Will the old citation still open?
+
+We deliberately left `editions/` out of a copy of the second handover. The map still passed `check`. It contained all 15 current articles, but `lookup` couldn't recover the first agent's original handover.
+
+[Trace the decision in your browser](https://insearcher.github.io/meatmap-history/demos/citation.html#article/share/). Select **Waiting for input review**, then **04 The old citation worked on the full copy**. Open **Review inputs** and choose **Open current version of lookup**. You'll see which copy failed. The HTML shows the latest report. To recover the earlier one, run the replay.
+
+From the `meatmap` folder, use Node.js 22+ and [Meat Map v0.4.0-alpha.25](https://github.com/insearcher/meatmap/tree/v0.4.0-alpha.25). Pick an output path that doesn't exist yet.
+
+```sh
+node ../meatmap-history/handoff/audit.mjs ./map.mjs ./citation-test
+node map.mjs lookup ./citation-test/review delivery/lookup@b9a0b163585e
+```
+
+| Copy of the handover | Files | Waiting for review in that copy | Original wording |
+| --- | ---: | ---: | --- |
+| Full archive | 20 | 0 | All 1,405 bytes |
+| No archive | 17 | 0 | Lookup failed |
+| Just the cited edition in the archive | 18 | 0 | All 1,405 bytes |
+
+The [script](audit.mjs) records the file list and checksums for each copy. In a separate five-article map it records which two findings the recommendation relied on. One covers the current articles. The other depends on the lookup report for the full copy.
+
+Replace that report with either of the other results and Meat Map flags the second finding for review and marks the recommendation as blocked. The same thing happens when `lookup` returns the original words from the smaller archive. The report names a different set of files. The check on the current articles stays unchanged.
+
+An old report can still give you an empty queue after the files go missing. Run `lookup` on the copy you actually send. This exercise tests one citation.
+
+AI agents ran the checks and wrote the replay. The script runs the commands again and reuses an adaptation of the agents' findings. It doesn't call a model. [MIT license for the script](../docs/ship/LICENSE.txt).
+
 ## Inputs and limits
 
 Both agents used the [same public tools](https://github.com/insearcher/meatmap/tree/cddc50bc2d5209139bef9a2577d7b7d2012eb1a0). The line numbers refer to the linked revision and include each file's header.
