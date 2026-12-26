@@ -29,11 +29,10 @@ We deliberately left `editions/` out of a copy of the second handover. The map s
 
 [Trace the decision in your browser](https://insearcher.github.io/meatmap-history/demos/citation.html#article/share/). Select **Waiting for input review**, then **04 The old citation worked on the full copy**. Open **Review inputs** and choose **Open current version of lookup**. You'll see which copy failed. The HTML shows the latest report. To recover the earlier one, run the replay.
 
-From the `meatmap` folder, use Node.js 22+ and [Meat Map v0.4.0-alpha.25](https://github.com/insearcher/meatmap/tree/v0.4.0-alpha.25). Pick an output path that doesn't exist yet.
+You can skip the earlier build steps. Put [this repository](https://github.com/insearcher/meatmap-history) and [Meat Map v0.4.0-alpha.25](https://github.com/insearcher/meatmap/tree/v0.4.0-alpha.25) side by side in folders named `meatmap-history` and `meatmap`. From `meatmap`, run the replay with Node.js 22 or later. It creates `citation-test`, so stop if that path already exists.
 
 ```sh
 node ../meatmap-history/handoff/audit.mjs ./map.mjs ./citation-test
-node map.mjs lookup ./citation-test/review delivery/lookup@b9a0b163585e
 ```
 
 | Copy of the handover | Files | Waiting for review in that copy | Original wording |
@@ -41,6 +40,28 @@ node map.mjs lookup ./citation-test/review delivery/lookup@b9a0b163585e
 | Full archive | 20 | 0 | All 1,405 bytes |
 | No archive | 17 | 0 | Lookup failed |
 | Just the cited edition in the archive | 18 | 0 | All 1,405 bytes |
+
+<details>
+<summary>Read the original article and the report that checked it</summary>
+
+After a successful replay, stay in `meatmap`. This prints the first agent's 1,405-byte article from the full copy.
+
+```sh
+node map.mjs lookup ./citation-test/full merge-handover/handover@b81302565f4d
+```
+
+The **lookup report** has its own address. It records the version of Meat Map used to run the check. When we switched from [alpha.25](https://github.com/insearcher/meatmap/tree/v0.4.0-alpha.25) to [alpha.29](https://github.com/insearcher/meatmap/tree/v0.4.0-alpha.29), the article stayed identical, but the report's address changed.
+
+In a POSIX shell, read the report's revision from the start of your run and use it to retrieve the report for the full copy.
+
+```sh
+revision=$(node -p "require('./citation-test/before.json').nodes.find(n => n.id === 'lookup').revision") &&
+  node map.mjs lookup ./citation-test/review "delivery/lookup@$revision"
+```
+
+Both lookups print a historical edition warning to stderr. That's expected.
+
+</details>
 
 The [script](audit.mjs) records the file list and checksums for each copy. In a separate five-article map it records which two findings the recommendation relied on. One covers the current articles. The other depends on the lookup report for the full copy.
 
