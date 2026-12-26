@@ -1,0 +1,50 @@
+{
+  "links": {
+    "ms": 284,
+    "status": 0,
+    "flags": {
+      "rule": "current",
+      "run": "current",
+      "api": "current",
+      "speed": "current",
+      "clients": "current",
+      "ship": "current"
+    }
+  },
+  "pinned": {
+    "ms": 284,
+    "status": 2,
+    "flags": {
+      "rule": "current",
+      "run": "current",
+      "api": "current",
+      "speed": "review",
+      "clients": "current",
+      "ship": "blocked"
+    }
+  },
+  "missing": {
+    "ms": 284,
+    "status": 2,
+    "flags": {
+      "rule": "current",
+      "run": "current",
+      "api": "current",
+      "speed": "missing",
+      "clients": "current",
+      "ship": "blocked"
+    }
+  },
+  "within-limit": {
+    "ms": 185,
+    "status": 2,
+    "flags": {
+      "rule": "current",
+      "run": "current",
+      "api": "current",
+      "speed": "review",
+      "clients": "current",
+      "ship": "blocked"
+    }
+  }
+}

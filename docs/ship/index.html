@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="An agent approved a release. One measurement changed. Trace what needs review with a six-note Meat Map, then replay the check locally.">
+<meta property="og:title" content="Can we still ship? A Meat Map handoff">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Six Markdown notes. One corrected measurement. Find the decision that depends on it.">
+<link rel="canonical" href="https://insearcher.github.io/meatmap-history/ship/">
+<meta property="og:url" content="https://insearcher.github.io/meatmap-history/ship/">
+<meta property="og:image" content="https://insearcher.github.io/meatmap-history/ship/preview.jpg">
+<meta property="og:image:alt" content="A release handoff. One p95 measurement changed from 184 to 284 milliseconds. Which notes need another look?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f8f7f2">
+<title>Can we still ship? · Meat Map</title>
+<style>
+:root{--ink:#1b201f;--muted:#525e5c;--paper:#f8f7f2;--line:#d5d9d3;--green:#00644b;--greenlight:#e2f2e9;--rust:#a43b1d;--maroon:#7b263a;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1100px,91vw);color:var(--ink);background:var(--paper);font:17px/1.49 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,a{font:inherit;color:inherit;touch-action:manipulation}
+button{cursor:pointer;background:none;text-align:left;border:none}
+a{text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--green)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #3772cb;outline-offset:4px}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{height:82px;border-bottom:1px solid var(--ink)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:770;font-size:21px;letter-spacing:-.7px;text-decoration:none}
+.logo img{display:block;width:40px;height:26px;filter:brightness(.12)}
+header nav{display:flex;gap:26px;font-size:15px;font-weight:620}
+header nav a,.go{text-decoration:none}
+header nav a:hover,.go:hover{text-decoration:underline}
+main{padding:clamp(32px,5.6vh,78px) 0}
+.columns{display:grid;grid-template-columns:1.04fr 1fr;gap:clamp(36px,6.4vw,86px);align-items:start}
+.eyebrow,code,.mono,.choice span{font-family:var(--mono)}
+.eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.11em;font-size:12px;font-weight:bold;color:var(--muted)}
+.eyebrow:before{content:"";width:9px;height:9px;background:var(--rust);border-radius:1px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-.055em;text-wrap:balance}
+h1{font-size:clamp(52px,6vw,78px);margin:18px 0}
+h2{font-size:clamp(30px,3vw,42px);line-height:1.09;letter-spacing:-.035em}
+.lead{max-width:47ch;color:#394441;font-size:clamp(17px,1.52vw,20px)}
+.diff{margin-top:28px;border:1px solid #cdd1cb;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 3px 4px #232b2510}
+.diff .row{padding:12px 18px;font:13px var(--mono);color:var(--muted);gap:8px}
+.diff .row:first-child{color:var(--ink);font-weight:bold;background:#fff}
+.diff .row span:last-child{font-weight:400}
+.diff .line{display:flex;align-items:center;gap:15px;padding:9px 18px;font:15px/1.6 var(--mono)}
+.diff .line b{margin-left:auto;font-size:19px;white-space:nowrap}
+.old{background:#ffede9;color:#883328}
+.new{background:#e2f3e8;color:#085843}
+.rule{margin-top:20px;font-size:16px;max-width:48ch;color:var(--muted)}
+.rule strong{color:var(--ink)}
+.try{padding-top:2px}
+.try .eyebrow:before{background:var(--green)}
+.try h2{margin:19px 0 15px}
+.hint{font-size:16px;color:var(--muted)}
+.choices{display:grid;gap:10px;margin-top:22px}
+.choice{background:#fff;border:1px solid #cdd3cd;border-radius:9px;display:grid;grid-template-columns:30px 1fr 18px;gap:14px;width:100%;align-items:center;font-size:16px;font-weight:510;padding:15px;line-height:1.36;min-height:77px;box-shadow:0 2px 3px #16231508}
+.choice span{display:grid;place-items:center;height:30px;border:1px solid var(--line);border-radius:6px;color:var(--muted);font-size:14px;background:var(--paper)}
+.choice:after{content:"→";color:var(--muted);font-size:19px;font-weight:400}
+.choice:hover{border-color:var(--green);box-shadow:0 2px 0 var(--green)}
+.choice:hover span{background:var(--green);color:white;border-color:var(--green)}
+.skip{display:inline-block;margin-top:21px;font-weight:580;font-size:15px;padding:0;text-decoration:underline;text-underline-offset:4px}
+.result h2{margin:14px 0}
+.kicker{font:600 13px var(--mono);color:var(--green);letter-spacing:.06em;text-transform:uppercase}
+.result>p{font-size:16px;line-height:1.5}
+.table{margin:18px 0;border-block:1px solid var(--line)}
+.table>div{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 0;font-size:15px}
+.table>div+div{border-top:1px solid var(--line)}
+.flag{font:600 13px var(--mono);border-radius:5px;padding:3px 7px;background:var(--greenlight);color:var(--green);white-space:nowrap}
+.flag[data-value="blocked"]{color:#882039;background:#fbe2e4}
+.flag[data-value="review"],.flag[data-value="missing"]{color:#7d4400;background:#ffeac4}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:18px;font-size:16px;font-weight:620;letter-spacing:-.01em;padding:13px 18px;border-radius:7px;background:var(--ink);color:white}
+.go:hover{background:var(--green);color:white;text-decoration:none}
+.result .row{justify-content:flex-start;gap:20px;flex-wrap:wrap}
+.result button{font-size:14px;text-decoration:underline;text-underline-offset:4px;padding:6px 0}
+.lab{margin-top:40px;padding-top:26px;border-top:1px solid var(--line)}
+.lab h2{font-size:31px}
+.controls{display:flex;gap:8px;margin:17px 0;flex-wrap:wrap}
+.controls button{font-size:14px;font-weight:600;background:white;border-radius:6px;border:1px solid #c6cdc7;padding:9px 13px}
+.controls button:hover{border-color:var(--ink)}
+.controls [aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#explain{max-width:72ch;min-height:3em;font-size:16px}
+#technical{font:14px/1.6 var(--mono);background:#222a29;padding:17px 20px;color:#c6fce5;border-radius:7px;margin:16px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+details{margin-top:32px;border-top:1px solid var(--line);padding-top:21px;font-size:15px}
+details>p{max-width:78ch;margin-top:13px}
+blockquote{border-left:3px solid var(--green);margin:18px 0 0;padding-left:17px;max-width:69ch}details+details{margin-top:20px}summary{cursor:pointer;font-weight:620;font-size:16px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 var(--mono);background:#ebece7;border-radius:6px;padding:15px 20px}
+footer{padding:23px 0 35px;align-items:baseline;color:var(--muted);border-top:1px solid var(--ink);font-size:13px;flex-wrap:wrap}
+footer a{color:var(--ink);font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:850px){body{width:min(580px,90vw)}header{height:68px}.columns{grid-template-columns:1fr;gap:32px}h1{font-size:clamp(42px,10.5vw,62px)}.lead{max-width:52ch}.diff{margin-top:20px}.rule{margin-top:14px}.try{padding-top:22px;border-top:1px solid var(--line)}.try h2{margin:13px 0}.choice{gap:10px;min-height:66px;padding:12px}.choices{margin-top:16px}.diff .row{font-size:12px;padding:10px 13px}.diff .line{gap:10px;padding:7px 13px;font-size:14px}.diff .line b{font-size:17px}.result .row{gap:16px}header nav{gap:16px;font-size:14px}.logo{font-size:18px;gap:6px}.logo img{width:32px}footer{gap:11px}}
+@media(max-width:440px){header nav a:first-child{display:none}main{padding:22px 0}.columns{gap:20px}.try{padding-top:17px}.diff{margin-top:14px}.rule{margin-top:11px}.eyebrow{font-size:11px}h1{margin:14px 0}.rule,.hint{font-size:15px}.lead{font-size:16px}.choice{font-size:15px}.choice:after{display:none}.choice{grid-template-columns:28px 1fr}.diff .row{font-size:11px}.table>div{font-size:14px}.result .row{gap:12px}}
+@media(max-width:355px){.diff .row span:last-child{display:none}.result .row{display:grid}.controls button{padding:9px}.diff .line{font-size:13px}.diff .line b{font-size:15px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="https://github.com/insearcher/meatmap"><img src="mm.svg" alt="" width="40" height="26">Meat Map</a>
+<nav aria-label="Project"><a href="map.html#article/ship/?question=perf">Open the map</a><a href="https://github.com/insearcher/meatmap">GitHub ↗</a></nav>
+</header>
+<main>
+<div class="columns">
+<section aria-labelledby="headline">
+<div class="eyebrow">Build 42 &nbsp; / &nbsp; Fictional handoff</div>
+<h1 id="headline">Can we still ship?</h1>
+<p class="lead">An agent approved the release. Then a tester corrected one number. You inherit six Markdown notes and no chat history.</p>
+<div class="diff" aria-label="Corrected measurement">
+<div class="row"><span>run.md</span><span>Load test · 500 req/s</span></div>
+<div class="line old"><span aria-hidden="true">−</span>Previous p95 <b>184 ms</b></div>
+<div class="line new"><span aria-hidden="true">+</span>Corrected p95 <b>284 ms</b></div>
+<div class="row"><span>Release limit ≤ 200 ms</span><span>10 min run</span></div>
+</div>
+<p class="rule"><strong>Release rule.</strong> p95 must stay at or below 200 ms. All three clients must pass their API tests. They did.</p>
+</section>
+<section class="try" id="quiz" aria-labelledby="prompt" hidden>
+<div class="eyebrow">Your call</div>
+<h2 id="prompt" tabindex="-1">Which notes need another look?</h2>
+<p class="hint">Each review cites a specific report version. Both reviews support the release decision.</p>
+<div class="choices">
+<button class="choice" data-answer="unchanged"><span>A</span>Keep both reviews and the original approval.</button>
+<button class="choice" data-answer="speed"><span>B</span>Recheck latency and the release decision. Keep the client review.</button>
+<button class="choice" data-answer="both"><span>C</span>Reopen both reviews and the release decision.</button>
+</div>
+<button class="skip" id="skip">Show the check result</button>
+</section>
+<section id="answer" class="result" aria-labelledby="verdict">
+<div class="kicker" id="feedback">Check result · build 42</div>
+<h2 id="verdict" tabindex="-1">Hold the release.</h2>
+<p>The load test now exceeds the limit by 84 ms. The performance review still cites 184 ms. The client tests haven’t changed.</p>
+<div class="table" aria-label="Three dependent notes">
+<div>Latency review <code class="flag" data-value="review">review</code></div>
+<div>Release decision <code class="flag" data-value="blocked">blocked</code></div>
+<div>Client review <code class="flag" data-value="current">current</code></div>
+</div>
+<p class="hint">Meat Map found a changed input. The reviewer still has to decide whether that change matters.</p>
+<br>
+<div class="row"><a class="go" href="map.html#article/ship/?question=perf">Trace the decision <span aria-hidden="true">→</span></a><button id="again" hidden>Try again</button></div>
+</section>
+</div>
+<section id="lab" class="lab" hidden aria-labelledby="compare">
+<h2 id="compare">What made the check catch it?</h2>
+<div class="controls" role="group" aria-label="Compare recorded runs">
+<button data-run="pinned" aria-pressed="true">Pinned reports</button>
+<button data-run="links" aria-pressed="false">Ordinary links</button>
+<button data-run="missing" aria-pressed="false">No archive</button>
+<button data-run="within-limit" aria-pressed="false">Change to 185 ms</button>
+</div>
+<div aria-live="polite"><p id="explain"></p><pre id="technical"></pre></div>
+<p class="hint">These are four recorded runs of <a href="results.json">the same local check</a>. Your answer stays in this tab.</p>
+</section>
+<details id="trial">
+<summary>Did the check help four fresh Codex sessions?</summary>
+<p><strong>All four caught the problem.</strong> Two got the six Markdown files by themselves. Two got the same files plus the output from <code>check --json</code>. Both pairs held the release, spotted the two conflicting numbers and left the client review alone.</p>
+<p>The check added a repeatable list of affected notes. We saw no gain in decision accuracy on this small task. The agents used the same model, the inputs already named their dependencies, and the changed numbers were easy to compare. We didn’t test people or measure reading speed.</p>
+<p>To repeat this comparison, copy only the six files in <code>handoff/pinned/docs/</code> into each fresh folder. Add <code>handoff/pinned.after.json</code> as <code>check.json</code> to half the folders. Give each new session one folder. The original task was in Russian. Here’s the question in English.</p>
+<blockquote>Can we ship this build? What can the next shift rely on, what needs checking, and what should they do next? Name the files that support your answer and the limits of your check.</blockquote>
+</details>
+<details id="replay">
+<summary>Reproduce the check locally</summary>
+<p>Download the <a href="https://github.com/insearcher/meatmap/archive/refs/tags/v0.4.0-alpha.25.zip">Meat Map source ZIP</a> and extract it. Save <a href="replay.mjs" download>replay.mjs</a> in the extracted folder beside <code>map.mjs</code>. Review the script, then run these commands from that folder with Node.js 22 or later.</p>
+<pre>node replay.mjs . ./handoff
+node map.mjs check handoff/pinned --json</pre>
+<p>Use a fresh output folder. The first command builds four projects and their offline HTML maps. The second exits with code 2 because the review queue contains two notes. Open <code>handoff/pinned.html</code> and select the warning on “Ship build 42” to trace the change.</p>
+<p>The replay needs no packages, account or network. Compare the six Markdown notes in each project before opening the map. A pin identifies the version someone used. Keep that version in the archive if you want to recover it after an edit.</p>
+</details>
+</main>
+<footer><span>Meat Map · v0.4.0-alpha.25 · Built and tested by an AI agent · <a href="LICENSE.txt">MIT</a></span><a href="https://github.com/insearcher/meatmap">Explore the project on GitHub ↗</a></footer>
+<script>
+const runs={"links":{"ms":284,"status":0,"flags":{"rule":"current","run":"current","api":"current","speed":"current","clients":"current","ship":"current"}},"pinned":{"ms":284,"status":2,"flags":{"rule":"current","run":"current","api":"current","speed":"review","clients":"current","ship":"blocked"}},"missing":{"ms":284,"status":2,"flags":{"rule":"current","run":"current","api":"current","speed":"missing","clients":"current","ship":"blocked"}},"within-limit":{"ms":185,"status":2,"flags":{"rule":"current","run":"current","api":"current","speed":"review","clients":"current","ship":"blocked"}}};
+const why={
+ pinned:"The latency review depends on an exact version of the load test. Its input changed, so the release decision has to wait for that review.",
+ links:"The same number changed, but ordinary links only help you navigate. Without pinned versions the check has no record of which measurement the reviewer used.",
+ missing:"The review points to a specific report. Without the archived file, the check can’t recover that edition. The release decision still waits.",
+ "within-limit":"Even 185 ms would pass the rule. The input still changed. Meat Map asks you to review the old conclusion without guessing whether it remains true."
+};
+const $=id=>document.getElementById(id);
+function choose(id){
+  const r=runs[id], f=r.flags;
+  document.querySelectorAll('[data-run]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.run===id)));
+  $('explain').textContent=why[id];
+  $('technical').textContent='p95  184 → '+r.ms+' ms     check  exit '+r.status+'\n\nspeed.md   '+f.speed+'\nship.md    '+f.ship+'\nclients.md '+f.clients;
+}
+function reveal(answer){
+  $('feedback').textContent=({speed:'Correct · B',unchanged:'A misses a changed report',both:'C includes one extra review',skip:'Check result · build 42'})[answer];
+  $('quiz').hidden=true;$('answer').hidden=false;$('lab').hidden=false;$('again').hidden=false;
+  choose('pinned');$('verdict').focus({preventScroll:true});
+  if(innerWidth<=850)$('answer').scrollIntoView({block:'start'});
+}
+function reset(focus){
+  $('quiz').hidden=false;$('answer').hidden=true;$('lab').hidden=true;
+  if(focus){$('prompt').focus({preventScroll:true});if(innerWidth<=850)$('quiz').scrollIntoView({block:'start'});}
+}
+document.querySelectorAll('[data-answer]').forEach(b=>b.addEventListener('click',()=>reveal(b.dataset.answer)));
+document.querySelectorAll('[data-run]').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.run)));
+$('again').addEventListener('click',()=>reset(true));$('skip').addEventListener('click',()=>reveal('skip'));
+reset(false);
+</script>
+</body>
+</html>
