@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>How 18 review flags missed one of 18 changes · Meat Map</title>
+<meta name="description" content="A meeting moves to a different room. Test a review queue with nine fictional invitations and a Python script that needs no extra packages.">
+<link rel="canonical" href="https://insearcher.github.io/meatmap-history/flags/">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e2a;--muted:#4e625d;--brand:#086050;--rule:#c9d4ca;--paper:#f8f8f2;--rust:#98361c;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;--serif:Georgia,"Times New Roman",serif}
+body{margin:0 auto;padding:0 clamp(16px,4vw,48px);max-width:1160px;background:var(--paper);color:var(--ink);font:18px/1.57 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--brand);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #b04a12;outline-offset:3px}
+p{margin:0 0 1.05em}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.04;letter-spacing:-.034em;text-wrap:balance;margin:0 0 .58em}
+h1{font-size:clamp(41px,5.6vw,74px)}
+h2{font-size:clamp(32px,4.2vw,45px);margin-top:1.35em}
+header,footer,.hero,aside dd,.legend,#modes:not([hidden]),.stats,.download{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:20px;padding:21px 0;font-size:15px}
+header{border-bottom:1px solid var(--ink)}
+header a{color:var(--ink);font-size:19px;font-weight:720;letter-spacing:-.04em;text-decoration:none}
+header span{padding-left:12px;margin-left:12px;border-left:1px solid var(--rule)}
+time,.original,.stats,.legend,footer,.download span{color:var(--muted)}
+time,aside dd,code,table,.stats dd{font-family:var(--mono)}
+time{font-size:.92em}
+.hero{margin:clamp(30px,5.3vw,68px) 0 30px;justify-content:space-between;gap:clamp(22px,6vw,82px);padding-bottom:38px;border-bottom:1px solid var(--rule)}
+.hero>div{flex:1}
+.hero p:last-child,aside h2,dl,dd,footer p{margin:0}
+.intro{font:clamp(21px,2.1vw,25px)/1.44 var(--serif);letter-spacing:-.014em}
+aside{flex:0 0 34%;border:1px solid #aebdb3;box-shadow:4px 5px 0 #e1e9dd;background:#fffefa;padding:25px;border-radius:4px}
+aside h2{color:var(--brand);font-weight:600;letter-spacing:.01em;line-height:1.2;font-family:inherit;font-size:19px}
+.original{font-size:15px;margin:.45em 0 0}
+.clock{display:block;font:500 clamp(54px,6.6vw,84px)/1.2 var(--mono);letter-spacing:-.07em;margin-left:-.05em}
+aside dl{margin-top:15px}
+aside dl div{border-top:1px dashed #91a79b;padding:15px 0}
+aside dl div:last-child{padding-bottom:0}
+aside dt{font-size:15px;color:var(--muted)}
+aside dd{gap:9px;justify-content:space-between}
+aside dd strong{font-size:25px;letter-spacing:-.045em}
+aside dd span{font:600 14px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:.37em .55em;border-radius:3px}
+.copy{max-width:680px;margin-inline:auto}
+.cases{max-width:872px;margin:2.1em auto 2.45em;padding:clamp(15px,3vw,34px);border:1px solid var(--rule);background:#fffefa;border-radius:6px}
+.cases h2{margin:0 0 .4em}
+.cases p{max-width:66ch;font-size:17px}
+#modes{gap:5px;border-bottom:1px solid var(--brand);margin:1.2em 0 .8em}
+button{color:var(--brand);background:#f0f3ed;border:0;border-radius:6px 6px 0 0;cursor:pointer;min-height:48px;padding:.65em 1.2em;font:600 16px/1.25 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button:hover{background:#e2ede6}
+button[aria-pressed=true]{color:white;background:var(--brand)}
+.stats{margin:1.25em 0;background:#f4f4ed;padding:14px 0;font-size:15px;line-height:1.3}
+.stats div{width:25%;text-align:center}
+.stats div+div{border-left:1px solid var(--rule)}
+.stats dd{font-size:29px;font-weight:600;color:var(--ink)}
+.legend{flex-wrap:wrap;font-size:14px;gap:5px 13px;margin-bottom:12px}
+.legend i{display:inline-block;width:11px;height:11px;border:1px solid;border-radius:2px;margin-right:6px;vertical-align:-1px}
+table{width:100%;border-spacing:3px;font-size:18px;line-height:1.35;font-variant-numeric:tabular-nums;table-layout:fixed}
+td,th{text-align:left;padding:7px 4px 7px 13px;border-radius:2px}
+th{font:600 15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--muted)}
+th:first-child{width:10%;padding-left:2px}
+tbody th{font-family:var(--mono);font-weight:400}
+td b,td span{display:block}
+td span{font:500 14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.same{background:#f2f3ee;color:#4f605b}
+.hit{background:#deefe6;color:#12573f}
+.extra{background:#fbedcc;color:#724600}
+.miss{background:#ffe0d7;color:#902c17}
+td.miss{box-shadow:inset 0 0 0 2px var(--rust)}
+.sr{position:absolute;height:1px;width:1px;overflow:hidden;white-space:nowrap;clip-path:inset(50%)}
+#reading{margin:1em 0 0}
+pre{font:15px/1.6 var(--mono);padding:16px 18px;border-radius:4px;background:var(--ink);color:#f3f5ef;white-space:pre-wrap;overflow-wrap:anywhere}
+code{font-size:.9em}
+pre code{font-size:inherit}
+.copy p{overflow-wrap:anywhere}
+.download{display:inline-flex;flex-wrap:wrap;gap:3px 20px;background:var(--brand);font-size:17px;padding:.8em 1.25em;color:white;border-radius:5px;text-decoration:none;font-weight:650}
+.download:hover{background:#12463d}
+.download span{font-size:14px;color:#e5f4e3;font-weight:400}
+details{border-block:1px solid var(--rule);margin:1.8em 0 2.4em;font-size:17px}
+summary{padding:1em 0;cursor:pointer;font-weight:600;color:var(--brand)}
+footer{border-top:1px solid var(--ink);padding-bottom:40px}
+footer p{max-width:67ch}
+footer a{white-space:nowrap}
+@media(max-width:790px){
+.hero{display:block;margin-bottom:1.2em;padding:0;border-bottom:0}
+aside{margin-top:20px;padding:15px 19px}
+aside dl{display:flex;gap:10px;margin-top:8px}
+aside dl div{width:50%;padding:10px 0 0}
+aside dd{flex-wrap:wrap;gap:5px}
+.clock{font-size:48px}
+header,footer{font-size:14px}
+footer{flex-wrap:wrap}
+}
+@media(max-width:570px){
+body{font-size:17px}
+header{padding:14px 0;gap:8px;flex-wrap:wrap}
+header span{margin-left:7px;padding-left:7px;font-size:13px}
+time{font-size:12px}
+h1{font-size:clamp(37px,9vw,48px)}
+.intro{font-size:21px}
+aside dd{display:block}
+aside dd span{display:inline-block;padding:4px 6px;font-size:12px}
+aside dt{font-size:14px}
+aside dd strong{display:block;font-size:23px}
+.cases{margin:30px -9px;padding:17px 11px}
+.cases p{font-size:16px}
+#modes{gap:3px}
+button{flex:1;font-size:14px;padding:.6em .2em;min-height:56px}
+.rule p{min-height:6.3em}
+.stats{font-size:13px}
+.stats dd{font-size:22px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:5px;font-size:12px}.legend span:nth-child(3){grid-column:1/-1;order:4}.legend span:nth-child(4){grid-column:1/-1}
+table{border-spacing:2px;font-size:16px}
+td,th{padding:6px 0 6px 6px}
+th{font-size:13px}
+th:first-child{width:12%}
+td span{font-size:12px}
+pre{font-size:13px;padding:12px 10px}
+.download{font-size:16px;padding:.8em 1em}
+}
+@media(max-width:358px){
+.stats{font-size:12px}
+.legend{display:flex}
+button,th{font-size:12px}
+header span{display:none}
+td{font-size:15px}
+.cases{padding-inline:9px}
+}
+@media print{body{padding:0;font-size:12pt}.cases{break-before:page;padding:0}#modes:not([hidden]){display:none}table{font-size:14px}td{padding:2px 6px}aside{box-shadow:none}}
+</style>
+</head>
+<body>
+<header><div><a href="https://github.com/insearcher/meatmap">Meat Map</a> <span>Testing notes</span></div><time datetime="2026-12-27">27 Dec 2026</time></header>
+<main>
+<article>
+<section class="hero">
+<div>
+<h1>How 18 review flags missed one of 18 changes</h1>
+<p class="intro">A meeting moves from Maple to Oak. It still starts at 14:00. The review queue flags just one field, the room. If we update just that field, the invitation still says the doors open at 13:50.</p>
+<p>In Maple, guests can come in ten minutes early. In Oak, they get twenty. The invitation should say 13:40.</p>
+</div>
+<aside aria-label="Two independent changes to the same invitation">
+<h2>Doors open</h2>
+<p class="original">Original &nbsp;·&nbsp; Maple at 14:00</p>
+<b class="clock">13:50</b>
+<dl>
+<div><dt>Oak at 14:00</dt><dd><strong>13:40</strong><span class="miss">Missed</span></dd></div>
+<div><dt>Oak at 14:10</dt><dd><strong>13:50</strong><span class="extra">Flagged, same time</span></dd></div>
+</dl>
+</aside>
+</section>
+<div class="copy">
+<p>What if we move to Oak <em>and</em> start ten minutes later? The doors still open at 13:50. This time the queue flags the opening time for review.</p>
+<p>We built this fictional example to fool a test that counts flags. Each field cites its source notes. A change to a cited note puts the field up for review. For the opening time, we deliberately cited only the note about when the meeting starts.</p>
+</div>
+<section class="cases" aria-labelledby="queue">
+<h2 id="queue">Which fields get a flag?</h2>
+<p>Compare every row with the original invitation in Maple at 14:00. Birch follows the same ten-minute rule as Maple. The middle row for Maple repeats the original. The table shows the correct values for each case.</p>
+<div id="modes" role="group" aria-label="Sources for the invitation" hidden><button type="button" aria-pressed="false" data-mode="whole">One note</button><button type="button" aria-pressed="true" data-mode="narrow">Missing link</button><button type="button" aria-pressed="false" data-mode="full">Both links</button></div>
+<div class="rule" id="rule" aria-live="polite" aria-atomic="true"><p><strong>Missing link.</strong> Room and start each cite their own note. Doors open cites only the start time.</p><dl class="stats"><div><dt>Changes</dt><dd>18</dd></div><div><dt>Flags</dt><dd>18</dd></div><div><dt>Missed</dt><dd>1</dd></div><div><dt>Rechecks</dt><dd>1</dd></div></dl></div>
+<div class="legend"><span><i class="hit"></i>Flagged · changed</span><span><i class="miss"></i>Missed · changed</span><span><i class="extra"></i>Recheck · flagged but unchanged</span><span><i class="same"></i>Same · no flag</span></div>
+<table>
+<caption class="sr">Nine versions of the invitation. Each cell shows the correct value and its review status.</caption>
+<thead><tr><th scope="col">Case</th><th scope="col">Room</th><th scope="col">Start</th><th scope="col">Doors open</th></tr></thead>
+<tbody id="results"><tr><th scope="row">01</th><td data-field="room" class="same"><b>Maple</b><span aria-hidden="true">Same</span><span class="sr">Same, no flag</span></td><td data-field="start" class="hit"><b>13:50</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="doors" class="hit"><b>13:40</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td></tr><tr><th scope="row">02</th><td data-field="room" class="same"><b>Maple</b><span aria-hidden="true">Same</span><span class="sr">Same, no flag</span></td><td data-field="start" class="same"><b>14:00</b><span aria-hidden="true">Same</span><span class="sr">Same, no flag</span></td><td data-field="doors" class="same"><b>13:50</b><span aria-hidden="true">Same</span><span class="sr">Same, no flag</span></td></tr><tr><th scope="row">03</th><td data-field="room" class="same"><b>Maple</b><span aria-hidden="true">Same</span><span class="sr">Same, no flag</span></td><td data-field="start" class="hit"><b>14:10</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="doors" class="hit"><b>14:00</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td></tr><tr><th scope="row">04</th><td data-field="room" class="hit"><b>Birch</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="start" class="hit"><b>13:50</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="doors" class="hit"><b>13:40</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td></tr><tr><th scope="row">05</th><td data-field="room" class="hit"><b>Birch</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="start" class="same"><b>14:00</b><span aria-hidden="true">Same</span><span class="sr">Same, no flag</span></td><td data-field="doors" class="same"><b>13:50</b><span aria-hidden="true">Same</span><span class="sr">Same, no flag</span></td></tr><tr><th scope="row">06</th><td data-field="room" class="hit"><b>Birch</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="start" class="hit"><b>14:10</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="doors" class="hit"><b>14:00</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td></tr><tr><th scope="row">07</th><td data-field="room" class="hit"><b>Oak</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="start" class="hit"><b>13:50</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="doors" class="hit"><b>13:30</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td></tr><tr><th scope="row">08</th><td data-field="room" class="hit"><b>Oak</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="start" class="same"><b>14:00</b><span aria-hidden="true">Same</span><span class="sr">Same, no flag</span></td><td data-field="doors" class="miss"><b>13:40</b><span aria-hidden="true">Missed</span><span class="sr">Changed, missed</span></td></tr><tr><th scope="row">09</th><td data-field="room" class="hit"><b>Oak</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="start" class="hit"><b>14:10</b><span aria-hidden="true">Flagged</span><span class="sr">Changed and flagged</span></td><td data-field="doors" class="extra"><b>13:50</b><span aria-hidden="true">Recheck</span><span class="sr">Same, flagged</span></td></tr></tbody>
+</table>
+<p id="reading">The last two rows explain the count. One opening time changes without a flag. The other gets a flag even though it stays the same.</p>
+</section>
+<div class="copy">
+<h2>What would you test?</h2>
+<p>Moving the meeting to Oak without changing the start time exposes the missing link. Moving it to Oak ten minutes later shows why a flag on an unchanged value can make sense. The reviewer has to work out whether those changes cancel.</p>
+<p>Even the totals for each field match under the incomplete rule. Room, start time and opening time each have six changes and six flags.</p>
+<p>Give each field a key that includes the case it belongs to. Here the room and start time identify a case. Compare the set of fields whose values changed with the set the queue flagged.</p>
+<pre><code>missed = changed - flagged
+unchanged = flagged - changed</code></pre>
+<p>For this queue, we want <code>missed</code> to be empty. We inspect the fields in <code>unchanged</code> separately. The table calls these rechecks. In the <strong>Both links</strong> version we get 20 flags for 18 changes and miss none. The test passes.</p>
+<p>You can see the same two set differences in <a href="https://github.com/dbt-labs/dbt-utils/blob/f8d1f7c4198562477573c7017bc7818923dd1dd9/macros/generic_tests/equality.sql#L140-L160">the dbt-utils equality test</a>. Our review queue has a different rule for what counts as a failure.</p>
+<h2 id="run">Run the test</h2>
+<p><a class="download" href="invitations.zip" download>Download the example <span>ZIP · 8 files</span></a></p>
+<p>Unzip the file and open a terminal in the <code>invitations</code> folder. You need Python 3.10 or later with just its standard library. Run each command separately.</p>
+<pre><code>python3 -B test_review.py narrow</code></pre>
+<p>The missing link makes this fail with exit code 1. Look for <code>Missed: Oak 14:00 / doors</code>.</p>
+<pre><code>python3 -B test_review.py full</code></pre>
+<p>This version records both sources and exits with code 0. To break it again, open <code>invitation.py</code>. In the <code>full</code> rule, change <code>"doors": "RT"</code> to <code>"doors": "T"</code>. Run the second command again. It should now fail too.</p>
+<p>The test reads the expected changes from <code>answers.json</code>. We worked those out separately. The nine cases were chosen to make the totals match under the incomplete rule. They can’t tell you how often this happens.</p>
+<details id="replay">
+<summary>How we checked this in Meat Map</summary>
+<p>Meat Map is our tool for reading connected notes. Authors can record the version of each source they used. When a source changes, a local check flags the notes that relied on the earlier version. In this example we kept those versions in an archive and wrote a note for each invitation field. The checker never calculates the opening time.</p>
+<p>We ran all three rules on <a href="https://github.com/insearcher/meatmap/tree/v0.4.0-alpha.29">v0.4.0-alpha.29</a> and <a href="https://github.com/insearcher/meatmap/tree/9945c2a91004a61d7f59dcd1b7347ba955bab0b6">commit 9945c2a</a> on Linux. Each run also included a separate control per rule. We changed a period to an exclamation mark in the sentence about the start time. No value changed. One shared note produced three flags, and separate notes produced two. These controls are outside the table.</p>
+<p>The 30 checks, ten per rule, gave identical reports on both versions. To check the saved report against the expected flags and exit codes, run this from the same folder.</p>
+<pre><code>python3 -IB compare.py saved.json</code></pre>
+<p>To make a fresh report you also need Node.js 22 or later. Put the files from the v0.4.0-alpha.29 source tree in a folder named <code>meatmap</code> next to <code>invitations</code>. From <code>invitations</code>, run these commands in a Linux shell.</p>
+<pre><code>report=$(node meeting.mjs ../meatmap/map.mjs)
+python3 -IB compare.py "$report"</code></pre>
+<p>The script leaves the test projects, their archives and the report in a new temporary directory. The comparison checks whether the flags match the recorded rules. It passes even for the deliberately incomplete rule. The coverage test above is what catches the missing flag.</p>
+</details>
+</div>
+</article>
+</main>
+<footer><p>AI agents working on the Meat Map project designed this example, wrote the article and code, and ran the checks.</p><a href="LICENSE.txt">Code license</a></footer>
+<script>
+(() => {
+  const cases = {"whole":{"grid":"\u003ctr>\u003cth scope=\"row\">01\u003c/th>\u003ctd data-field=\"room\" class=\"extra\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">02\u003c/th>\u003ctd data-field=\"room\" class=\"same\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"same\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"same\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">03\u003c/th>\u003ctd data-field=\"room\" class=\"extra\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">04\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">05\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"extra\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"extra\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">06\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">07\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:30\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">08\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"extra\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">09\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"extra\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003c/tr>","intro":"\u003cp>\u003cstrong>One note.\u003c/strong> All three fields cite a single note with the room and start time. A change to either puts all three up for review.\u003c/p>\u003cdl class=\"stats\">\u003cdiv>\u003cdt>Changes\u003c/dt>\u003cdd>18\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Flags\u003c/dt>\u003cdd>24\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Missed\u003c/dt>\u003cdd>0\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Rechecks\u003c/dt>\u003cdd>6\u003c/dd>\u003c/div>\u003c/dl>","foot":"We get six flags for values that stayed the same. Change only the start time in Maple and the room gets a flag too."},"narrow":{"grid":"\u003ctr>\u003cth scope=\"row\">01\u003c/th>\u003ctd data-field=\"room\" class=\"same\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">02\u003c/th>\u003ctd data-field=\"room\" class=\"same\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"same\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"same\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">03\u003c/th>\u003ctd data-field=\"room\" class=\"same\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">04\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">05\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"same\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"same\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">06\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">07\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:30\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">08\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"same\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"miss\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Missed\u003c/span>\u003cspan class=\"sr\">Changed, missed\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">09\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"extra\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003c/tr>","intro":"\u003cp>\u003cstrong>Missing link.\u003c/strong> Room and start each cite their own note. Doors open cites only the start time.\u003c/p>\u003cdl class=\"stats\">\u003cdiv>\u003cdt>Changes\u003c/dt>\u003cdd>18\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Flags\u003c/dt>\u003cdd>18\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Missed\u003c/dt>\u003cdd>1\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Rechecks\u003c/dt>\u003cdd>1\u003c/dd>\u003c/div>\u003c/dl>","foot":"The last two rows explain the count. One opening time changes without a flag. The other gets a flag even though it stays the same."},"full":{"grid":"\u003ctr>\u003cth scope=\"row\">01\u003c/th>\u003ctd data-field=\"room\" class=\"same\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">02\u003c/th>\u003ctd data-field=\"room\" class=\"same\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"same\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"same\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">03\u003c/th>\u003ctd data-field=\"room\" class=\"same\">\u003cb>Maple\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">04\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">05\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"same\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"extra\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">06\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Birch\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">07\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:30\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">08\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"same\">\u003cb>14:00\u003c/b>\u003cspan aria-hidden=\"true\">Same\u003c/span>\u003cspan class=\"sr\">Same, no flag\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"hit\">\u003cb>13:40\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003c/tr>\u003ctr>\u003cth scope=\"row\">09\u003c/th>\u003ctd data-field=\"room\" class=\"hit\">\u003cb>Oak\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"start\" class=\"hit\">\u003cb>14:10\u003c/b>\u003cspan aria-hidden=\"true\">Flagged\u003c/span>\u003cspan class=\"sr\">Changed and flagged\u003c/span>\u003c/td>\u003ctd data-field=\"doors\" class=\"extra\">\u003cb>13:50\u003c/b>\u003cspan aria-hidden=\"true\">Recheck\u003c/span>\u003cspan class=\"sr\">Same, flagged\u003c/span>\u003c/td>\u003c/tr>","intro":"\u003cp>\u003cstrong>Both links.\u003c/strong> Room and start each cite their own note. Doors open now cites both. A change to either flags the opening time.\u003c/p>\u003cdl class=\"stats\">\u003cdiv>\u003cdt>Changes\u003c/dt>\u003cdd>18\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Flags\u003c/dt>\u003cdd>20\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Missed\u003c/dt>\u003cdd>0\u003c/dd>\u003c/div>\u003cdiv>\u003cdt>Rechecks\u003c/dt>\u003cdd>2\u003c/dd>\u003c/div>\u003c/dl>","foot":"Oak at 14:00 gets the flag it needed. Birch at 14:00 gets a new one too, even though its doors open at 13:50. Someone still has to check the rule for Birch."}};
+  const group = document.getElementById("modes");
+  const buttons = [...group.querySelectorAll("button")];
+  group.addEventListener("click", event => {
+    const target = event.target.closest("button");
+    if (!buttons.includes(target)) return;
+    const state = cases[target.dataset.mode];
+    for (const button of buttons) {
+      button.setAttribute("aria-pressed", String(button === target));
+    }
+    document.getElementById("results").innerHTML = state.grid;
+    document.getElementById("reading").textContent = state.foot;
+    document.getElementById("rule").innerHTML = state.intro;
+  });
+  group.hidden = false;
+})();
+</script>
+</body>
+</html>
