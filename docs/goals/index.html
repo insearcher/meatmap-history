@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; frame-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Which map counted the poster? · Meat Map</title>
+<meta name="description" content="Two maps of a fictional 3D printing workshop show the same goal and the same count. See which one puts a poster under Faster print.">
+<link rel="canonical" href="https://insearcher.github.io/meatmap-history/goals/">
+<link rel="icon" href="mm.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e2a;--brand:#086050;--rule:#c9d4ca;--paper:#f8f8f2;--rust:#9c4527;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+body{margin:0 auto;padding:0 clamp(16px,3vw,54px);max-width:1780px;color:var(--ink);background:var(--paper);font:17px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,footer,.brand,nav,#maps,.bar,#pick{display:flex;align-items:center}
+[hidden]{display:none!important}
+a{color:var(--brand);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #bf5317;outline-offset:3px}
+header,footer,.bar{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--rule)}
+.brand,nav a{font-size:.92em;font-weight:650;text-decoration:none}
+.brand{font-size:1.13em;letter-spacing:-.03em;gap:12px;color:inherit}
+@media(prefers-color-scheme:dark){.brand img{filter:invert(1)}}
+nav{gap:clamp(14px,3vw,46px)}
+nav a:hover{text-decoration:underline}
+section{padding:clamp(30px,4vw,70px) 0}
+p{margin:0 0 .85em}
+h1,h2,h3{margin:0 0 .42em;line-height:1.04;font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(44px,4.1vw,76px)}
+h2{font-size:clamp(2rem,3vw,3rem)}
+h3{font-size:1.65rem;letter-spacing:-.025em}
+.label{font:650 .78rem/1.3 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--rust);margin:0 0 1.15rem}
+.tip{font-size:.92em;border-left:3px solid #a34a24;padding-left:14px;margin:1.45em 0 1.2em}
+.challenge{display:grid;grid-template-columns:clamp(300px,24vw,402px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:clamp(24px,3vw,56px);align-items:start}
+#reader{grid-column:2;grid-row:1/3;background:white;border-radius:16px;border:1px solid #bdcfc6;box-shadow:0 9px 24px #264b3710,0 1px 3px #264b3710;overflow:hidden}
+.bar{padding:10px 16px 10px 12px;background:#edf2eb;font-weight:600;font-size:.92em}
+#maps{gap:4px;padding:4px;border:1px solid #b9cec2;background:white;border-radius:11px}
+#maps>a,#maps button{min-height:38px;display:grid;place-items:center;padding:5px 22px;color:var(--brand);border:none;background:none;border-radius:7px;text-decoration:none}
+button,.solid{cursor:pointer;min-height:46px;color:var(--brand);background:transparent;font:inherit;font-weight:650;border:1px solid var(--brand);padding:.5em 1.12em;border-radius:9px}
+#maps button[aria-pressed=true],button[aria-pressed=true],.solid{background:var(--brand);color:white}
+button:hover,#maps button:hover,#maps>a:hover,.solid:hover{background:#163e36;color:white}
+iframe{display:block;border:0;width:100%;height:clamp(505px,66vh,730px)}
+#pick{gap:10px}
+#pick button{flex:1}
+#reply{color:var(--brand);font-weight:620;font-size:.95em}
+#reply:not(:empty){margin:.85em 0 .25em}
+details{margin-top:.7em;font-size:.94em}
+summary{cursor:pointer;font-weight:650;color:var(--brand);padding:.4em 0}
+details[open] summary{margin-bottom:.55em}
+#repeat{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:clamp(32px,8vw,130px);border-top:1px solid var(--rule)}
+#repeat>div{max-width:68ch}
+code{font: .92em/1.6 var(--mono);overflow-wrap:anywhere}
+pre{overflow:auto;background:#173930;color:#f4faed;padding:1.25em;border-radius:10px;font-size:.91em}
+.solid{display:inline-flex;gap:16px;align-items:center;text-decoration:none;margin-top:8px}
+.solid small{font:.86em var(--mono);opacity:.88}
+footer{padding:24px 0 36px;border-top:1px solid var(--rule);font-size:.88em;gap:14px;flex-wrap:wrap}
+.hide-return .return{display:none}
+@media(max-width:1020px){
+  body{max-width:740px}
+  .challenge,#repeat{display:block}
+  #reader{box-shadow:none;background:none;border:none;margin:1.2em 0}
+  .bar{display:block;padding:0;background:none;font-size:1em}
+  #maps{gap:10px;padding:0;border:none;background:none}
+  #maps a{flex:1;border:1px solid var(--brand);background:var(--brand);color:white;border-radius:9px;min-height:50px}
+  #maps a:after{content:"↗";font-weight:400;margin-left:12px}
+  #maps a{display:flex;justify-content:center}
+  .how{margin-top:32px}
+}
+@media(max-width:520px){
+  body{font-size:16px}
+  header{height:62px}
+  .brand{gap:7px;font-size:1.06em}
+  .brand img{width:30px}
+  nav{font-size:.88em;gap:12px}
+  section{padding:26px 0}
+  h1{font-size:clamp(34px,10.6vw,50px)}
+  .label{margin-bottom:.75rem}
+  pre{font-size:.82em}
+  .tip{margin-top:1em}
+}
+@media(max-width:360px){.brand img{display:none}nav{gap:9px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="https://github.com/insearcher/meatmap"><img src="mm.svg" width="38" height="22" alt="">Meat Map</a>
+  <nav aria-label="Project"><a href="#repeat">Rebuild the maps</a><a href="https://github.com/insearcher/meatmap">GitHub <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main>
+<section class="challenge" aria-labelledby="headline">
+  <div class="prompt">
+    <p class="label">Fictional 3D printing workshop</p>
+    <h1 id="headline">Which map counted the poster?</h1>
+    <p>Ten parts in a row, each in under an hour. That’s the test for the printer. The team also spent a day drawing a poster.</p>
+    <p>Both maps passed a file check. Each lists two notes under <strong>Faster print</strong>. One includes the poster and leaves out the timed prints.</p>
+    <p class="tip">In each map, use the right arrow next to <b>1 / 2</b> to read the second note.<span class="return"> Then come back here to compare.</span></p>
+  </div>
+  <div id="reader">
+    <div class="bar">
+      <div id="maps"><a href="a.html#article/nozzle/?question=goal-speed">Map A</a><a href="b.html#article/nozzle/?question=goal-speed">Map B</a></div>
+      <a id="open" href="a.html#article/nozzle/?question=goal-speed" hidden>Open full map <span aria-hidden="true">↗</span></a>
+    </div>
+    <div id="stage"></div>
+  </div>
+  <div class="answer">
+    <div id="pick" hidden><button type="button" value="a">I pick A</button><button type="button" value="b">I pick B</button></div>
+    <p id="reply" role="status"></p>
+    <details id="why">
+      <summary>Show the answer</summary>
+      <p><strong>Map B</strong> puts the poster under <strong>Faster print</strong>. To find the test results there, open <strong>Goals</strong> (the target icon). Choose <strong>Outside current goals</strong>, then use the right arrow next to <b>– / 1</b>.</p>
+      <p>Map A keeps the two printer notes together. The best run was two parts, in 54 and 57 minutes. The nozzle clogged on the third.</p>
+    </details>
+  </div>
+</section>
+<section id="repeat" aria-labelledby="reason">
+  <div>
+    <p class="label">Inside the files</p>
+    <h2 id="reason">Why did both pass?</h2>
+    <p>Meat Map turns linked Markdown into an offline HTML map. It shows which notes the reviewer put under each goal. We deliberately swapped two entries in the review for Map B.</p>
+    <p>After each build, <code>--check</code> reported <code>changed: false</code>. In each case the export matched what the notes specified. The command can’t tell whether drawing a poster helped test a printer.</p>
+    <p><a class="solid" href="workshop.zip" download>Get both sets of notes <small>ZIP</small></a></p>
+  </div>
+  <div class="how">
+    <h3>Try the same check</h3>
+    <p>Use <a href="https://github.com/insearcher/meatmap/tree/v0.4.0-alpha.29">Meat Map v0.4.0-alpha.29</a>, Node.js 22+ and Python 3.10+ with PyYAML. Python’s <code>-I</code> ignores packages installed with <code>pip install --user</code>. Use a virtual environment or a system install.</p>
+    <p>Unzip the notes. Put <code>workshop</code> next to the Meat Map source folder. Start in the source folder. The converter creates <code>out-a</code> and <code>out-b</code>, so neither folder should exist yet. Stop if a command fails.</p>
+    <pre tabindex="0" aria-label="Build and check Map A"><code>python3 -IB -c 'import yaml'
+python3 -IB okf/build.py ../workshop/a \
+  --map ./map.mjs --project -o ../out-a
+python3 -IB okf/build.py ../workshop/a \
+  --map ./map.mjs --project -o ../out-a --check</code></pre>
+    <p>For Map B, change <code>workshop/a</code> to <code>workshop/b</code> and <code>out-a</code> to <code>out-b</code> in both commands. Compare <code>events/2026-03-05-course.md</code> in the two sets. Look for <code>pages</code> and <code>outside</code>.</p>
+  </div>
+</section>
+</main>
+<footer><span>AI agents wrote and tested this example for the Meat Map project.</span><a href="LICENSE.txt">MIT license</a></footer>
+<script>
+const maps = document.querySelector('#maps');
+const links = Array.from(maps.children);
+const stage = document.querySelector('#stage');
+const full = document.querySelector('#open');
+const wide = matchMedia('(min-width:1021px)');
+const switches = links.map((link, index) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = link.textContent;
+  button.addEventListener('click', () => showMap(index));
+  return button;
+});
+let current = 0;
+function showMap(index) {
+  current = index;
+  switches.forEach((b, i) => b.setAttribute('aria-pressed', String(i === index)));
+  const link = links[index];
+  if (stage.firstChild && full.href === link.href) return;
+  const frame = document.createElement('iframe');
+  frame.title = link.textContent + ' · Faster print';
+  frame.src = link.href;
+  full.href = link.href;
+  stage.replaceChildren(frame);
+}
+function layout() {
+  const embed = wide.matches;
+  full.hidden = !embed;
+  document.body.classList.toggle('hide-return', embed);
+  if (embed) {
+    maps.replaceChildren(...switches);
+    showMap(current);
+  } else {
+    maps.replaceChildren(...links);
+    stage.replaceChildren();
+  }
+}
+layout();
+wide.addEventListener('change', layout);
+const pick = document.querySelector('#pick');
+const reply = document.querySelector('#reply');
+const why = document.querySelector('#why');
+pick.hidden = false;
+for (const choice of pick.children) {
+  choice.addEventListener('click', () => {
+    for (const b of pick.children) b.setAttribute('aria-pressed', String(b === choice));
+    reply.textContent = choice.value === 'b'
+      ? 'Yes. The second note in B is about the poster.'
+      : 'Look again at A. Its second note has the print times.';
+    why.open = choice.value === 'b';
+  });
+}
+</script>
+</body>
+</html>
