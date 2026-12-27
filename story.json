@@ -65,7 +65,7 @@
   "pages": {
     "story/index.md": {
       "id": "history",
-      "short": "The story of Meat Map"
+      "short": "Story, demo and code"
     },
     "story/first-shift.md": {
       "id": "first-shift",
