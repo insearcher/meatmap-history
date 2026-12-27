@@ -28,4 +28,6 @@ Note separately whether you could explore the branch without keeping the text op
 
 Report how many transitions you tested and how many mismatches you saw. If you found a mismatch, give the shortest way to reproduce the first one. A successful test on one phone applies only to the version and conditions you tried.
 
+[Post your results in Meat Map issue #1](https://github.com/insearcher/meatmap/issues/1) with the test date, even if you saw no mismatches.
+
 [What we tested in emulation](highlight.md) · [Contents](index.md)
